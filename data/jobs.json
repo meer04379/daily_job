@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:33:21.129Z",
+  "updated_at": "2026-11-29T04:39:43.173Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-11-28T05:33:21.129Z",
+      "published_at": "2026-11-29T04:39:43.173Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-11-28T05:33:21.129Z",
+      "published_at": "2026-11-29T04:39:43.173Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-11-28T05:33:21.129Z",
+      "published_at": "2026-11-29T04:39:43.173Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -373,272 +373,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-it-working-student-munich-165542",
-      "title": "IT Working Student",
-      "company": "Kertos",
+      "id": "arbeit-client-success-senior-manager-452578",
+      "title": "Client Success Senior Manager (m/f/d)",
+      "company": "gympass",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:43:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-165542",
+      "published_at": "2026-11-29T00:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gympass/client-success-senior-manager-452578",
       "tags": [
-        "Product & Tech"
+        "Client Success"
       ],
-      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management ru...",
+      "description": "&lt;p&gt;&lt;strong&gt;Your wellbeing, our mission. Join a company shaping a healthier world.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;GET TO KNOW US&lt;...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-executive-german-speaking-all-genders-munich-62972",
-      "title": "Account Executive - German Speaking (all genders)",
-      "company": "Kertos",
+      "id": "arbeit-senior-software-engineer-409968",
+      "title": "Senior Software Engineer (m/f/d)",
+      "company": "autoscout24",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:43:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/account-executive-german-speaking-all-genders-munich-62972",
+      "published_at": "2026-11-29T00:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
       "tags": [
-        "Growth"
+        "Engineering"
       ],
-      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management ru...",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-forward-deployed-engineer-intern-berlin-491734",
-      "title": "Forward Deployed Engineer (Intern)",
-      "company": "Lyceum",
+      "id": "arbeit-lead-product-manager-ai-110183",
+      "title": "Lead Product Manager, AI (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "design",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-29T00:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
+      "tags": [
+        "Product & Design"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-credit-operations-automation-berlin-462991",
+      "title": "Intern Credit Operations & Automation (f/m/x)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:43:04.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/forward-deployed-engineer-intern-berlin-491734",
+      "published_at": "2026-11-29T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
       "tags": [
-        "GTM"
+        "Headquarter Growth"
       ],
-      "description": "The RoleAs a Forward Deployed Engineer Intern, you work on the technical side of our customer relationships, before and after the deal. You help customers figur...",
+      "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrat...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-team-lead-customer-support-272017",
-      "title": "Team Lead Customer Support (f/m/d)",
-      "company": "plancraft",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote (within Germany)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:43:02.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/remote-team-lead-customer-support-272017",
-      "tags": [
-        "Customer Success"
-      ],
-      "description": "UNSER PURPOSE BEI PLANCRAFTGemeinsam das Rückgrat des europäischen Handwerks aufbauen – mit moderner Software und smarten AI-Lösungen.Wir entwickeln nicht einfa...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-      "company": "Constructor",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:43:02.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "About usLaunched in 2019, Constructor is an AI-first e-commerce search and discovery platform that helps shoppers find the right products at the right time and ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-web-analyst-leipzig-435353",
-      "title": "(Senior) Web Analyst (f/m/d)",
-      "company": "Spread Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Leipzig, Sachsen, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:31:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/senior-web-analyst-leipzig-435353",
-      "tags": [
-        "Digital & Consumer Analytics"
-      ],
-      "description": "Who We AreSpread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-data-engineer-berlin-334230",
-      "title": "Senior Data Engineer (w/m/d)",
-      "company": "Arsipa GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:31:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-berlin-334230",
-      "tags": [
-        "Arsipa GmbH"
-      ],
-      "description": "Du möchtest moderne Datenplattformen entwickeln, skalierbare Datenarchitekturen gestalten und die datengetriebene Weiterentwicklung einer wachsenden Unternehmen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ingenieur-innen-techniker-innen-und-werkstudent-innen-dorsten-23343",
-      "title": "Ingenieur_innen, Techniker_innen und Werkstudent_innen (m/w/d)",
-      "company": "Stadtverwaltung Dorsten",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Dorsten, Nordrhein-Westfalen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:31:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stadtverwaltung-dorsten/ingenieur-innen-techniker-innen-und-werkstudent-innen-dorsten-23343",
-      "tags": [
-        "Ingenieurwesen"
-      ],
-      "description": "Deine Zukunft bei der Stadt Dorsten – Gestalte mit uns eine lebenswerte Stadt!Willst Du etwas bewegen? Dann komm zu uns und mach Dorsten zu Deiner Bühne! Mit De...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-transaction-services-manager-senior-manager-frankfurt-am-main-162048",
-      "title": "Transaction Services Manager - Senior Manager",
-      "company": "EIGHT ADVISORY SAS",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Frankfurt am Main, Hesse, Allemagne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eight-advisory-sas/transaction-services-manager-senior-manager-frankfurt-am-main-162048",
-      "tags": [
-        "TS - Transaction Services"
-      ],
-      "description": "Eight Advisory was founded in 2009 in France by 8 former partners of Arthur Andersen / Big4 companies as a firm specialized in Transaction Services, Restructuri...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-data-scientist-118803",
-      "title": "Senior Data Scientist (m/f/d)",
-      "company": "Sport Alliance GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote (Germany)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:07:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "tags": [
-        "Data Operations"
-      ],
-      "description": "\nJoin Sport Alliance’s Data Products team and build ML solutions for Magicline and PerfectGym Next, used by thousands of fitness businesses and millions of memb...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-automotive-dusseldorf-168804",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Dusseldorf",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:07:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-dusseldorf-168804",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "description": "Job Title: Senior Account Executive \nType:&nbsp;Full-time\nExperience: 5+ years\n&nbsp;\nWhat about us?\n&nbsp;\nLaunched in 2023, INFINIT is a fast-growing fintech ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-automotive-munich-394859",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:07:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-munich-394859",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "description": "Job Title: Senior Account Executive \nType:&nbsp;Full-time\nExperience: 5+ years\n&nbsp;\nWhat about us?\n&nbsp;\nLaunched in 2023, INFINIT is a fast-growing fintech ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-automotive-cologne-426858",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Cologne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:07:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-cologne-426858",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "description": "Job Title: Senior Account Executive \nType:&nbsp;Full-time\nExperience: 5+ years\n&nbsp;\nWhat about us?\n&nbsp;\nLaunched in 2023, INFINIT is a fast-growing fintech ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-automotive-berlin-281715",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
+      "id": "arbeit-founders-associate-new-venture-berlin-450314",
+      "title": "Founders Associate (w/m/d) - New Venture",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T03:07:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-berlin-281715",
+      "published_at": "2026-11-29T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/founders-associate-new-venture-berlin-450314",
       "tags": [
-        "Growth - Germany"
+        "Headquarter Growth"
       ],
-      "description": "Job Title: Senior Account Executive \nType:&nbsp;Full-time\nExperience: 5+ years\n&nbsp;\nWhat about us?\n&nbsp;\nLaunched in 2023, INFINIT is a fast-growing fintech ...",
+      "description": "Enpal ist Deutschlands führendes Energie-Tech-Unternehmen. Unsere integrierte Plattform – Solar, Speicher, Wallbox, Smart Meter, Wärmepumpe, Dämmung – vernetzt ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-backend-engineer-clickpipes-platform-berlin-352261",
-      "title": "Senior Backend Engineer - ClickPipes Platform",
-      "company": "Clickhouse",
+      "id": "arbeit-werkstudentin-booking-managerin-berlin-89290",
+      "title": "Werkstudent:in Booking Manager:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/senior-backend-engineer-clickpipes-platform-berlin-352261",
+      "published_at": "2026-11-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/werkstudentin-booking-managerin-berlin-89290",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
+      "company": "EuBiA",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Düsseldorf",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T22:00:36.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+      "tags": [
+        "Quality Management"
+      ],
+      "description": "Festanstellung · Der Leitung Qualitätsmanagement direkt unterstellt · Eintritt nach Absprache„Jeden Tag einen Menschen in eine sinnstiftende Tätigkeit bringen.“...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-solutions-architect-46499",
+      "title": "Senior Solutions Architect",
+      "company": "mongodb",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499",
+      "tags": [
+        "Solutions Architecture",
+        "Growth EMEA"
+      ],
+      "description": "&lt;p&gt;We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical ali...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-success-internship-hamburg-292409",
+      "title": "Customer Success Internship (f/m/d)",
+      "company": "bunch",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "tags": [
+        "Delivery"
+      ],
+      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure,...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-digital-content-creator-berlin-93617",
+      "title": "Digital Content Creator (f/m/d)",
+      "company": "Focused",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, DE",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/digital-content-creator-berlin-93617",
+      "tags": [
+        "Corporate Affairs"
+      ],
+      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A, the largest fully ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-principal-control-systems-engineer-darmstadt-240098",
+      "title": "Principal Control Systems Engineer (f/m/d)",
+      "company": "Focused",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Darmstadt, DE",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
       "tags": [
         "Engineering"
       ],
-      "description": "About the TeamThe ClickPipes team builds the services that power data ingestion into ClickHouse Cloud. As a primary entry point for customers’ data, ClickPipes ...",
+      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-success-manager-renewable-supply-berlin-138445",
+      "title": "Customer Success Manager - Renewable Supply",
+      "company": "trawa",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin HQ",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+      "tags": [
+        "Business Operations"
+      ],
+      "description": "Customer Success Manager - Renewable SupplyFestanstellung · Vollzeit · Berlin (HQ)Unsere Mission für dichDu willst nicht „nur“ Accounts betreuen, sondern echte ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-operations-engineer-24-7-berlin-377418",
+      "title": "Customer Operations Engineer 24/7 (w/m/d)",
+      "company": "IONOS SE",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418",
+      "tags": [
+        "IT"
+      ],
+      "description": "Über IONOS\nBei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-linux-system-administrator-defense-products-karlsruhe-340416",
+      "title": "Linux System Administrator (w/m/d) Defense Products",
+      "company": "IONOS SE",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Karlsruhe",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:00:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "Über IONOS\nBei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-medical-research-content-marketing-praktikum-berlin-372524",
+      "title": "Medical Research & Content Marketing (m/w/d) Praktikum",
+      "company": "GETHR",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-28T21:00:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-372524",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "The future of health needs better storytelling.Du möchtest nicht einfach nur Texte schreiben, sondern Wissen vermitteln, komplexe Themen verständlich machen und...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
