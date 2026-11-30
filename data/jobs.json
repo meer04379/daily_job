@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:39:43.173Z",
+  "updated_at": "2026-11-30T05:11:13.792Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-11-29T04:39:43.173Z",
+      "published_at": "2026-11-30T05:11:13.792Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-11-29T04:39:43.173Z",
+      "published_at": "2026-11-30T05:11:13.792Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-11-29T04:39:43.173Z",
+      "published_at": "2026-11-30T05:11:13.792Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -373,273 +373,276 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-client-success-senior-manager-452578",
-      "title": "Client Success Senior Manager (m/f/d)",
-      "company": "gympass",
+      "id": "arbeit-forward-deployed-engineering-manager-munich-76199",
+      "title": "Forward Deployed Engineering Manager",
+      "company": "Auterion",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gympass/client-success-senior-manager-452578",
-      "tags": [
-        "Client Success"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;Your wellbeing, our mission. Join a company shaping a healthier world.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;GET TO KNOW US&lt;...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-software-engineer-409968",
-      "title": "Senior Software Engineer (m/f/d)",
-      "company": "autoscout24",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
+      "published_at": "2026-11-30T03:55:29.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-76199",
       "tags": [
         "Engineering"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "description": "&lt;p&gt;As the Forward Deployed Engineering Manager, you will lead the team that puts Auterion&#39;s robotic systems to work with customers in the field. We bu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-lead-product-manager-ai-110183",
-      "title": "Lead Product Manager, AI (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-founding-account-executive-dach-germany-171298",
+      "title": "Founding Account Executive (DACH)",
+      "company": "Condukt",
       "company_logo": "",
-      "category": "design",
-      "location": "Europe/Global",
+      "category": "tech",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
+      "published_at": "2026-11-30T03:44:01.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-171298",
       "tags": [
-        "Product & Design"
+        "GTM"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity....",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-intern-credit-operations-automation-berlin-462991",
-      "title": "Intern Credit Operations & Automation (f/m/x)",
-      "company": "Enpal",
+      "id": "arbeit-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T03:31:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
+      "tags": [
+        "Quality"
+      ],
+      "description": "💡 Du denkst in Prozessen, hast ein Auge fürs Detail und liebst es, wenn alles nach Plan läuft? Dann bist du hier genau richtig! Unser Kunde, ein pharmazeutisch...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-international-marketing-manager-southern-europe-munchen-409491",
+      "title": "(Senior) International Marketing Manager (m/f/d) -Southern Europe",
+      "company": "Wellster Healthtech Group",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "München, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T03:31:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wellster-healthtech-group/senior-international-marketing-manager-southern-europe-munchen-409491",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "GoLighter is scaling fast across Southern Europe — and we’re looking for a dedicated, hands-on operator to drive our regional growth. In this role, you will be ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-security-engineer-berlin-38643",
+      "title": "Security Engineer",
+      "company": "Prior Labs",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "published_at": "2026-11-30T00:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/security-engineer-berlin-38643",
       "tags": [
-        "Headquarter Growth"
+        "Engineering & Science"
       ],
-      "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrat...",
+      "description": "Who we areFoundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founders-associate-new-venture-berlin-450314",
-      "title": "Founders Associate (w/m/d) - New Venture",
-      "company": "Enpal",
+      "id": "arbeit-senior-gtm-talent-partner-berlin-146466",
+      "title": "Senior GTM Talent Partner - Berlin",
+      "company": "The Rec Hub",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin - Hybrid",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-rec-hub/senior-gtm-talent-partner-berlin-146466",
+      "tags": [
+        "Partnerships & Delivery"
+      ],
+      "description": "🚀 Senior Talent Acquisition Partner - German + English Speaking📄 Fixed Term Contract - 6 months📍 Hybrid in Berlin We’re hiring a Senior Talent Acquisition Pa...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791",
+      "title": "Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement & kaufmännischer Bereich (m/w/d)",
+      "company": "Digitalagentur1 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Aichach, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:31:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791",
+      "tags": [
+        "IT & Digitalisierung"
+      ],
+      "description": "Du bist kommunikativ, arbeitest gerne mit Menschen und interessierst dich für den Digitalbereich?Du möchtest neben deinem Studium etwas verdienen, hast aber kei...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-it-administrator-fachinformatiker-systemintegration-aichach-290655",
+      "title": "IT-Administrator / Fachinformatiker Systemintegration m/w/d",
+      "company": "Digitalagentur1 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Aichach, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:31:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/it-administrator-fachinformatiker-systemintegration-aichach-290655",
+      "tags": [
+        "IT & Digitalisierung"
+      ],
+      "description": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung &amp; Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei un...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-367347",
+      "title": "Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum",
+      "company": "Digitalagentur1 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Aichach, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:31:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-367347",
+      "tags": [
+        "IT & Digitalisierung"
+      ],
+      "description": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung &amp; Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei un...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
+      "title": "Praktikant / Werkstudent Founder's Associate (m/w/d) – München / Berlin / Remote",
+      "company": "Walter360 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:20:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
+      "tags": [
+        "Property",
+        "college coursework completed"
+      ],
+      "description": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen.Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. U...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-operations-munchen-berlin-404619",
+      "title": "Werkstudent Operations (m/w/d) – München / Berlin",
+      "company": "Walter360 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-30T00:20:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/werkstudent-operations-munchen-berlin-404619",
+      "tags": [
+        "Property",
+        "college coursework completed"
+      ],
+      "description": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen.Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. U...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-manager-business-biodiversity-referent-wirtschaft-biodiversitat-berlin-213685",
+      "title": "Senior Manager Business & Biodiversity / Referent Wirtschaft & Biodiversität (m/w/d)",
+      "company": "Biodiversity in Good Company",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/founders-associate-new-venture-berlin-450314",
+      "published_at": "2026-11-29T22:30:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/biodiversity-in-good-company/senior-manager-business-biodiversity-referent-wirtschaft-biodiversitat-berlin-213685",
       "tags": [
-        "Headquarter Growth"
+        "Public Relations",
+        "Corporate Communication"
       ],
-      "description": "Enpal ist Deutschlands führendes Energie-Tech-Unternehmen. Unsere integrierte Plattform – Solar, Speicher, Wallbox, Smart Meter, Wärmepumpe, Dämmung – vernetzt ...",
+      "description": "Die 'Biodiversity in Good Company' Initiative e.V. (BiGCI) ist das nationale branchenübergreifende Unternehmensnetzwerk, dessen Mitglieder sich für die Erhaltun...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudentin-booking-managerin-berlin-89290",
-      "title": "Werkstudent:in Booking Manager:in (w/m/d)",
-      "company": "Enpal",
+      "id": "arbeit-werkstudent-affiliate-marketing-partner-management-nidderau-345047",
+      "title": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)",
+      "company": "Nature Heart NEM GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
+      "category": "marketing",
+      "location": "Nidderau",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-11-29T22:30:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/werkstudent-affiliate-marketing-partner-management-nidderau-345047",
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "description": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)Werkstudententätigkeit · Teilzeit · Remote Gemeinsam für natürliche Gesundheit – von Herz zu HerzBei...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-kaufmannische-assistenz-in-teilzeit-kriftel-299684",
+      "title": "Kaufmännische Assistenz (m/w/d) in Teilzeit",
+      "company": "BSIK Engineering & Consulting GmbH",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Kriftel",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/werkstudentin-booking-managerin-berlin-89290",
+      "published_at": "2026-11-29T22:30:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bsik-engineering-consulting-gmbh/kaufmannische-assistenz-in-teilzeit-kriftel-299684",
       "tags": [
-        "Installation PV"
+        "Finance"
       ],
-      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "description": "Du siehst, wenn Zahlen nicht zusammenpassen. Und kümmerst dich darum.Ein Beleg fehlt. Eine Zahlung steht aus. In der Liquiditätsplanung zeichnet sich ein Engpas...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
-      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
-      "company": "EuBiA",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Düsseldorf",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T22:00:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
-      "tags": [
-        "Quality Management"
-      ],
-      "description": "Festanstellung · Der Leitung Qualitätsmanagement direkt unterstellt · Eintritt nach Absprache„Jeden Tag einen Menschen in eine sinnstiftende Tätigkeit bringen.“...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-solutions-architect-46499",
-      "title": "Senior Solutions Architect",
-      "company": "mongodb",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499",
-      "tags": [
-        "Solutions Architecture",
-        "Growth EMEA"
-      ],
-      "description": "&lt;p&gt;We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical ali...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-success-internship-hamburg-292409",
-      "title": "Customer Success Internship (f/m/d)",
-      "company": "bunch",
+      "id": "arbeit-senior-process-manager-hamburg-229057",
+      "title": "Senior Process Manager (m/w/d)",
+      "company": "logistik-consultants.de | Baykolog GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Hamburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
-      "tags": [
-        "Delivery"
-      ],
-      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure,...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-digital-content-creator-berlin-93617",
-      "title": "Digital Content Creator (f/m/d)",
-      "company": "Focused",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, DE",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/digital-content-creator-berlin-93617",
-      "tags": [
-        "Corporate Affairs"
-      ],
-      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A, the largest fully ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-control-systems-engineer-darmstadt-240098",
-      "title": "Principal Control Systems Engineer (f/m/d)",
-      "company": "Focused",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Darmstadt, DE",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-success-manager-renewable-supply-berlin-138445",
-      "title": "Customer Success Manager - Renewable Supply",
-      "company": "trawa",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+      "published_at": "2026-11-29T22:30:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-process-manager-hamburg-229057",
       "tags": [
         "Business Operations"
       ],
-      "description": "Customer Success Manager - Renewable SupplyFestanstellung · Vollzeit · Berlin (HQ)Unsere Mission für dichDu willst nicht „nur“ Accounts betreuen, sondern echte ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-operations-engineer-24-7-berlin-377418",
-      "title": "Customer Operations Engineer 24/7 (w/m/d)",
-      "company": "IONOS SE",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418",
-      "tags": [
-        "IT"
-      ],
-      "description": "Über IONOS\nBei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-linux-system-administrator-defense-products-karlsruhe-340416",
-      "title": "Linux System Administrator (w/m/d) Defense Products",
-      "company": "IONOS SE",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Karlsruhe",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
-      "tags": [
-        "System and Network Administration"
-      ],
-      "description": "Über IONOS\nBei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-medical-research-content-marketing-praktikum-berlin-372524",
-      "title": "Medical Research & Content Marketing (m/w/d) Praktikum",
-      "company": "GETHR",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-28T21:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-372524",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "The future of health needs better storytelling.Du möchtest nicht einfach nur Texte schreiben, sondern Wissen vermitteln, komplexe Themen verständlich machen und...",
+      "description": "Unser Kunde ist ein weltweit operierender Full-Service-Logistikdienstleister. Innovationskraft, flache Hierarchien und neue Technologien zeichnen das moderne Un...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
