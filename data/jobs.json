@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:06:46.011Z",
+  "updated_at": "2026-12-02T19:13:59.228Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-01T13:06:46.011Z",
+      "published_at": "2026-12-02T19:13:59.227Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-01T13:06:46.011Z",
+      "published_at": "2026-12-02T19:13:59.227Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-01T13:06:46.011Z",
+      "published_at": "2026-12-02T19:13:59.227Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -373,278 +373,276 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-customer-care-representative-w-m-d-berlin-4613",
-      "title": "Customer Care Representative (w, m, d)",
-      "company": "Pamono GmbH",
+      "id": "arbeit-pflicht-praktikum-praxissemester-design-marketing-stuttgart-383322",
+      "title": "(Pflicht-) Praktikum / Praxissemester Design & Marketing (m/w/d)",
+      "company": "TaxIt Consulting GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Stuttgart",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T17:31:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/taxit-consulting-gmbh/pflicht-praktikum-praxissemester-design-marketing-stuttgart-383322",
+      "tags": [
+        "Graphic Arts and Communication Design"
+      ],
+      "description": "Wir haben ambitionierte Ziele.Werde ein Teil davon.Von 0 auf 40 Teammitglieder – in fünf Jahren. Wir gehören als Mix aus Strategieberatung und Kreativagentur zu...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-vp-of-operations-berlin-189819",
+      "title": "VP of Operations",
+      "company": "Cypher Consulting Europe",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pamono-gmbh/customer-care-representative-w-m-d-berlin-4613",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "About PAMONOPAMONO is one of Europe’s leading online marketplaces for unique antiques, vintage and modern furniture, as well as accessories. Based on the idea t...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-wordpress-webentwicklerin-karlsruhe-481259",
-      "title": "WordPress-Webentwickler:in",
-      "company": "DIGITALEWEGE GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Karlsruhe",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/digitalewege-gmbh/wordpress-webentwicklerin-karlsruhe-481259",
-      "tags": [
-        "Web Development"
-      ],
-      "description": "Das sind wir:Digitalewege ist eine kleine inhabergeführte Softwareschmiede, bestehend aus vier Mitstreitern. Digitalewege programmiert, schiebt Pixel und manage...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-leitung-produktmanagement-bremen-259891",
-      "title": "Leitung Produktmanagement (w/m/d)",
-      "company": "strategie:p personalberatung",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bremen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/strategiep-personalberatung/leitung-produktmanagement-bremen-259891",
-      "tags": [
-        "Product Management"
-      ],
-      "description": "Verantwortung für innovative Produkte und Lösungen in einem innovativen Familienunternehmen - das ist deine Welt? Dann bist du hier richtig. Unser Kunde ist ein...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-it-systemadministrator-bremen-442992",
-      "title": "IT-Systemadministrator (m/w/d)",
-      "company": "strategie:p personalberatung",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bremen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/strategiep-personalberatung/it-systemadministrator-bremen-442992",
-      "tags": [
-        "System and Network Administration"
-      ],
-      "description": "IT-Infrastruktur im MittelstandDigitale Zukunft im Mittelstand mitgestalten - das ist deine Mission? Dann bist du hier richtig. Unser Kunde ist ein mittelständi...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-social-media-manager-und-content-creator-berlin-177270",
-      "title": "Social Media Manager und Content Creator (m/w/d)",
-      "company": "MAGYC DRINKS GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/magyc-drinks-gmbh/social-media-manager-und-content-creator-berlin-177270",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "MAGYC DRINKS GmbH | Vollzeit | Berlin (Hybrid) | UnbefristetMAGYC ist eine junge und aufstrebende Energy-Drink-Marke. Wir wollen nicht einfach nur ein weiteres ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-international-sales-manager-x-software-for-insurances-berlin-405403",
-      "title": "International Sales Manager (f/m/d/x) Software for Insurances",
-      "company": "EMIL Group GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/international-sales-manager-x-software-for-insurances-berlin-405403",
-      "tags": [
-        "Business Development"
-      ],
-      "description": "YOUR ROLE\nWe are growing beyond the DACH region and are looking for an International Sales Manager (f/m/d/x) to win our first customers in new European markets....",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-referentin-fur-politische-kommunikation-und-leitung-des-buros-der-humanistische-vereinigung-berlin-98201",
-      "title": "Referent*in für politische Kommunikation und Leitung des Büros der Humanistische Vereinigung",
-      "company": "Humanistische Vereinigung K.d.ö.R.",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/humanistische-vereinigung-kdor/referentin-fur-politische-kommunikation-und-leitung-des-buros-der-humanistische-vereinigung-berlin-98201",
-      "tags": [
-        "Public Relations",
-        "Corporate Communication"
-      ],
-      "description": "Die Humanistische Vereinigung K.d.ö.R. sucht zum nächstmöglichen Zeitpunkteine*n Referent*in für politische Kommunikation mit der Aufgabe der Leitung unseres Be...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-security-sales-engineer-german-c1-berlin-224522",
-      "title": "Security Sales Engineer (m/w/d) German C1",
-      "company": "LocateRisk GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/locaterisk-gmbh/security-sales-engineer-german-c1-berlin-224522",
-      "tags": [
-        "Remote",
-        "Sales Engineer"
-      ],
-      "description": "Du begeisterst dich für IT-Sicherheit, innovative Technologien und den direkten Austausch mit Kunden? Du möchtest dein technisches Fachwissen mit deinen kommuni...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikum-im-online-marketing-sales-webdesign-seo-sem-influencer-marketing-magdeburg-199122",
-      "title": "Praktikum im Online-Marketing & Sales: Webdesign / SEO / SEM / Influencer Marketing",
-      "company": "DRIVAR®",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Magdeburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/drivar/praktikum-im-online-marketing-sales-webdesign-seo-sem-influencer-marketing-magdeburg-199122",
-      "tags": [
-        "Online Marketing"
-      ],
-      "description": "Werde Teil der Erfolgsgeschichte von DRIVAR® - Dem Airbnb für Luxusautos! Bereits seit 2017 haben wir die Welt der Sportwagen, Oldtimer und Luxusuautos mit unse...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-kaufmannischer-betriebsmanager-agrarwirtschaft-lebensmittelproduktion-eschenburg-339674",
-      "title": "Kaufmännischer Betriebsmanager (m/w/d) - Agrarwirtschaft & Lebensmittelproduktion",
-      "company": "farmconnect",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Eschenburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/farmconnect/kaufmannischer-betriebsmanager-agrarwirtschaft-lebensmittelproduktion-eschenburg-339674",
+      "published_at": "2026-12-02T17:31:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cypher-consulting-europe/vp-of-operations-berlin-189819",
       "tags": [
         "Directors",
         "Chief Executives"
       ],
-      "description": "Du hast ein gutes Gespür für Zahlen, wirtschaftliche Zusammenhänge und effiziente Abläufe? Gleichzeitig interessierst du dich für Landwirtschaft und nachhaltige...",
+      "description": "VP of Operations (Berlin, permanent)About our clientOur client is a leading digital bank, fully licensed in Germany and active across more than 20 markets. Its ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-support-engineer-omnissa-workspace-one-uem-berlin-371166",
-      "title": "(Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d)",
-      "company": "evoila Frankfurt GmbH",
+      "id": "arbeit-director-of-customer-operations-berlin-395760",
+      "title": "Director of Customer Operations",
+      "company": "Cypher Consulting Europe",
       "company_logo": "",
       "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T17:31:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cypher-consulting-europe/director-of-customer-operations-berlin-395760",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Director of Customer Operations (Berlin, permanent)About the roleOur client, a leading digital bank, is looking for a Director of Customer Operations to lead it...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-graphic-designer-gym-sportswear-berlin-299868",
+      "title": "Graphic Designer (m/w/d) – Gym- & Sportswear",
+      "company": "Angelgym GmbH",
+      "company_logo": "",
+      "category": "design",
       "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T11:00:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/evoila-frankfurt-gmbh/senior-support-engineer-omnissa-workspace-one-uem-berlin-371166",
+      "published_at": "2026-12-02T17:31:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angelgym-gmbh/graphic-designer-gym-sportswear-berlin-299868",
       "tags": [
         "Remote",
-        "Helpdesk"
+        "Graphic Arts and Communication Design"
       ],
-      "description": "(Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d) – Hybrid / RemoteKarriere bei der evoila Ingolstadt GmbHDu möchtest dein nächstes Karrierelevel erre...",
+      "description": "EinleitungMoin, wir sind Angelgym. Endlich lernen wir uns mal persönlich kennen!Angelgym ist eine junge Gymwear Brand aus Hannover. Wir machen Bekleidung für Le...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-junior-it-systemadministrator-hamburg-322456",
-      "title": "Junior IT Systemadministrator (m/w/d)",
-      "company": "FKS IT GmbH & Co. KG",
+      "id": "arbeit-werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423",
+      "title": "Werkstudent (m/w/d) Influencer Marketing & Brand Ambassador Management",
+      "company": "Naughty Nuts",
       "company_logo": "",
       "category": "tech",
-      "location": "Hamburg",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T10:31:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/fks-it-gmbh-co-kg/junior-it-systemadministrator-hamburg-322456",
+      "published_at": "2026-12-02T17:31:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/naughty-nuts/werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423",
       "tags": [
-        "Helpdesk"
+        "Social Media Manager"
       ],
-      "description": "Sie verfügen über ein gutes technisches Verständnis und unterstützen Kolleginnen und Kollegen gerne bei IT‑Fragestellungen? Dann werden Sie Teil unseres Teams!A...",
+      "description": "Naughty Nuts ist ein junges und dynamisches Startup, das sich auf hochwertige Nussprodukte spezialisiert hat. Unser Ziel: die besten und „naughtyesten“ Nussprod...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-projektleiter-und-administrator-sap-ectr-im-anlagenbau-1738-karlsruhe-318482",
-      "title": "Projektleiter und Administrator (w/m/d) SAP ECTR im Anlagenbau (1738)",
-      "company": "BRÜGGEN ENGINEERING GmbH",
+      "id": "arbeit-werkstudent-it-administration-dortmund-304651",
+      "title": "Werkstudent IT-Administration (m/w/d)",
+      "company": "Loopario",
       "company_logo": "",
       "category": "tech",
-      "location": "Karlsruhe",
+      "location": "Dortmund",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T10:31:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bruggen-engineering-gmbh/projektleiter-und-administrator-sap-ectr-im-anlagenbau-1738-karlsruhe-318482",
-      "tags": [
-        "SAP/ERP Consulting",
-        "Development"
-      ],
-      "description": "Ihre Karriere in der Digitalisierung und Optimierung technischer Engineering-Prozesse.Bei BRÜGGEN ENGINEERING verantworten Sie die Einführung und Weiterentwickl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-crm-marketing-managerin-berlin-momox-fashion-230213",
-      "title": "Senior CRM Marketing Manager:in (m/w/d) Berlin | momox fashion",
-      "company": "momox",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T10:31:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/momox/senior-crm-marketing-managerin-berlin-momox-fashion-230213",
-      "tags": [
-        "CRM",
-        "Direct Marketing"
-      ],
-      "description": "Unsere Mission\nWir haben es uns zur Aufgabe gemacht, unseren Planeten zu retten – ein Second Hand Produkt nach dem anderen.  \nmomox fashion ist unser Online-Sho...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-system-engineer-microsoft-365-windows-server-active-directory-hamburg-217670",
-      "title": "System Engineer (M/W/D) Microsoft 365, Windows Server & Active Directory",
-      "company": "FKS IT GmbH & Co. KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T10:31:07.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/fks-it-gmbh-co-kg/system-engineer-microsoft-365-windows-server-active-directory-hamburg-217670",
+      "published_at": "2026-12-02T17:00:57.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/loopario/werkstudent-it-administration-dortmund-304651",
       "tags": [
         "System and Network Administration"
       ],
-      "description": "Im Service Operations Team stellen Sie gemeinsam den stabilen und sicheren Betrieb moderner IT-Infrastrukturen sicher. Ihr Schwerpunkt liegt auf der Administrat...",
+      "description": "Du studierst IT und willst echte Praxiserfahrung sammeln, statt nur Theorie zu pauken?Dann bist du bei uns genau richtig! Wir suchen einen Werkstudenten für die...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-283879",
+      "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)!",
+      "company": "TenMedia GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:31:03.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-283879",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "TenMedia ist ein erfolgreiches Softwareunternehmen im Herzen Berlins. Wir sind seit über 14 Jahren auf den Betrieb und die Entwicklung von Individualsoftware sp...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-44140",
+      "title": "Projektassistenz für Softwareprojekte (m/w/d) | Teilzeit/Vollzeit",
+      "company": "TenMedia GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:31:02.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-44140",
+      "tags": [
+        "Project Management"
+      ],
+      "description": "Seit über 14 Jahren entwickeln wir bei TenMedia Individualsoftware für Mittelstand, öffentliche Hand und KRITIS-Betreiber. Unsere Software läuft dort, wo Ausfäl...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sps-softwareentwicklerin-norderstedt-136600",
+      "title": "SPS-Softwareentwickler:in (m/w/d)",
+      "company": "ee technik gmbh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Norderstedt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:20:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ee-technik-gmbh/sps-softwareentwicklerin-norderstedt-136600",
+      "tags": [
+        "Engineering",
+        "high school coursework"
+      ],
+      "description": "Zur Verstärkung unseres DEA-Regler Teams suchen wir Dich als SPS-Softwareentwickler:in. Du entwickelst die Regelungssoftware unserer EZA-/DEA-Regler in Beckhoff...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-chief-marketing-officer-for-d2c-brand-munich-271295",
+      "title": "Chief Marketing Officer (m/f/d) for D2C-Brand",
+      "company": "Start To Finish Consulting GmbH",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/chief-marketing-officer-for-d2c-brand-munich-271295",
+      "tags": [
+        "Online Marketing"
+      ],
+      "description": "We are Start to Finish.No company can grow without the right team. That's why we help e-commerce, SaaS and mid-sized companies like Snocks, Bears with Benefits,...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ai-solution-engineer-e-commerce-munich-387918",
+      "title": "AI Solution Engineer (m/w/d) – E-Commerce",
+      "company": "creativestyle GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/creativestyle-gmbh/ai-solution-engineer-e-commerce-munich-387918",
+      "tags": [
+        "Consulting",
+        "Engineering"
+      ],
+      "description": "Vorweg, damit wir uns die Zeit sparen: Diese Rolle ist neu bei uns. Du verbindest Beratung, Technik und Prototyping – und bist dabei schneller als jede Folie.We...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-mitarbeiterin-qualitatssicherung-grafschaft-401511",
+      "title": "Senior Mitarbeiter:in Qualitätssicherung (w/m/d)",
+      "company": "Frugalis GmbH & Co. KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Grafschaft",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/senior-mitarbeiterin-qualitatssicherung-grafschaft-401511",
+      "tags": [
+        "Quality Management"
+      ],
+      "description": "IHRE AUFGABENAls Senior Mitarbeiter:in in der Qualitätssicherung übernehmen Sie eine verantwortungsvolle Rolle bei der Sicherstellung und kontinuierlichen Weite...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-kaufmannische-assistenz-mit-schwerpunkt-forderungsmanagement-sekretariat-aschaffenburg-388613",
+      "title": "Kaufmännische Assistenz (m/w/d) mit Schwerpunkt Forderungsmanagement & Sekretariat",
+      "company": "Emrich Wangler Herrmann PartG mbB",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Aschaffenburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:03.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emrich-wangler-herrmann-partg-mbb/kaufmannische-assistenz-mit-schwerpunkt-forderungsmanagement-sekretariat-aschaffenburg-388613",
+      "tags": [
+        "Accounts Receivable"
+      ],
+      "description": "Wir stellen uns vor.Wir sind EWH, eine Kanzlei mit rund 50 Kollegen an zwei Standorten in Aschaffenburg und Lohr. Unser Anspruch ist es, Mandanten praxisnah, lö...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-product-manager-endpoint-management-soest-331778",
+      "title": "Product Manager Endpoint Management (m/w/d)",
+      "company": "Aagon GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Soest",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:03.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/aagon-gmbh/product-manager-endpoint-management-soest-331778",
+      "tags": [
+        "Product Management"
+      ],
+      "description": "Über Aagonacmp ist das UEM-Produkt von Aagon und im DACH-Raum bei rund 2.800 Kunden im Einsatz, von reinen Windows-Umgebungen im Mittelstand bis zu gemischten I...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-backend-engineer-rust-graph-databases-berlin-211284",
+      "title": "Senior Backend Engineer (Rust, Graph Databases) (f/m/d)",
+      "company": "SPREAD GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T16:01:03.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-backend-engineer-rust-graph-databases-berlin-211284",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Short Description\nSPREAD builds the Engineering Intelligence platform for companies that design complex products. We connect PLM, requirements, software, test a...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
