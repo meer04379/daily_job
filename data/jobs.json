@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:53:23.434Z",
+  "updated_at": "2026-12-04T12:05:48.381Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-03T22:53:23.434Z",
+      "published_at": "2026-12-04T12:05:48.381Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-03T22:53:23.434Z",
+      "published_at": "2026-12-04T12:05:48.381Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-03T22:53:23.434Z",
+      "published_at": "2026-12-04T12:05:48.381Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-1749306",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "company_logo": "https://remotive.com/job/1749306/logo",
+      "category": "tech",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$20k -$35k",
+      "published_at": "2026-12-02T20:02:27",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "tags": [
+        "accounting",
+        "excel",
+        "research",
+        "data analysis"
+      ],
+      "description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a fre...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091165",
@@ -352,294 +373,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091166",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "company_logo": "https://remotive.com/job/2091166/logo",
-      "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14/hour",
-      "published_at": "2026-11-04T13:39:06",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
-      "tags": [
-        "android",
-        "ios",
-        "social media",
-        "AI/ML"
-      ],
-      "description": " \nWe are looking for an independent, flexible, remote opportunity where you can help improve AI-powered search technology from the comfort of your home? If you'...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-medical-research-content-marketing-praktikum-berlin-24049",
+      "title": "Medical Research & Content Marketing (m/w/d) Praktikum",
+      "company": "GETHR",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T11:01:03.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-24049",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "The future of health needs better storytelling.Du möchtest nicht einfach nur Texte schreiben, sondern Wissen vermitteln, komplexe Themen verständlich machen und...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-capture-manager-defence-technology-berlin-102189",
+      "title": "Senior Capture Manager – Defence Technology (m/f/d)",
+      "company": "GETHR",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
+      "published_at": "2026-12-04T11:01:02.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gethr/senior-capture-manager-defence-technology-berlin-102189",
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "Remote",
+        "Business Development"
       ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
+      "description": "International Defence Tech | Director-Level OpportunityAbout the opportunityOn behalf of our client, an innovative international technology company operating at...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-detection-security-automation-engineer-bonn-78010",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-social-media-content-creation-asthetik-longevity-pflichtpraktikum-berlin-471601",
+      "title": "Social Media & Content Creation (m/f/d) Ästhetik & Longevity Pflichtpraktikum",
+      "company": "GETHR",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Berlin",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
+      "published_at": "2026-12-04T11:01:02.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gethr/social-media-content-creation-asthetik-longevity-pflichtpraktikum-berlin-471601",
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "Social Media Manager"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "Medizin I Pflichtpraktikum Social Media & Content Creation (m/w/d)Don't just create content. Help build a brand.Du möchtest später nicht einfach nur Social Medi...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-ai-software-developer-m-w-d-bonn-54745",
+      "title": "AI & Software Developer (m / w / d)",
+      "company": "prettyTELCO GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Bonn",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
+      "published_at": "2026-12-04T11:01:02.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/ai-software-developer-m-w-d-bonn-54745",
       "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
+        "Software Development"
       ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
+      "description": "Was prettyTELCO von anderen Personalvermittlungen abhebt, ist unser Fokus auf die Vermittlung von Menschen, die nicht nur fachlich qualifiziert sind, sondern au...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-hr-business-partner-berlin-109534",
-      "title": "Senior HR Business Partner (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-hr-business-partner-berlin-109534",
-      "tags": [
-        "People and Culture"
-      ],
-      "description": "TYTAN TechnologiesThe PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundar...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-solutions-architect-munich-218777",
-      "title": "Junior Solutions Architect (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/junior-solutions-architect-munich-218777",
-      "tags": [
-        "Commercial and Sales"
-      ],
-      "description": "TYTAN TechnologiesThe PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundar...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-munich-432209",
-      "title": "Account Executive",
-      "company": "TechBiz Global GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/account-executive-munich-432209",
-      "tags": [
-        "Sales"
-      ],
-      "description": "At TechBiz Global, we are providing recruitment service to our TOP clients from our portfolio. We are currently seeking Account Executive to join one of our cli...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-dach-germany-335761",
-      "title": "Senior Account Executive - DACH",
-      "company": "Veracode",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:45:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/veracode/senior-account-executive-dach-germany-335761",
-      "tags": [],
-      "description": "Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market?  Look no further than Veracode!&nbsp;...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-backend-engineer-golang-business-account-berlin-164496",
-      "title": "Senior Backend Engineer (Golang) - Business Account",
-      "company": "SumUp",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:45:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-backend-engineer-golang-business-account-berlin-164496",
-      "tags": [],
-      "description": "In the Global Manage My Money Tribe, we are building the infrastructure and core services needed to provide our merchants with a business account that empowers ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-enterprise-dach-germany-34350",
-      "title": "Account Executive (Enterprise), DACH",
-      "company": "Redis",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/redis/account-executive-enterprise-dach-germany-34350",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Who we areWe're Redis. We built the product that runs the fast apps our world runs on. (If you checked the weather, used your credit card, or looked at your fli...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-global-client-lead-hamburg-122327",
-      "title": "Global Client Lead",
-      "company": "Jellyfish",
+      "id": "arbeit-produkt-manager-saas-hamburg-202507",
+      "title": "Produkt-Manager | SaaS (m/w/d)",
+      "company": "everii Group GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Hamburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jellyfish/global-client-lead-hamburg-122327",
+      "published_at": "2026-12-04T11:01:01.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/everii-group-gmbh/produkt-manager-saas-hamburg-202507",
       "tags": [
-        "Client Management"
+        "Product Management"
       ],
-      "description": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and v...",
+      "description": "Work @ everiiDu denkst Produkte nicht in Features, sondern vom echten Bedarf der Nutzer aus? Du willst Strategie, Kundenfeedback und technische Möglichkeiten zu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-gtm-sourcer-246207",
-      "title": "Senior GTM Sourcer",
-      "company": "Listenlabs",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/listenlabs/remote-senior-gtm-sourcer-246207",
-      "tags": [
-        "HR"
-      ],
-      "description": "TL;DR: We’re looking for a contract Senior GTM Sourcer to build our sales pipeline from the ground up, starting with Account Executives. You’ll find and engage ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-engineer-berlin-214580",
-      "title": "AI Engineer",
-      "company": "Knowunity GmbH",
+      "id": "arbeit-senior-fullstack-software-engineer-analyze-report-berlin-172992",
+      "title": "Senior Fullstack Software Engineer, Analyze & Report (f/m/d)",
+      "company": "Solactive AG",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/ai-engineer-berlin-214580",
+      "published_at": "2026-12-04T11:01:01.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-fullstack-software-engineer-analyze-report-berlin-172992",
       "tags": [
-        "Engineering"
+        "Software Development"
       ],
-      "description": "Every student on Earth deserves what only the lucky few get today: a brilliant tutor who knows them, believes in them and shows up every day. We are building th...",
+      "description": "Company Description\nSince its creation in 2007 in the financial city of Frankfurt am Main, Solactive AG has grown to one of the key players in the indexing spac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-manager-business-development-munich-393905",
-      "title": "Senior Manager – Business Development (f/m/d)",
-      "company": "Munich Electrification",
+      "id": "arbeit-lead-software-engineer-energie-startup-cologne-255878",
+      "title": "(Lead-) Software Engineer / Energie-Startup (m/w/d)",
+      "company": "Gridty",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/senior-manager-business-development-munich-393905",
+      "published_at": "2026-12-04T10:31:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gridty/lead-software-engineer-energie-startup-cologne-255878",
       "tags": [
-        "Munich Electrification"
+        "Software Development"
       ],
-      "description": "About Munich ElectrificationMunich Electrification is an innovative company founded with the aim of accelerating the transition to electric and connected mobili...",
+      "description": "About the jobWir bei Gridty entwickeln eine KI-Plattform, die Unternehmen dabei unterstützt, ihren Energieverbrauch intelligent zu analysieren und nachhaltig zu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-customer-success-manager-berlin-472280",
-      "title": "Customer Success Manager",
-      "company": "Peec AI",
+      "id": "arbeit-technical-account-manager-b2b-mcptt-mobilfunk-cologne-474170",
+      "title": "Technical Account Manager (m/w/d) B2B MCPTT / Mobilfunk",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/technical-account-manager-b2b-mcptt-mobilfunk-cologne-474170",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Was prettyTELCO von anderen Personalvermittlungen abhebt, ist unser Fokus auf die Vermittlung von Menschen, die nicht nur fachlich qualifiziert sind, sondern au...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-it-administrator-in-der-workplace-verwaltung-ehingen-141596",
+      "title": "Senior IT-Administrator in der Workplace-Verwaltung (m/w/d)",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Ehingen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/senior-it-administrator-in-der-workplace-verwaltung-ehingen-141596",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "Was prettyTELCO von anderen Personalvermittlungen abhebt, ist unser Fokus auf die Vermittlung von Menschen, die nicht nur fachlich qualifiziert sind, sondern au...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-key-account-manager-ausrichtung-vertrieb-cologne-155679",
+      "title": "Key Account Manager (m/w/d) - Ausrichtung Vertrieb",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/key-account-manager-ausrichtung-vertrieb-cologne-155679",
+      "tags": [
+        "Business Development"
+      ],
+      "description": "Sie sind ein echter Hunter (m/w/d), erkennen Geschäftspotenziale frühzeitig und begeistern Kunden für innovative technische Lösungen? Der Aufbau neuer Kundenbez...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-personalberater-vermittlung-von-talenten-und-unternehmen-reken-24439",
+      "title": "Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Reken",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/personalberater-vermittlung-von-talenten-und-unternehmen-reken-24439",
+      "tags": [
+        "Recruitment and Selection"
+      ],
+      "description": "Wir suchen Dich, wenn Du gerne Menschen zu tollen Jobs verhilfst. 🚀Du passt zu uns, wenn Du gerne Verantwortung für Dein Handeln übernimmst. 👍🏼Wir suchen Dic...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-it-systemadministrator-holzkirchen-197708",
+      "title": "(Senior) IT-Systemadministrator (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Holzkirchen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/senior-it-systemadministrator-holzkirchen-197708",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "Für unser Partnerunternehmen in Holzkirchen suchen wir Sie zum nächstmöglichen Zeitpunkt als (Senior) IT-Systemadministrator (m/w/d). Sie erwartet ein kollegial...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikantin-business-development-ceo-office-berlin-171985",
+      "title": "Praktikant:in Business Development (m/w/d) - CEO Office",
+      "company": "1KOMMA5˚",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/customer-success-manager-berlin-472280",
+      "published_at": "2026-12-04T10:31:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-business-development-ceo-office-berlin-171985",
       "tags": [
-        "Customer Experience"
+        "Business Operations"
       ],
-      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search...",
+      "description": "1KOMMA5°\nBei 1KOMMA5° bauen wir Europas führende Energie-Software-Plattform “Heartbeat” und schaffen so ein virtuelles Kraftwerk, das Photovoltaik, Stromspeiche...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-hr-lead-berlin-196978",
+      "title": "HR Lead (m/w/d)",
+      "company": "M2. technology & project consulting GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/m2-technology-project-consulting-gmbh/hr-lead-berlin-196978",
+      "tags": [
+        "Personnel Specialist"
+      ],
+      "description": "Bei M2 bist du als HR Lead die zentrale Schnittstelle unserer Organisation. Du findest die richtigen Talente, begleitest unsere Mitarbeitenden vom ersten Tag an...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-lead-produktentwicklung-innovation-food-berlin-654",
+      "title": "Lead Produktentwicklung & Innovation Food (m/w/d)",
+      "company": "erdbär GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-04T10:31:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/erdbar-gmbh/lead-produktentwicklung-innovation-food-berlin-654",
+      "tags": [
+        "Product Management"
+      ],
+      "description": "Deine Rolle bei erdbär:Du bringst unsere Produkte auf die nächste Stufe: markengerecht, zielgruppenrelevant und mit ordentlich Wirkung bei Kindern, Eltern und i...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
