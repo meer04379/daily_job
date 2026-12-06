@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:15:33.279Z",
+  "updated_at": "2026-12-06T04:53:34.497Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-05T05:15:33.279Z",
+      "published_at": "2026-12-06T04:53:34.497Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-05T05:15:33.279Z",
+      "published_at": "2026-12-06T04:53:34.497Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-05T05:15:33.279Z",
+      "published_at": "2026-12-06T04:53:34.497Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -355,290 +355,293 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-1185979",
-      "title": "Freelance Writer",
-      "company": "IAPWE",
-      "company_logo": "https://remotive.com/job/1185979/logo",
+      "id": "remotive-2091166",
+      "title": "Content Reviewer - United States",
+      "company": "TELUS Digital",
+      "company_logo": "https://remotive.com/job/2091166/logo",
       "category": "tech",
-      "location": "Worldwide",
+      "location": "USA",
       "type": "Remote",
-      "salary": "$50-$75 /hour",
-      "published_at": "2026-11-04T16:53:35",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "salary": "$14/hour",
+      "published_at": "2026-11-04T13:39:06",
+      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
       "tags": [
-        "REST"
+        "android",
+        "ios",
+        "social media",
+        "AI/ML"
       ],
-      "description": "Our organization is seeking content writers to create articles and blog posts on a variety of topics.\n \nThe rate of pay is $20 per 100 words (this comes out to ...",
+      "description": " \nWe are looking for an independent, flexible, remote opportunity where you can help improve AI-powered search technology from the comfort of your home? If you'...",
       "verified": true,
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-principal-business-development-manager-emea-dach-bremen-206164",
-      "title": "Principal Business Development Manager (EMEA + DACH)",
-      "company": "Constructor Labs",
+      "id": "arbeit-senior-manager-revenue-operations-dashos-emea-berlin-417469",
+      "title": "Senior Manager, Revenue Operations, DashOS EMEA",
+      "company": "Woltglobal2",
       "company_logo": "",
       "category": "tech",
-      "location": "Bremen",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor-labs/principal-business-development-manager-emea-dach-bremen-206164",
+      "published_at": "2026-12-06T03:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/woltglobal2/senior-manager-revenue-operations-dashos-emea-berlin-417469",
       "tags": [
-        "Content Creation"
+        "DashOS Strategy & Operations"
       ],
-      "description": "&lt;h2&gt;About us&lt;/h2&gt;\n&lt;p&gt;&lt;a href=&quot;https://constructorlabs.org/&quot;&gt;Constructor Labs&lt;/a&gt; is the research arm of Constructor Know...",
+      "description": "&lt;h2&gt;About the Team&lt;/h2&gt;\n&lt;p&gt;DashOS is DoorDash&#39;s merchant technology platform. It brings together the products restaurants and local busine...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-crm-lifecycle-consultant-108814",
-      "title": "Senior CRM Lifecycle Consultant (d/f/m)",
-      "company": "dept",
+      "id": "arbeit-werkstudent-bad-salzungen-83704",
+      "title": "Werkstudent (m/w/d)",
+      "company": "WerraEnergie GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Bad Salzungen, Thüringen, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T03:51:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-83704",
+      "tags": [
+        "Werraenergie GmbH"
+      ],
+      "description": "  Find more English Speaking Jobs in Germany on Arbeitnow...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-account-manager-dach-munich-59687",
+      "title": "Senior Account Manager DACH",
+      "company": "Perk",
       "company_logo": "",
       "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dept/senior-crm-lifecycle-consultant-108814",
-      "tags": [
-        "CRM/Marketing Automation"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;Senior CRM Lifecycle Consultant (d/f/m)&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Germany, hybrid/remote&lt;/p&gt;\n&lt;p&gt;...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-security-grc-engineer-76249",
-      "title": "Senior Security GRC Engineer",
-      "company": "mozilla",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-security-grc-engineer-76249",
-      "tags": [
-        "Core Services"
-      ],
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&g...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-cloud-native-senior-architect-portworx-emea-munich-127978",
-      "title": "Cloud Native Senior Architect, Portworx (EMEA)",
-      "company": "purestorage",
-      "company_logo": "",
-      "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-munich-127978",
-      "tags": [
-        "Services & Support"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-account-executive-commercial-east-germany-446792",
-      "title": "Account Executive, Commercial - East Germany",
-      "company": "purestorage",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-commercial-east-germany-446792",
+      "published_at": "2026-12-06T03:42:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/perk/senior-account-manager-dach-munich-59687",
       "tags": [
         "Sales"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion ...",
+      "description": "About UsPerk (formerly TravelPerk) is the intelligent platform for travel and spend management. Built to tackle the time-consuming, manual work that gets in the...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-software-engineer-containers-120070",
-      "title": "Senior Software Engineer, Containers",
-      "company": "chainguard",
+      "id": "arbeit-senior-account-manager-dach-berlin-344397",
+      "title": "Senior Account Manager DACH",
+      "company": "Perk",
       "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
+      "category": "marketing",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/chainguard/senior-software-engineer-containers-120070",
+      "published_at": "2026-12-06T03:42:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/perk/senior-account-manager-dach-berlin-344397",
       "tags": [
-        "R&D Engineering"
+        "Sales"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready build...",
+      "description": "About UsPerk (formerly TravelPerk) is the intelligent platform for travel and spend management. Built to tackle the time-consuming, manual work that gets in the...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-working-student-intern-gtm-ai-growth-development-hamburg-411526",
-      "title": "Working Student / Intern GTM AI Growth Development (f/m/d)",
-      "company": "plancraft",
+      "id": "arbeit-senior-influencer-marketing-manager-us-market-berlin-159172",
+      "title": "Senior Influencer Marketing Manager (m/f/d) | US Market",
+      "company": "Yepoda",
       "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg (hybrid)",
+      "category": "marketing",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526",
+      "published_at": "2026-12-06T03:42:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/senior-influencer-marketing-manager-us-market-berlin-159172",
       "tags": [
-        "Revenue Operations"
+        "Influencer Marketing"
       ],
-      "description": "OUR PURPOSE AT PLANCRAFTBuilding the backbone of European trades – together, with modern software and smart AI solutions.We don’t just develop software – we’re ...",
+      "description": "About YepodaClean K-Beauty Innovation. No compromises.Our mission is to bring Clean K-Beauty Innovations, from Korea straight to Europe, UK, and the US – withou...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-director-of-robotics-performance-eu-stuttgart-276012",
-      "title": "Director of Robotics Performance, EU",
-      "company": "Sereact GmbH",
+      "id": "arbeit-senior-concept-creative-berlin-306616",
+      "title": "Senior Concept Creative (m/f/d)",
+      "company": "Yepoda",
       "company_logo": "",
       "category": "tech",
-      "location": "Stuttgart Schockenriedstr. 17",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-of-robotics-performance-eu-stuttgart-276012",
+      "published_at": "2026-12-06T03:42:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/senior-concept-creative-berlin-306616",
+      "tags": [
+        "Brand & Communication"
+      ],
+      "description": "We’re looking for a creative storyteller to join our Brand Team: someone who comes up with big ideas and knows exactly how to communicate them.About YepodaClean...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-campaign-manager-berlin-414782",
+      "title": "Campaign Manager (m/f/d)",
+      "company": "Yepoda",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T03:42:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/campaign-manager-berlin-414782",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "About YepodaClean K-Beauty Innovation. No compromises.Our mission is to bring Clean K-Beauty Innovations, from Korea straight to Europe, UK, and the US – withou...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-head-of-supply-chain-berlin-231940",
+      "title": "Head of Supply Chain (m/f/d)",
+      "company": "Yepoda",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T03:42:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/head-of-supply-chain-berlin-231940",
       "tags": [
         "Operations"
       ],
-      "description": "Director of Robotics Performance, EUDirector of Robotics Performance (m/f/d) · Stuttgart, with frequent travel to customer sites across Europe · Reports to the ...",
+      "description": "About YepodaClean K-Beauty Innovation. No compromises.Our mission is to bring Clean K-Beauty Innovations, from Korea straight to Europe, UK, and the US – withou...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-executive-stuttgart-290989",
-      "title": "Account Executive (m/f/d)",
-      "company": "Sereact GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/account-executive-stuttgart-290989",
-      "tags": [
-        "G2M"
-      ],
-      "description": "Accounts Executive (m/f/d) · Stuttgart, Reomte first/Hybrid · Reports to the: VP Sales · Full-timeWho We Are:We build the intelligence that lets robots sense, r...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-systems-architect-munich-323170",
-      "title": "AI Systems Architect",
-      "company": "Sanovio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ai-systems-architect-munich-323170",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-devops-engineer-munich-184513",
-      "title": "DevOps Engineer",
-      "company": "Sanovio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/devops-engineer-munich-184513",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ux-designer-munich-6701",
-      "title": "UX Designer",
-      "company": "Sanovio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-vp-customer-success-munich-404791",
-      "title": "VP Customer Success (f/m/d)",
-      "company": "Manex AI GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/vp-customer-success-munich-404791",
-      "tags": [
-        "Revenue"
-      ],
-      "description": "About Us Manex AI is on a mission to enable autonomy for the world's leading organizations and is currently building autonomous factories. After raising our See...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-devops-engineer-ai-infrastructure-berlin-212124",
-      "title": "Senior DevOps Engineer AI / Infrastructure (w/m/d)",
-      "company": "Stackfuel",
+      "id": "arbeit-business-development-and-gtm-lead-preseed-proptech-rudi-berlin-65190",
+      "title": "Business Development and GTM Lead - PreSeed Proptech (Rudi)",
+      "company": "Founders Factory",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-212124",
+      "published_at": "2026-12-06T03:42:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/business-development-and-gtm-lead-preseed-proptech-rudi-berlin-65190",
       "tags": [
-        "Engineering"
+        "Berlin Studio"
       ],
-      "description": "Jedes Team hat KI. Nur wenige haben sie gemeistert. Wir Menschen sind gemacht, uns anzupassen. Aber KI entwickelt sich so rasant, dass die meisten Belegschaften...",
+      "description": "Rudi is building the AI knowledge and decision layer for the skilled trades.Today, diagnosing a technical fault often depends on who happens to be on site. Expe...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-fullstack-ai-engineer-berlin-186730",
-      "title": "Senior Fullstack AI Engineer (w/m/d)",
-      "company": "Stackfuel",
+      "id": "arbeit-expansion-lead-munich-11143",
+      "title": "Expansion Lead",
+      "company": "Tacto",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T03:42:57.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tacto/expansion-lead-munich-11143",
+      "tags": [
+        "Go-to-Market (GTM)"
+      ],
+      "description": "About TactoTacto builds Industrial AI for procurement in manufacturing. Built for industrial complexity. Designed to optimize every procurement decision.Over 50...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founding-account-executive-nordics-munich-106139",
+      "title": "Founding Account Executive – Nordics",
+      "company": "Tacto",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T03:42:57.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tacto/founding-account-executive-nordics-munich-106139",
+      "tags": [
+        "Go-to-Market (GTM)"
+      ],
+      "description": "About TactoTacto builds Industrial AI for procurement in manufacturing. Built for industrial complexity, designed to optimize every procurement decision.Over 50...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-business-operations-managerin-contracts-berlin-227057",
+      "title": "(Junior) Business Operations Manager:in – Contracts (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-05T03:43:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-186730",
+      "published_at": "2026-12-06T00:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/junior-business-operations-managerin-contracts-berlin-227057",
       "tags": [
-        "Engineering"
+        "Headquarter Growth"
       ],
-      "description": "Jedes Team hat KI. Nur wenige haben sie gemeistert. Wir Menschen sind gemacht, uns anzupassen. Aber KI entwickelt sich so rasant, dass die meisten Belegschaften...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-baubarkeitsanalystin-100-home-office-382001",
+      "title": "Baubarkeitsanalyst:in (w/m/d) - 100% Home Office",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T00:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-baubarkeitsanalystin-100-home-office-382001",
+      "tags": [
+        "Installation Wärmepumpe"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-montagevorbereitungsterminlerin-fur-warmepumpen-418453",
+      "title": "Montagevorbereitungsterminler:in für Wärmepumpen (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T00:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-montagevorbereitungsterminlerin-fur-warmepumpen-418453",
+      "tags": [
+        "Installation Wärmepumpe"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-partner-sales-manager-berlin-440877",
+      "title": "Partner Sales Manager (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-06T00:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/partner-sales-manager-berlin-440877",
+      "tags": [
+        "Sales"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
