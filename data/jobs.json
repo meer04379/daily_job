@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:15:38.026Z",
+  "updated_at": "2026-12-08T09:02:47.859Z",
   "total_count": 32,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-07T05:15:38.026Z",
+      "published_at": "2026-12-08T09:02:47.859Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-07T05:15:38.026Z",
+      "published_at": "2026-12-08T09:02:47.859Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-07T05:15:38.026Z",
+      "published_at": "2026-12-08T09:02:47.859Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,25 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2091168",
+      "title": "US Remote Patient Care Advocate (Customer Service)",
+      "company": "VXI Global Solutions",
+      "company_logo": "https://remotive.com/job/2091168/logo",
+      "category": "tech",
+      "location": "USA",
+      "type": "Remote",
+      "salary": "$25k - $35k",
+      "published_at": "2026-12-05T15:00:35",
+      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "tags": [
+        "healthcare",
+        "insurance"
+      ],
+      "description": "Job Title: Patient Care Advocate Job Location: RemoteAbout Us: We are a dedicated team focused on improving access to affordable prescription medications for pa...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-1185979",
@@ -333,311 +352,280 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091045",
-      "title": "Tier III Service Desk Engineer",
-      "company": "Unio Digital",
-      "company_logo": "https://remotive.com/job/2091045/logo",
-      "category": "tech",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-11-07T01:10:55",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "tags": [
-        "azure",
-        "cisco",
-        "security",
-        "video"
-      ],
-      "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Int...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-program-director-hardware-systems-all-genders-munich-bavaria-358130",
-      "title": "Program Director - Hardware Systems (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-enterprise-ai-information-architecture-lead-munich-163283",
+      "title": "Enterprise AI & Information Architecture Lead",
+      "company": "Tensordyne",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Munich, Bavaria, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/program-director-hardware-systems-all-genders-munich-bavaria-358130",
-      "tags": [
-        "OWE-V"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-manager-programmatic-mensch-dusseldorf-hamburg-487228",
-      "title": "Senior Manager Programmatic (Mensch)",
-      "company": "wppmedia",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Düsseldorf; Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-dusseldorf-hamburg-487228",
-      "tags": [
-        "Media Management & Delivery"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;WPP is the trusted growth partner for the wo...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-manager-programmatic-mensch-hamburg-349226",
-      "title": "Senior Manager Programmatic (Mensch)",
-      "company": "wppmedia",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-hamburg-349226",
-      "tags": [
-        "Media Management & Delivery"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;WPP is the trusted growth partner for the wo...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-talent-acquisition-partner-gtm-berlin-392761",
-      "title": "Talent Acquisition Partner - GTM (f/m/d)",
-      "company": "Moss",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/moss/talent-acquisition-partner-gtm-berlin-392761",
-      "tags": [
-        "Enablement"
-      ],
-      "description": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions.Our culture is what makes that possible: we pl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-software-development-ai-berlin-313078",
-      "title": "Werkstudent (m/w/d) - Software Development & AI",
-      "company": "Promos Consult Gmbh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:07.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/werkstudent-software-development-ai-berlin-313078",
-      "tags": [
-        "Künstliche Intelligenz",
-        "AI",
-        "Software Development",
-        "Entwicklung"
-      ],
-      "description": "Wenn du Spaß hast an ...der Entwicklung moderner Java-Anwendungen und der Arbeit an spannenden Software-Projekten,der Integration von KI-Technologien wie OpenAI...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113",
-      "title": "Senior SAP Consultant (m/w/d) - Real Estate Management (RE, RE-FX)",
-      "company": "Promos Consult Gmbh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:07.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113",
+      "published_at": "2026-12-08T07:45:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tensordyne/enterprise-ai-information-architecture-lead-munich-163283",
       "tags": [],
-      "description": "Your missionder Beratung unserer Kundinnen und Kunden bei der Einführung von immobilienwirtschaftlichen Lösungen basierend auf SAP ERP und PROMOS Softwareproduk...",
+      "description": "Location: Munich Area / Hybrid Arrangement Available&nbsp;\nDepartment: Business Operations / Enterprise Technology\nAbout Tensordyne:\nArtificial intelligence (AI...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-product-manager-ai-native-builder-berlin-7408",
-      "title": "Senior Product Manager (AI-native Builder)",
-      "company": "Menlo79 Gmbh",
+      "id": "arbeit-filialleiter-all-genders-lifestyle-brand-munster-303980",
+      "title": "Filialleiter (all genders) Lifestyle Brand",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Münster",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/filialleiter-all-genders-lifestyle-brand-munster-303980",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-filialleiter-all-genders-sport-lifestyle-brand-outlet-ochtrup-212824",
+      "title": "Filialleiter (all Genders) Sport/Lifestyle Brand Outlet",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Ochtrup",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/filialleiter-all-genders-sport-lifestyle-brand-outlet-ochtrup-212824",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-abteilungsleiter-all-genders-modefachhandel-nordhorn-268401",
+      "title": "Abteilungsleiter (all genders) Modefachhandel",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nordhorn",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleiter-all-genders-modefachhandel-nordhorn-268401",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber ist ein deutschlandweit agierender Modefachhändler im mittleren bis gehobenen Preissegmet. Das Traditionsunternehmen ist seit vielen Jahr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-flensburg-61614",
+      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Flensburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-flensburg-61614",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Flensburg und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-heide-490270",
+      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heide",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-heide-490270",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Heide und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erfolgr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-schleswig-282623",
+      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Schleswig",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:29.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-schleswig-282623",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Schleswig und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-rendsburg-198605",
+      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Rendsburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-rendsburg-198605",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Rendsburg und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-storemanager-all-genders-lifestyle-brand-augsburg-107162",
+      "title": "Storemanager (all genders) Lifestyle Brand",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Augsburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/storemanager-all-genders-lifestyle-brand-augsburg-107162",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-storemanager-all-genders-lifestyle-brand-munster-434037",
+      "title": "Storemanager (all genders) Lifestyle Brand",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Münster",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/storemanager-all-genders-lifestyle-brand-munster-434037",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-storemanager-all-genders-lifestyle-brand-outlet-ochtrup-147254",
+      "title": "Storemanager (all genders) Lifestyle Brand Outlet",
+      "company": "FLÄCHENHELDEN KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Ochtrup",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:31:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/storemanager-all-genders-lifestyle-brand-outlet-ochtrup-147254",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-security-analystin-gn-soc-blue-team-bornheim-351267",
+      "title": "(Junior) Security Analyst*in (gn*) SOC/Blue Team",
+      "company": "Certified Security Operations Center GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Bornheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:00:55.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/certified-security-operations-center-gmbh/junior-security-analystin-gn-soc-blue-team-bornheim-351267",
+      "tags": [
+        "IT Security"
+      ],
+      "description": "Wir, die Certified Security Operations Center GmbH, unterstützen Unternehmen mit unserem SOCaaS Angebot bei der Verbesserung der IT-Sicherheit und der Überwachu...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-cloud-operations-engineer-regensburg-114191",
+      "title": "Cloud Operations Engineer (m/w/d)",
+      "company": "Hallo Welt! GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Regensburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:00:55.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hallo-welt-gmbh/cloud-operations-engineer-regensburg-114191",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "Sie haben den Kopf in den Wolken, aber die Füße fest auf dem Boden? Sie können Ihr System auf Kubernetes bereitstellen, aber das reicht Ihnen nicht?Weil Sie wis...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-teamleiter-gn-incident-response-digital-forensics-bornheim-86947",
+      "title": "Teamleiter (gn*) Incident Response & Digital Forensics",
+      "company": "Certified Security Operations Center GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Bornheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-08T07:00:55.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/certified-security-operations-center-gmbh/teamleiter-gn-incident-response-digital-forensics-bornheim-86947",
+      "tags": [
+        "IT Security"
+      ],
+      "description": "Wir, die Certified Security Operations Center GmbH, unterstützen Unternehmen mit unserem SOCaaS-Angebot bei der Verbesserung der IT-Sicherheit, der Detektion un...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-security-engineer-berlin-33964",
+      "title": "Senior Security Engineer (m/f/d)",
+      "company": "emnify",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:06.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-product-manager-ai-native-builder-berlin-7408",
-      "tags": [],
-      "description": "Who We AreWe are Menlo79, a Berlin-based startup founded in 2019, and our mission is to modernize the railway industry. Our workforce management software WILSON...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-sales-manager-software-ai-solutions-rail-berlin-159163",
-      "title": "(Senior) Sales Manager Software & AI Solutions Rail (m/w/d)",
-      "company": "Menlo79 Gmbh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:06.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-sales-manager-software-ai-solutions-rail-berlin-159163",
+      "published_at": "2026-12-08T06:55:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emnify/senior-security-engineer-berlin-33964",
       "tags": [
-        "Bahn",
-        "Logistik",
-        "Schiene",
-        "Vertrieb"
+        "Internal IT"
       ],
-      "description": "Wer wir sindWir sind Menlo79, ein 2019 gegründetes Startup aus Berlin, und unsere Mission ist es, die Bahnbranche zu modernisieren. Mit unserer am Markt etablie...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-lifecycle-director-berlin-160993",
-      "title": "Customer Lifecycle Director (m/f/d)",
-      "company": "Holy",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:06.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/holy/customer-lifecycle-director-berlin-160993",
-      "tags": [],
-      "description": "About HOLYHOLY is the soft drink revolution: With our product lines Energy®, Iced Tea®, Hydration®, Milkshake®, and our newest innovation, the HOLY Syrup Bottle...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-in-hr-administration-8-10h-woche-hamburg-232997",
-      "title": "Werkstudent/in HR Administration (m/w/d) - 8-10h/Woche",
-      "company": "Ba Tax Gmbh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:06.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ba-tax-gmbh/werkstudent-in-hr-administration-8-10h-woche-hamburg-232997",
-      "tags": [
-        "Personalabteilung",
-        "HR",
-        "Werkstudent",
-        "Working Student"
-      ],
-      "description": "Das erwartet dichWir sind ba tax, eine Steuerberatung und Wirtschaftsprüfung, aber anders: nachhaltig, digital und mit einem Team, in dem Zusammenhalt mehr zähl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-head-of-it-ai-security-berlin-35374",
-      "title": "Head of IT, AI & Security (m/w/d)",
-      "company": "Xu De",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:06.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/xu-de/head-of-it-ai-security-berlin-35374",
-      "tags": [
-        "IT Admistration",
-        "AI Strategy",
-        "IT Security",
-        "Cybersecurity"
-      ],
-      "description": "Deine VerantwortungWir suchen einen Head of IT, AI &amp; Security (m/w/d), der IT-Systemadministration, KI und IT-Security für die XU Group, ihre Tochtergesells...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-projektleitung-versicherungs-software-all-genders-munchen-199932",
-      "title": "Projektleitung Versicherungs-Software (all Genders)",
-      "company": "Global Side Gmbh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:05.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/projektleitung-versicherungs-software-all-genders-munchen-199932",
-      "tags": [
-        "Projektmanagement",
-        "IT",
-        "Consulting",
-        "Implementierung"
-      ],
-      "description": "DEINE KÜNFTIGE ROLLE.Steuere innovative IT-Projekte für das Gesundheitswesen.Als Projektleitung für Versicherungs-IT  bei GLOBAL SIDE steuerst Du komplexe IT-Pr...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-sales-manager-cloud-devops-remote-berlin-372830",
-      "title": "Sales Manager (m/w/d) Cloud & DevOps – Remote",
-      "company": "Stackmeister Gmbh",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:04.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/sales-manager-cloud-devops-remote-berlin-372830",
-      "tags": [
-        "Sales",
-        "Sales Manager",
-        "Account Executive",
-        "Cloud"
-      ],
-      "description": "Das Wichtigste in KürzeStandort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen.Anst...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-cloud-devops-remote-berlin-124602",
-      "title": "Account Executive (m/w/d) Cloud & DevOps – Remote",
-      "company": "Stackmeister Gmbh",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:04.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/account-executive-cloud-devops-remote-berlin-124602",
-      "tags": [
-        "Account Executive",
-        "Sales",
-        "Sales Manager",
-        "Cloud"
-      ],
-      "description": "Das Wichtigste in KürzeStandort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen.Anst...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883",
-      "title": "Praktikant:in Organisationsentwicklung, Evaluation & Beteiligung",
-      "company": "Imap Gmbh 1",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-07T03:13:04.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/imap-gmbh-1/praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883",
-      "tags": [
-        "Praktikum",
-        "Evaluation",
-        "Beteiligung",
-        "Forschung"
-      ],
-      "description": "Mach Dich bereit für Deine AufgabenAls Praktikant:in bei IMAP bist Du ab Tag 1 Teil des Teams und hilfst uns dabei, den öffentlichen Sektor fit für die Zukunft ...",
+      "description": "&lt;p&gt;&lt;span class=&quot;TextRun SCXW186731910 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW1...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
