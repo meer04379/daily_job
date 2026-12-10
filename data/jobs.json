@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T08:37:34.417Z",
-  "total_count": 33,
+  "updated_at": "2026-12-10T12:05:23.575Z",
+  "total_count": 32,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-09T08:37:34.417Z",
+      "published_at": "2026-12-10T12:05:23.575Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-09T08:37:34.417Z",
+      "published_at": "2026-12-10T12:05:23.575Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-09T08:37:34.417Z",
+      "published_at": "2026-12-10T12:05:23.575Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2086540",
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "company_logo": "https://remotive.com/job/2086540/logo",
+      "category": "marketing",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "OTE $25k - $35k",
+      "published_at": "2026-12-08T21:48:02",
+      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "tags": [
+        "CRM",
+        "google sheets",
+        "financial services",
+        "Inside Sales"
+      ],
+      "description": "About Us\nWe are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091045",
@@ -247,27 +268,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091173",
-      "title": "Content Creator - YouTube",
-      "company": "Metics Media",
-      "company_logo": "https://remotive.com/job/2091173/logo",
-      "category": "marketing",
-      "location": "USA, Canada",
-      "type": "Remote",
-      "salary": "$85k - $155k",
-      "published_at": "2026-11-13T17:29:57",
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "tags": [
-        "ecommerce",
-        "shopify",
-        "video",
-        "AI/ML"
-      ],
-      "description": "Important: Applications without an intro video will not be considered.Job OverviewCreate engaging YouTube tutorials about software, digital marketing, and AI to...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-1680495",
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
@@ -352,293 +352,278 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2086540",
-      "title": "Inside Sales Contractor",
-      "company": "Credit Wellness, LLC",
-      "company_logo": "https://remotive.com/job/2086540/logo",
-      "category": "marketing",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "OTE $25k - $35k",
-      "published_at": "2026-11-08T21:47:58",
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
+      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
+      "company": "Vision Brand House GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Delmenhorst",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:30:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
       "tags": [
-        "CRM",
-        "google sheets",
-        "financial services",
-        "Inside Sales"
+        "Customer Service"
       ],
-      "description": "About Us\nWe are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives...",
+      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-product-manager-platform-berlin-296357",
-      "title": "Senior Product Manager - Platform",
-      "company": "Taktile",
+      "id": "arbeit-mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
+      "title": "Mitarbeiter (m/w/d) Kundenbetreuung & Datenerfassung (Teilzeit / Minijob / Vollzeit)",
+      "company": "Dein Finanzmanagment",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cham",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:30:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dein-finanzmanagment/mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Wir sind ein Dienstleistungsunternehmen im Bereich Kostenoptimierung und Mandantenbetreuung. Unser Fokus liegt darauf, Privatpersonen dabei zu unterstützen, ihr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
+      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
+      "company": "Vision Brand House GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Oldenburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:30:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sps-softwareentwickler-rockwell-automation-crailsheim-146863",
+      "title": "SPS-Softwareentwickler (m/w/d) Rockwell Automation",
+      "company": "cigus GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Crailsheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:20:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/sps-softwareentwickler-rockwell-automation-crailsheim-146863",
+      "tags": [
+        "Engineering",
+        "master's degree"
+      ],
+      "description": "Hochtechnologie und Innovation...…aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreich...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-professional-backend-developer-wurzburg-2428",
+      "title": "Professional Backend Developer (w/m/d)",
+      "company": "Plunet GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Würzburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:00:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-2428",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Wer Du bist\nDu hast 3-5 Jahre Erfahrung im Java-Stack und beherrschst Spring Boot souverän. Du entwickelst komplexe Features eigenständig von der Konzeption bis...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
+      "title": "Praxissemester/Praktikum im Bereich Elektroplanung",
+      "company": "DriveCon GmbH",
       "company_logo": "",
       "category": "design",
-      "location": "Berlin Office",
+      "location": "Dettelbach",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-product-manager-platform-berlin-296357",
+      "published_at": "2026-12-10T10:00:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/drivecon-gmbh/praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
       "tags": [
-        "Product & Design"
+        "Building",
+        "Supply",
+        "Safety Services Engineering"
       ],
-      "description": "Taktile empowers financial institutions to transform into truly AI-native organizations. We’re growing rapidly with enterprise customers across banks and insura...",
+      "description": "Student (m/w/d) Bachelor/Master of Engineering Elektrotechnik oder Mechatronik oder Wirtschaftsingenieurwesen mit entsprechender Fachrichtung\nBei uns bist du ni...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-staff-software-engineer-ai-berlin-108260",
-      "title": "Staff Software Engineer - AI",
-      "company": "Kuro Technology",
+      "id": "arbeit-hse-manager-munich-127545",
+      "title": "HSE Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T10:00:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-127545",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "Für unser Partnerunternehmen im Münchner Süden suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als HSE Manager (m/w/d). Sie erwartet ein engag...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-tiktok-creator-fur-social-media-app-freelance-100-remote-berlin-382978",
+      "title": "TikTok Creator (m/w/d) für Social-Media-App – Freelance, 100 % remote",
+      "company": "Jarvia Studio",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Full Time",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kuro-technology/staff-software-engineer-ai-berlin-108260",
+      "published_at": "2026-12-10T10:00:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/jarvia-studio/tiktok-creator-fur-social-media-app-freelance-100-remote-berlin-382978",
       "tags": [
-        "Product & Engineering"
+        "Remote",
+        "Social Media Manager"
       ],
-      "description": "tl;drAfter 14 years in construction tech, Lea &amp; Jonas are building the AI foundation for the construction industry.6 of the 20 largest construction companie...",
+      "description": "Over de rolJarvia Studio zoekt een TikTok Creator voor een sociale-media-app op freelance basis. Je werkt volledig op afstand en besteedt hier zo'n 5 uur per we...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-talent-acquisition-specialist-product-engineering-berlin-203795",
-      "title": "Talent Acquisition Specialist, Product & Engineering",
-      "company": "Peec AI",
+      "id": "arbeit-sachbearbeiter-forderungsmanagement-munich-30656",
+      "title": "Sachbearbeiter Forderungsmanagement (m/w/d)",
+      "company": "MY Humancapital GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/talent-acquisition-specialist-product-engineering-berlin-203795",
+      "published_at": "2026-12-10T10:00:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sachbearbeiter-forderungsmanagement-munich-30656",
       "tags": [
-        "Talent"
+        "Accounts Receivable"
       ],
-      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search...",
+      "description": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Sachbearbeiter Forderungsmanagement (m/w/d)“. AufgabenAls Sa...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-talent-acquisition-specialist-gtm-business-berlin-59768",
-      "title": "Talent Acquisition Specialist, GTM & Business",
-      "company": "Peec AI",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/talent-acquisition-specialist-gtm-business-berlin-59768",
-      "tags": [
-        "Talent"
-      ],
-      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-product-designer-berlin-479341",
-      "title": "Senior Product Designer",
-      "company": "Peec AI",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/senior-product-designer-berlin-479341",
-      "tags": [
-        "Product"
-      ],
-      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-talent-acquisition-partner-berlin-450341",
-      "title": "Talent Acquisition Partner (m/f/x)",
-      "company": "Cortea AI",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/talent-acquisition-partner-berlin-450341",
-      "tags": [
-        "People"
-      ],
-      "description": "About CorteaWe’re Cortea, a Berlin startup transforming audits with AI. Manual, document-heavy audits waste expert time while demand keeps rising. Our AI-powere...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founding-talent-lead-berlin-172399",
-      "title": "Founding Talent Lead (m/f/x)",
-      "company": "Cortea AI",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/founding-talent-lead-berlin-172399",
-      "tags": [
-        "People"
-      ],
-      "description": "About CorteaWe’re Cortea, a Berlin startup transforming audits with AI. Manual, document-heavy audits waste expert time while demand keeps rising. Our AI-powere...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-financial-auditor-wirtschaftspruferin-berlin-433610",
-      "title": "Financial Auditor / Wirtschaftsprüfer:in (m/f/d)",
-      "company": "Cortea AI",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/financial-auditor-wirtschaftspruferin-berlin-433610",
-      "tags": [
-        "Auditing"
-      ],
-      "description": "Über unsWir sind Cortea, ein Berliner Startup, das Audits mit KI neu denkt. Klassische Prüfungen sind oft manuell, dokumentenlastig und binden wertvolle Experte...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-technical-project-manager-dusseldorf-138716",
-      "title": "Senior Technical Project Manager (m/w/d)",
-      "company": "iwell",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Düsseldorf, Nordrhein-Westfalen, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:31:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/iwell/senior-technical-project-manager-dusseldorf-138716",
-      "tags": [
-        "Projects"
-      ],
-      "description": "Stellenbezeichnung – Senior Technical Project ManagerUnternehmen – iwell – Your Partner for Sustainable Energy SolutionsStandort – Homeoffice-basiert, mit regel...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-238050",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:31:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-238050",
-      "tags": [
-        "Quality"
-      ],
-      "description": "💡 Du denkst in Prozessen, hast ein Auge fürs Detail und liebst es, wenn alles nach Plan läuft? Dann bist du hier genau richtig! Unser Kunde, ein pharmazeutisch...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-international-marketing-manager-southern-europe-munchen-246115",
-      "title": "(Senior) International Marketing Manager (m/f/d) -Southern Europe",
-      "company": "Wellster Healthtech Group",
+      "id": "arbeit-senior-sales-steering-manager-compensation-planning-230073",
+      "title": "Senior Sales Steering Manager – Compensation & Planning (m/w/d)",
+      "company": "autoscout24",
       "company_logo": "",
       "category": "marketing",
-      "location": "München, Bayern, Germany",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T06:31:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/wellster-healthtech-group/senior-international-marketing-manager-southern-europe-munchen-246115",
+      "published_at": "2026-12-10T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-sales-steering-manager-compensation-planning-230073",
       "tags": [
-        "Marketing"
+        "Sales"
       ],
-      "description": "GoLighter is scaling fast across Southern Europe — and we’re looking for a dedicated, hands-on operator to drive our regional growth. In this role, you will be ...",
+      "description": "&lt;p&gt;Als &lt;strong&gt;Senior Sales Operations Manager – Compensation &amp;amp; Planning (m/w/d)&lt;/strong&gt; verantwortest du die variable Vertriebsvergü...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-mission-control-software-team-lead-394646",
-      "title": "Mission Control Software Team Lead",
-      "company": "Constellrgmbh",
+      "id": "arbeit-senior-people-operations-specialist-16619",
+      "title": "(Senior) People Operations Specialist (m/w/d)",
+      "company": "autoscout24",
       "company_logo": "",
       "category": "tech",
       "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T03:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/mission-control-software-team-lead-394646",
+      "published_at": "2026-12-10T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-people-operations-specialist-16619",
       "tags": [
-        "Flight Operations"
+        "People",
+        "Culture & Organization"
       ],
-      "description": "&lt;h2 class=&quot;sc-1npqnwg-4 sc-1npqnwg-5 sc-1uwf3m5-0 ghXWGq custom-css-style-job-description&quot;&gt;Job description&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Tea...",
+      "description": "&lt;p&gt;AutoScout24 ist Europas größter pan-europäischer Online-Automarktplatz und Teil von Autonex. Die Gruppe vereint führende Automarktplätze in Europa und ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-manager-marketing-procurement-all-genders-berlin-berlin-244922",
-      "title": "Senior Manager, Marketing Procurement (All Genders)",
-      "company": "hellofresh",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin, Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T03:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-marketing-procurement-all-genders-berlin-berlin-244922",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;The (Senior) Category Manager Marketing will be responsible for overseeing strategic sourcin...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-analyst-cx-automation-intelligence-insights-berlin-berlin-331165",
-      "title": "Senior Analyst - CX Automation Intelligence & Insights",
-      "company": "hellofresh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T03:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-analyst-cx-automation-intelligence-insights-berlin-berlin-331165",
-      "tags": [
-        "Customer Care"
-      ],
-      "description": "&lt;h2&gt;Senior Analyst - CX Automation Intelligence &amp;amp; Insights&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;em&gt...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-director-commercial-eu-center-197730",
-      "title": "Senior Director, Commercial, EU Center",
-      "company": "Bridgebio",
+      "id": "arbeit-senior-people-operations-specialist-fokus-vorbereitende-payroll-279517",
+      "title": "(Senior) People Operations Specialist - Fokus vorbereitende Payroll  (m/w/d)",
+      "company": "autoscout24",
       "company_logo": "",
       "category": "tech",
       "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-09T03:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bridgebio/senior-director-commercial-eu-center-197730",
+      "published_at": "2026-12-10T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-people-operations-specialist-fokus-vorbereitende-payroll-279517",
       "tags": [
-        "Commercial"
+        "People",
+        "Culture & Organization"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&qu...",
+      "description": "&lt;p&gt;AutoScout24 ist der größte europaweite Online-Automarktplatz und Teil von Autonex. Die Gruppe vereint führende Automarktplätze in Europa und Kanada, da...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-data-analyst-product-analytics-412598",
+      "title": "Senior Data Analyst - Product Analytics (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-412598",
+      "tags": [
+        "Data & Analytics"
+      ],
+      "description": "&lt;div&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScout24 Group and help shape how p...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-data-analyst-product-analytics-297968",
+      "title": "Senior Data Analyst - Product Analytics (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-297968",
+      "tags": [
+        "Data & Analytics"
+      ],
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScou...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sales-manager-emea-259553",
+      "title": "Senior Sales Manager – EMEA",
+      "company": "Inmobi",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-10T09:55:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/inmobi/senior-sales-manager-emea-259553",
+      "tags": [
+        "Kunal (OneDSP ) - Non Tech"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;InMobi (Corporate)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;InMobi Group is a global technology compa...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
