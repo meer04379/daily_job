@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T12:05:23.575Z",
-  "total_count": 32,
+  "updated_at": "2026-12-11T12:51:23.566Z",
+  "total_count": 31,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-10T12:05:23.575Z",
+      "published_at": "2026-12-11T12:51:23.566Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-10T12:05:23.575Z",
+      "published_at": "2026-12-11T12:51:23.566Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-10T12:05:23.575Z",
+      "published_at": "2026-12-11T12:51:23.566Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,27 +310,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091171",
-      "title": "Customer Service Representative",
-      "company": "ShyftOff",
-      "company_logo": "https://remotive.com/job/2091171/logo",
-      "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14 - $20/hour",
-      "published_at": "2026-11-11T09:11:58",
-      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-      "tags": [
-        "video",
-        "healthcare",
-        "retail",
-        "onboarding"
-      ],
-      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!Tired of traditional jobs that expect you to build your life around a fixed schedule? A...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-2091136",
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
@@ -352,278 +331,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
-      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
-      "company": "Vision Brand House GmbH",
+      "id": "arbeit-head-of-cloud-operations-cologne-337068",
+      "title": "Head of Cloud Operations (m/w/d)",
+      "company": "Thüns Recruiting Services",
       "company_logo": "",
       "category": "tech",
-      "location": "Delmenhorst",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
+      "published_at": "2026-12-11T12:01:00.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thuns-recruiting-services/head-of-cloud-operations-cologne-337068",
       "tags": [
-        "Customer Service"
+        "System and Network Administration"
       ],
-      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
+      "description": "Für einen etablierten deutschen Cloud- und IT-Infrastrukturanbieter suchen wir eine erfahrene Führungspersönlichkeit, die den stabilen und zuverlässigen Betrieb...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
-      "title": "Mitarbeiter (m/w/d) Kundenbetreuung & Datenerfassung (Teilzeit / Minijob / Vollzeit)",
-      "company": "Dein Finanzmanagment",
+      "id": "arbeit-business-controller-buchen-321968",
+      "title": "Business Controller (m/w/d)",
+      "company": "PCI EXPERTS",
       "company_logo": "",
       "category": "tech",
-      "location": "Cham",
+      "location": "Buchen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dein-finanzmanagment/mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
+      "published_at": "2026-12-11T12:00:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pci-experts/business-controller-buchen-321968",
       "tags": [
-        "Customer Service"
+        "Controlling"
       ],
-      "description": "Wir sind ein Dienstleistungsunternehmen im Bereich Kostenoptimierung und Mandantenbetreuung. Unser Fokus liegt darauf, Privatpersonen dabei zu unterstützen, ihr...",
+      "description": "Unser Mandant ist ein international tätiges Industrieunternehmen aus dem produzierenden Umfeld in der Region Buchen (Odenwald). In dieser unbefristeten Vollzeit...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
-      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
-      "company": "Vision Brand House GmbH",
+      "id": "arbeit-affiliate-influencer-marketing-managerin-frankfurt-am-main-279747",
+      "title": "Affiliate Influencer Marketing Manager*in",
+      "company": "HEY HOLY GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Oldenburg",
+      "location": "Frankfurt am Main",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
+      "published_at": "2026-12-11T12:00:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-holy-gmbh/affiliate-influencer-marketing-managerin-frankfurt-am-main-279747",
       "tags": [
-        "Customer Service"
+        "Social Media Manager"
       ],
-      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
+      "description": "Affiliate Influencer Marketing Manager*in (m/w/d)Unsere Mission bei HEY HOLY: Die Gesundheit von Hunden durch Ernährung auf ein neues Level heben. Statt One-Siz...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sps-softwareentwickler-rockwell-automation-crailsheim-146863",
-      "title": "SPS-Softwareentwickler (m/w/d) Rockwell Automation",
-      "company": "cigus GmbH",
+      "id": "arbeit-werkstudent-ki-automation-munich-340279",
+      "title": "Werkstudent KI & Automation (m/w/d)",
+      "company": "LEHMANN HUEBER Immobilien",
       "company_logo": "",
       "category": "tech",
-      "location": "Crailsheim",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:20:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/sps-softwareentwickler-rockwell-automation-crailsheim-146863",
-      "tags": [
-        "Engineering",
-        "master's degree"
-      ],
-      "description": "Hochtechnologie und Innovation...…aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreich...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-professional-backend-developer-wurzburg-2428",
-      "title": "Professional Backend Developer (w/m/d)",
-      "company": "Plunet GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Würzburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-2428",
+      "published_at": "2026-12-11T12:00:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lehmann-hueber-immobilien/werkstudent-ki-automation-munich-340279",
       "tags": [
         "Software Development"
       ],
-      "description": "Wer Du bist\nDu hast 3-5 Jahre Erfahrung im Java-Stack und beherrschst Spring Boot souverän. Du entwickelst komplexe Features eigenständig von der Konzeption bis...",
+      "description": "Du willst deine Kenntnisse in KI und Automationen in einem Unternehmen im Wandel einbringen und unter Beweis stellen? Du hast bereits erste Kenntnisse in KI und...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
-      "title": "Praxissemester/Praktikum im Bereich Elektroplanung",
-      "company": "DriveCon GmbH",
-      "company_logo": "",
-      "category": "design",
-      "location": "Dettelbach",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/drivecon-gmbh/praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
-      "tags": [
-        "Building",
-        "Supply",
-        "Safety Services Engineering"
-      ],
-      "description": "Student (m/w/d) Bachelor/Master of Engineering Elektrotechnik oder Mechatronik oder Wirtschaftsingenieurwesen mit entsprechender Fachrichtung\nBei uns bist du ni...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-hse-manager-munich-127545",
-      "title": "HSE Manager (m/w/d)",
-      "company": "MY Humancapital GmbH",
+      "id": "arbeit-bausoftware-consultant-trainer-kassel-109991",
+      "title": "Bausoftware-Consultant & Trainer (m/w/d)",
+      "company": "promosie GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Kassel",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-127545",
+      "published_at": "2026-12-11T12:00:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/promosie-gmbh/bausoftware-consultant-trainer-kassel-109991",
       "tags": [
+        "Consulting",
         "Engineering"
       ],
-      "description": "Für unser Partnerunternehmen im Münchner Süden suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als HSE Manager (m/w/d). Sie erwartet ein engag...",
+      "description": "Du möchtest Bausoftware nicht nur erklären, sondern sie so einführen, dass sie im Projektalltag funktioniert? Bei promosie begleitest du Bau- und Infrastrukturt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-tiktok-creator-fur-social-media-app-freelance-100-remote-berlin-382978",
-      "title": "TikTok Creator (m/w/d) für Social-Media-App – Freelance, 100 % remote",
-      "company": "Jarvia Studio",
+      "id": "arbeit-projektleitung-fur-investive-baumassnahmen-hofheim-40702",
+      "title": "Projektleitung (w/m/d) für investive Baumaßnahmen",
+      "company": "Main-Taunus-Kreis",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
+      "location": "Hofheim",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jarvia-studio/tiktok-creator-fur-social-media-app-freelance-100-remote-berlin-382978",
+      "published_at": "2026-12-11T11:30:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/main-taunus-kreis/projektleitung-fur-investive-baumassnahmen-hofheim-40702",
       "tags": [
-        "Remote",
-        "Social Media Manager"
+        "Project Management"
       ],
-      "description": "Over de rolJarvia Studio zoekt een TikTok Creator voor een sociale-media-app op freelance basis. Je werkt volledig op afstand en besteedt hier zo'n 5 uur per we...",
+      "description": "Das Hochbau- und Liegenschaftsamt des Main-Taunus-Kreises sucht zur Verstärkungeine Projektleitung (w/m/d) für investive Baumaßnahmenmit 90% der regulären Arbei...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sachbearbeiter-forderungsmanagement-munich-30656",
-      "title": "Sachbearbeiter Forderungsmanagement (m/w/d)",
-      "company": "MY Humancapital GmbH",
+      "id": "arbeit-werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978",
+      "title": "Werkstudent*in im Bereich Client Acquisition",
+      "company": "bettervest GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Frankfurt am Main",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T11:30:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978",
+      "tags": [
+        "Mergers & Acquisitions"
+      ],
+      "description": "bettervest ist eine Crowdinvesting-Plattform und wurde 2012 ins Leben gerufen, um Energieeffizienz-Projekte aus Bürgerhand zu finanzieren. Der Grund: Energieeff...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-it-projektmanager-erfurt-303824",
+      "title": "IT-Projektmanager (m/w/d)",
+      "company": "NT Neue Technologie AG",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Erfurt",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sachbearbeiter-forderungsmanagement-munich-30656",
+      "published_at": "2026-12-11T11:30:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nt-neue-technologie-ag/it-projektmanager-erfurt-303824",
       "tags": [
-        "Accounts Receivable"
+        "Project Management"
       ],
-      "description": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Sachbearbeiter Forderungsmanagement (m/w/d)“. AufgabenAls Sa...",
+      "description": "Die NT Neue Technologie AG ist seit mehr als 25 Jahren als solides und innovatives IT-Unternehmen aktiv. Die besondere Expertise der NT.AG liegt in der Digitali...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-sales-steering-manager-compensation-planning-230073",
-      "title": "Senior Sales Steering Manager – Compensation & Planning (m/w/d)",
-      "company": "autoscout24",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-sales-steering-manager-compensation-planning-230073",
-      "tags": [
-        "Sales"
-      ],
-      "description": "&lt;p&gt;Als &lt;strong&gt;Senior Sales Operations Manager – Compensation &amp;amp; Planning (m/w/d)&lt;/strong&gt; verantwortest du die variable Vertriebsvergü...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-people-operations-specialist-16619",
-      "title": "(Senior) People Operations Specialist (m/w/d)",
-      "company": "autoscout24",
+      "id": "arbeit-werkstudentin-im-bereich-financial-due-diligence-frankfurt-am-main-66519",
+      "title": "Werkstudent*in im Bereich Financial Due Diligence",
+      "company": "bettervest GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Frankfurt am Main",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-people-operations-specialist-16619",
+      "published_at": "2026-12-11T11:30:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-financial-due-diligence-frankfurt-am-main-66519",
       "tags": [
-        "People",
-        "Culture & Organization"
+        "Credit Analysis"
       ],
-      "description": "&lt;p&gt;AutoScout24 ist Europas größter pan-europäischer Online-Automarktplatz und Teil von Autonex. Die Gruppe vereint führende Automarktplätze in Europa und ...",
+      "description": "bettervest ist eine Crowdinvesting-Plattform und wurde 2012 ins Leben gerufen, um Energieeffizienz-Projekte aus Bürgerhand zu finanzieren. Der Grund: Energieeff...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-people-operations-specialist-fokus-vorbereitende-payroll-279517",
-      "title": "(Senior) People Operations Specialist - Fokus vorbereitende Payroll  (m/w/d)",
-      "company": "autoscout24",
+      "id": "arbeit-head-of-finance-mannheim-35990",
+      "title": "Head of Finance (m/w/d)",
+      "company": "PAUL Tech AG",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Mannheim",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-people-operations-specialist-fokus-vorbereitende-payroll-279517",
+      "published_at": "2026-12-11T11:00:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/paul-tech-ag/head-of-finance-mannheim-35990",
       "tags": [
-        "People",
-        "Culture & Organization"
+        "Management",
+        "Team Leader"
       ],
-      "description": "&lt;p&gt;AutoScout24 ist der größte europaweite Online-Automarktplatz und Teil von Autonex. Die Gruppe vereint führende Automarktplätze in Europa und Kanada, da...",
+      "description": "Die PAUL Tech AG ist Technologieführer der Immobilienwirtschaft mit der Mission, Bestandsgebäude klimaneutral zu machen. Unsere Lösung PAUL Net Zero kombiniert ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-data-analyst-product-analytics-412598",
-      "title": "Senior Data Analyst - Product Analytics (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-associate-manager-automotive-transformation-rd-cologne-196130",
+      "title": "(Associate) Manager (m/w/d) Automotive Transformation & R&D",
+      "company": "ANGEHEUERT GmbH Personalberatung",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-412598",
+      "published_at": "2026-12-11T11:00:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/associate-manager-automotive-transformation-rd-cologne-196130",
       "tags": [
-        "Data & Analytics"
+        "Business Consulting"
       ],
-      "description": "&lt;div&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScout24 Group and help shape how p...",
+      "description": "Du möchtest komplexe Transformationsprogramme in der Automobilindustrie vorantreiben und Verantwortung für Projekte, Kunden und Teams übernehmen? 🚗 Unser Kunde...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-data-analyst-product-analytics-297968",
-      "title": "Senior Data Analyst - Product Analytics (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-junior-consultant-automotive-transformation-architektursteuerung-cologne-23035",
+      "title": "(Junior) Consultant (m/w/d) Automotive Transformation & Architektursteuerung",
+      "company": "ANGEHEUERT GmbH Personalberatung",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-297968",
+      "published_at": "2026-12-11T11:00:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/junior-consultant-automotive-transformation-architektursteuerung-cologne-23035",
       "tags": [
-        "Data & Analytics"
+        "Business Consulting"
       ],
-      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScou...",
+      "description": "Du möchtest die Transformation der Automobilindustrie aktiv mitgestalten und Technologie mit strategischer Beratung verbinden? 🚗 Unser Kunde ist eine führende ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-sales-manager-emea-259553",
-      "title": "Senior Sales Manager – EMEA",
-      "company": "Inmobi",
+      "id": "arbeit-senior-software-entwickler-fur-automatisierte-testsysteme-ulm-241742",
+      "title": "Senior Software Entwickler (m/w/d) für automatisierte Testsysteme",
+      "company": "jember GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Ulm",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T09:55:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/inmobi/senior-sales-manager-emea-259553",
+      "published_at": "2026-12-11T11:00:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/jember-gmbh/senior-software-entwickler-fur-automatisierte-testsysteme-ulm-241742",
       "tags": [
-        "Kunal (OneDSP ) - Non Tech"
+        "Software Development"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;InMobi (Corporate)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;InMobi Group is a global technology compa...",
+      "description": "Über jember GmbHjember GmbH ist ein spezialisiertes Technologieunternehmen, das Professionalität und Know-how mit einer modernen Unternehmenskultur verbindet un...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-personalberater-vermittlung-von-talenten-und-unternehmen-reken-325703",
+      "title": "Senior Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Reken",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T10:31:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/senior-personalberater-vermittlung-von-talenten-und-unternehmen-reken-325703",
+      "tags": [
+        "Recruitment and Selection"
+      ],
+      "description": "Wir suchen Dich, wenn Du gerne Menschen zu tollen Jobs verhilfst. 🚀\nDu passt zu uns, wenn Du gerne Verantwortung für Dein Handeln übernimmst. 👍🏼\nWir suchen D...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-personalberater-vermittlung-von-talenten-und-unternehmen-reken-144989",
+      "title": "Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen",
+      "company": "prettyTELCO GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Reken",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T10:31:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/personalberater-vermittlung-von-talenten-und-unternehmen-reken-144989",
+      "tags": [
+        "Recruitment and Selection"
+      ],
+      "description": "Wir suchen Dich, wenn Du gerne Menschen zu tollen Jobs verhilfst. 🚀Du passt zu uns, wenn Du gerne Verantwortung für Dein Handeln übernimmst. 👍🏼Wir suchen Dic...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
