@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:59:27.767Z",
+  "updated_at": "2026-12-13T10:50:50.484Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-12T12:59:27.767Z",
+      "published_at": "2026-12-13T10:50:50.484Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-12T12:59:27.767Z",
+      "published_at": "2026-12-13T10:50:50.484Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-12T12:59:27.767Z",
+      "published_at": "2026-12-13T10:50:50.484Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-1680495",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "company_logo": "https://remotive.com/job/1680495/logo",
+      "category": "marketing",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$35,3k- $52k",
+      "published_at": "2026-12-11T20:18:13",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "tags": [
+        "CSS",
+        "excel",
+        "frontend",
+        "git"
+      ],
+      "description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, rep...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091171",
@@ -289,297 +310,270 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091137",
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "company_logo": "https://remotive.com/job/2091137/logo",
-      "category": "tech",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-11-11T18:39:59",
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "tags": [
-        ".Net",
-        "android",
-        "apache",
-        "AWS"
-      ],
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-it-supporter-1st-level-eimeldingen-vor-ort-14416",
-      "title": "IT-Supporter – 1st Level (m/w/d) | Eimeldingen vor Ort",
-      "company": "layer7 GmbH",
+      "id": "arbeit-remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+      "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
+      "company": "Natuvion GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Eimeldingen",
-      "type": "Full Time",
+      "location": "Remote job",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/layer7-gmbh/it-supporter-1st-level-eimeldingen-vor-ort-14416",
+      "published_at": "2026-12-13T09:32:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
       "tags": [
-        "Helpdesk"
+        "Product Development",
+        "Remote"
       ],
-      "description": "Du hast Spaß daran, IT-Probleme zu lösen, arbeitest gerne mit Menschen und behältst auch dann den Überblick, wenn mehrere Anfragen gleichzeitig reinkommen? Dann...",
+      "description": "Als (Senior) SAP ABAP Developer/Architect – Produktentwicklung (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DC...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-it-supporter-1st-level-100-remote-in-deutschland-eimeldingen-402575",
-      "title": "IT-Supporter – 1st Level (m/w/d) | 100 % Remote in Deutschland",
-      "company": "layer7 GmbH",
+      "id": "arbeit-werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
+      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
+      "company": "Novar Nederland BV",
       "company_logo": "",
       "category": "tech",
-      "location": "Eimeldingen",
+      "location": "Berlijn, Berlijn, Duitsland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T09:32:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
+      "tags": [
+        "Germany"
+      ],
+      "description": "Hybrid:&nbsp;20 p.WCompany: Novar Germany GmbHLocation: Berlin / Leuchtenbergring  Deine AufgabenDu unterstützt uns bei der Recherche und Identifikation potenzi...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
+      "title": "Software Consultant (m/w/d) – Sicherheitstechnik",
+      "company": "Primion Technology GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Leinfelden-Echterdingen, Baden-Württemberg, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T09:32:00.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
+      "tags": [
+        "Project Operations Süden"
+      ],
+      "description": "Protect what matters.&nbsp;Primion Technology ist globaler Lösungsanbieter und Marktführer für Converged Security Solutions und Workforce Management.&nbsp;Seit ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+      "title": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d)",
+      "company": "Peters und Partner",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Reichartshausen",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/layer7-gmbh/it-supporter-1st-level-100-remote-in-deutschland-eimeldingen-402575",
+      "published_at": "2026-12-13T09:30:53.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
       "tags": [
         "Remote",
-        "Helpdesk"
+        "Business Operations"
       ],
-      "description": "Du hast Spaß daran, IT-Probleme zu lösen, arbeitest gerne mit Menschen und behältst auch dann den Überblick, wenn mehrere Anfragen gleichzeitig reinkommen? Dann...",
+      "description": "Remote von überall auf der Welt, direkt an der Seite von zwei Gründern, die schon über 20 Firmen aufgebaut haben.Über unsWir bauen Firmen um Menschen herum, die...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-power-bi-fabric-datenbank-experte-berlin-269405",
-      "title": "Senior Power BI, Fabric & Datenbank Experte (m/w/d)",
-      "company": "Weiler Consult GmbH",
+      "id": "arbeit-defect-inspection-engineer-aachen-453982",
+      "title": "Defect Inspection Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:00:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/senior-power-bi-fabric-datenbank-experte-berlin-269405",
-      "tags": [
-        "Remote",
-        "Business Intelligence"
-      ],
-      "description": "Über Weiler ConsultDie Weiler Consult GmbH ist eine Power-BI-Boutique für den deutschen Mittelstand und das Konzernumfeld. Rund 10 Power-BI-Expertinnen und -Exp...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-head-of-marketing-berlin-136704",
-      "title": "Head of Marketing (m/w/d)",
-      "company": "eRecht24 GmbH & Co. KG",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
+      "location": "Aachen, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:00:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/erecht24-gmbh-co-kg/head-of-marketing-berlin-136704",
+      "published_at": "2026-12-13T06:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/defect-inspection-engineer-aachen-453982",
       "tags": [
-        "Online Marketing"
+        "Fab Management"
       ],
-      "description": "Du führst das Marketing, über das eRecht24 wächstBei eRecht24 gibt es kein klassisches Sales-Team. Was das Marketing nicht konvertiert, konvertiert niemand. Ent...",
+      "description": "Your RoleAs a Defect Inspection Engineer/Expert, you will be responsible for ensuring the defect-free quality of semiconductor wafers using Automated Optical In...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-seo-manager-seo-projekt-manager-gaildorf-317634",
-      "title": "(Senior) SEO Manager / SEO Projekt Manager (m/w/d)",
-      "company": "findling GmbH",
+      "id": "arbeit-forward-deployed-engineer-all-genders-boblingen-256767",
+      "title": "Forward Deployed Engineer (all genders)",
+      "company": "Thorit",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Gaildorf",
-      "type": "Remote",
+      "category": "tech",
+      "location": "Böblingen Headquater",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T11:00:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/findling-gmbh/senior-seo-manager-seo-projekt-manager-gaildorf-317634",
+      "published_at": "2026-12-13T06:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thorit/forward-deployed-engineer-all-genders-boblingen-256767",
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "AI & Engineering Practice"
       ],
-      "description": "Wir sind findling – eine Agentur mit klarem Fokus auf Suchmaschinenoptimierung.\nSEO klingt im ersten Moment nach einem sehr spezialisierten Bereich, ist in der ...",
+      "description": "Forward Deployed Engineer (all genders)Thorit GmbH · Böblingen, Germany · Hybrid · Full-time · Available immediatelyAbout the RoleYou'll be the engineer on the ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-online-marketing-manager-berlin-143810",
-      "title": "Online Marketing Manager (m/w/d)",
-      "company": "AllRide GmbH",
+      "id": "arbeit-basecamp-founder-in-residence-munich-175250",
+      "title": "Basecamp: Founder in Residence",
+      "company": "Tacto",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Remote",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T10:30:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/allride-gmbh/online-marketing-manager-berlin-143810",
+      "published_at": "2026-12-13T03:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tacto/basecamp-founder-in-residence-munich-175250",
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Special Programs"
       ],
-      "description": "Performance, Lifecycle & Automation | Remote (Deutschland) | Vollzeit | Start: ab sofortÜber unsAllRide macht Mobilität einfach. Mit unserer App TicketPlus+ buc...",
+      "description": "Build Tacto's next business.Bits are solved. Atoms are next. Europe's opportunity is to win Industrial AI.Tacto is perfectly positioned to bring AGI to manufact...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-tech-lead-backend-engineer-managed-kubernetes-berlin-375741",
-      "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
-      "company": "Nebius",
+      "id": "arbeit-principal-venture-development-manager-berlin-395371",
+      "title": "Principal Venture Development Manager (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-tech-lead-backend-engineer-managed-kubernetes-berlin-375741",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/principal-venture-development-manager-berlin-395371",
       "tags": [
-        "Backend"
+        "Installation PV"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-software-engineer-stream-processing-berlin-403242",
-      "title": "Senior Software Engineer (Stream Processing)",
-      "company": "Nebius",
+      "id": "arbeit-growth-development-manager-new-venture-berlin-79202",
+      "title": "Growth Development Manager - New Venture  (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-stream-processing-berlin-403242",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/growth-development-manager-new-venture-berlin-79202",
       "tags": [
-        "Backend"
+        "Headquarter Growth"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-software-developer-inference-infrastructure-token-factory-berlin-384694",
-      "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-      "company": "Nebius",
+      "id": "arbeit-account-director-central-banks-regulators-emea-147289",
+      "title": "Account Director, Central Banks & Regulators (EMEA)",
+      "company": "TRM Labs",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "EMEA",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-berlin-384694",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-central-banks-regulators-emea-147289",
       "tags": [
-        "Backend"
+        "Go-To-Market"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
+      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-pr-manager-europe-25193",
-      "title": "Senior PR Manager, Europe (m/w/d)",
-      "company": "gympass",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:55:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gympass/senior-pr-manager-europe-25193",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;Your wellbeing, our mission. Join a company shaping a healthier world.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;GET TO KNOW US&lt;...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-app-marketing-manager-101446",
-      "title": "Senior App Marketing Manager (m/f/d)",
-      "company": "autoscout24",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:55:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-app-marketing-manager-101446",
-      "tags": [
-        "Marketing & Communications"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-engineering-manager-ai-build-berlin-270519",
-      "title": "Senior Engineering Manager, AI Build",
-      "company": "Getyourguide",
+      "id": "arbeit-account-director-southern-europe-public-sector-emea-266584",
+      "title": "Account Director, Southern Europe - Public Sector",
+      "company": "TRM Labs",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "EMEA",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-engineering-manager-ai-build-berlin-270519",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-southern-europe-public-sector-emea-266584",
       "tags": [
-        "Engineering"
+        "Go-To-Market"
       ],
-      "description": "Change the way the world travelsJoin the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for ...",
+      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sales-development-representative-berlin-283294",
-      "title": "Sales Development Representative (x/f/m)",
-      "company": "Doctolib",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/sales-development-representative-berlin-283294",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!Wir suchen dich als Sales Development Representative (x/f/m) zur Unterstützung unseres Inside-Sales-Teams in...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikum-campaign-management-berlin-435249",
-      "title": "Praktikum Campaign Management (x/f/m)",
-      "company": "Doctolib",
+      "id": "arbeit-legal-operations-specialist-berlin-292799",
+      "title": "Legal Operations Specialist (f/m/d)",
+      "company": "Focused",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Berlin, DE",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-campaign-management-berlin-435249",
+      "published_at": "2026-12-13T03:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/legal-operations-specialist-berlin-292799",
       "tags": [
-        "Business Functions"
+        "Legal"
       ],
-      "description": "Gemeinsam gestalten wir die Gesundheitsversorgung der ZukunftDoctolib sucht Dich für 4 Monate ab sofort als Praktikant:in im Bereich Campaign Management für uns...",
+      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-head-of-solutions-and-onboarding-berlin-102616",
-      "title": "Head of Solutions and Onboarding (f/m/d)",
-      "company": "Moss",
+      "id": "arbeit-senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
+      "title": "Senior Autonomy Stack Integration Engineer - Land Domain (m/f/d)",
+      "company": "Quantum-Systems GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "München, Bayern, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T09:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/moss/head-of-solutions-and-onboarding-berlin-102616",
+      "published_at": "2026-12-13T03:31:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
       "tags": [
-        "Commercial"
+        "Software"
       ],
-      "description": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions.Our culture is what makes that possible: we pl...",
+      "description": "Join Quantum Systems and help bring autonomous ground systems into real-world operations. As a Senior Autonomy Stack Integration Engineer in the Land Domain, yo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-manager-business-ethics-speak-up-investigations-gilching-158383",
+      "title": "Senior Manager Business Ethics, Speak-up & Investigations (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Gilching, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:31:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-manager-business-ethics-speak-up-investigations-gilching-158383",
+      "tags": [],
+      "description": "At Quantum Systems, we develop advanced autonomous systems for defense and security across multiple domains, combining unmanned platforms with integrated softwa...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-manager-compliance-governance-regulatory-affairs-gilching-291657",
+      "title": "Senior Manager Compliance Governance & Regulatory Affairs (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Gilching, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:31:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-manager-compliance-governance-regulatory-affairs-gilching-291657",
+      "tags": [],
+      "description": "At Quantum Systems, we develop advanced autonomous systems for defense and security across multiple domains, combining unmanned platforms with integrated softwa...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
