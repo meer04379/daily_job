@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T11:36:43.760Z",
-  "total_count": 30,
+  "updated_at": "2026-12-15T17:40:54.757Z",
+  "total_count": 29,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-14T11:36:43.759Z",
+      "published_at": "2026-12-15T17:40:54.757Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-14T11:36:43.759Z",
+      "published_at": "2026-12-15T17:40:54.757Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-14T11:36:43.759Z",
+      "published_at": "2026-12-15T17:40:54.757Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,297 +289,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "company_logo": "https://remotive.com/job/2069746/logo",
-      "category": "tech",
-      "location": "USA, Canada, USA timezones",
-      "type": "Remote",
-      "salary": "$170k - $200k",
-      "published_at": "2026-11-14T20:33:53",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "tags": [
-        "api",
-        "CSS",
-        "docker",
-        "elasticsearch"
-      ],
-      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFun...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-graduate-operations-supervisor-kabelsketal-saxony-anhalt-418830",
-      "title": "Graduate Operations Supervisor (m/w/d)",
-      "company": "Teampicnic",
+      "id": "arbeit-associate-principal-incident-responder-204621",
+      "title": "Associate Principal Incident Responder",
+      "company": "Dragos",
       "company_logo": "",
       "category": "tech",
-      "location": "Kabelsketal, Saxony-Anhalt",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:55:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/graduate-operations-supervisor-kabelsketal-saxony-anhalt-418830",
+      "published_at": "2026-12-15T15:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dragos/associate-principal-incident-responder-204621",
       "tags": [
-        "Operations"
+        "Professional Services"
       ],
-      "description": "&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;\n&lt;h2&gt;&lt;strong&gt;Kurz und knapp&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Du hast dein Studium in der Tasche, sprühst vor Energi...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span class=&quot;TextRun SCXW107525881 BCX8&quot; lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-graduate-operations-supervisor-halle-saxony-anhalt-346357",
-      "title": "Graduate Operations Supervisor (m/w/d)",
-      "company": "Teampicnic",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Halle, Saxony-Anhalt",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:55:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/graduate-operations-supervisor-halle-saxony-anhalt-346357",
-      "tags": [
-        "Operations"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;Kurz und knapp&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Du hast dein Studium in der Tasche, sprühst vor Energie und willst nicht nur zuschauen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-graduate-operations-supervisor-leipzig-saxony-395766",
-      "title": "Graduate Operations Supervisor (m/w/d)",
-      "company": "Teampicnic",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Leipzig, Saxony",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:55:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/graduate-operations-supervisor-leipzig-saxony-395766",
-      "tags": [
-        "Operations"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;Kurz und knapp&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Du hast dein Studium in der Tasche, sprühst vor Energie und willst nicht nur zuschauen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-mitarbeiterin-im-1st-level-kundenservice-remote-deutschlandweit-hq-berlin-bergmannstr-214bergmannstr-271205",
-      "title": "Senior Mitarbeiter:in im 1st Level Kundenservice – Remote deutschlandweit (d/m/w)",
-      "company": "Auto1Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:55:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-mitarbeiterin-im-1st-level-kundenservice-remote-deutschlandweit-hq-berlin-bergmannstr-214bergmannstr-271205",
-      "tags": [
-        "Retail"
-      ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;Für unsere offene Position im &lt;strong&gt;1st Level Kundenservice&lt;/strong&gt; suchen wir dich – als &lt;strong&gt;Senior (d/m/...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-engineer-epc-project-delivery-50168",
-      "title": "Senior Engineer, EPC & Project Delivery",
-      "company": "Build",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:40:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-engineer-epc-project-delivery-50168",
-      "tags": [
-        "Domain"
-      ],
-      "description": "ABOUT BUILDWe help owners get infrastructure built faster than anyone else. Experienced development teams, running on our own technology stack and proprietary d...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-cinder-expert-network-413783",
-      "title": "Cinder Expert Network",
-      "company": "Cinder",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-413783",
-      "tags": [
-        "Talent Community"
-      ],
-      "description": "Cinder builds safety infrastructure for some of the most important AI and internet platforms in the world, including Midjourney, ElevenLabs, Synthesia and Black...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-mitarbeiter-in-der-qualitatssicherung-produktkontrolle-brenz-4340",
-      "title": "Mitarbeiter in der Qualitätssicherung / Produktkontrolle (m/w/d)",
-      "company": "Plukon Food Group Germany",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Brenz, Mecklenburg-Vorpommern, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:32:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plukon-food-group-germany/mitarbeiter-in-der-qualitatssicherung-produktkontrolle-brenz-4340",
-      "tags": [
-        "Qualität"
-      ],
-      "description": "Zur Verstärkung unseres Teams an unserem Standort in Brenz suchen wir zum nächstmöglichen Zeitpunkt einen Mitarbeiter in der Qualitätssicherung / Produktkontrol...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-mitarbeiter-fur-softwaresupport-kundenbetreuung-dorsten-229285",
-      "title": "Mitarbeiter (m/w/d) für Softwaresupport & Kundenbetreuung",
-      "company": "Elisana Digital GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Dorsten",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:31:00.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/elisana-digital-gmbh/mitarbeiter-fur-softwaresupport-kundenbetreuung-dorsten-229285",
-      "tags": [
-        "Helpdesk"
-      ],
-      "description": "Working for better teamworkMit unserer Teamsoftware vereinfachen Unternehmen mit 5-300 Mitarbeitern ihre tägliche Zusammenarbeit, Organisation und Personalplanu...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-creative-strategist-berlin-330410",
-      "title": "Creative Strategist (m/w/d)",
-      "company": "Start To Finish Consulting GmbH",
+      "id": "arbeit-remote-senior-online-marketing-manager-hockenheim-185752",
+      "title": "Senior Online Marketing Manager",
+      "company": "Teaching Finance GmbH & Co. KG",
       "company_logo": "",
       "category": "marketing",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teaching-finance-gmbh-co-kg/remote-senior-online-marketing-manager-hockenheim-185752",
+      "tags": [
+        "Marketing",
+        "Remote"
+      ],
+      "description": "Senior Online Marketing Manager*in bei Teaching SocialsTeaching Socials ist eines der schnellstwachsenden Unternehmensberatungen im DACH-Raum und das führende B...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-european-service-manager-frankfurt-253967",
+      "title": "European Service Manager",
+      "company": "Avk",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Frankfurt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:40:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/avk/european-service-manager-frankfurt-253967",
+      "tags": [
+        "Service"
+      ],
+      "description": "Description🎯 About the RoleWe’re looking for a European Service Manager to join our Service Operations team.In this role, you’ll be responsible for leading and...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-backend-engineer-all-genders-berlin-hybrid-448170",
+      "title": "Junior Backend Engineer (all genders) - Berlin (hybrid)",
+      "company": "Linro",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/linro/junior-backend-engineer-all-genders-berlin-hybrid-448170",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "AboutLinro is a cloud security company building a real-time, agentic cloud-security platform. Teams ship with AI. AI ships with Linro.Cloud infrastructure chang...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-devops-engineer-all-genders-munich-135708",
+      "title": "(Senior) DevOps Engineer (all genders)",
+      "company": "Holidu",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-devops-engineer-all-genders-munich-135708",
+      "tags": [
+        "Engineering & Product Management"
+      ],
+      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-devops-engineer-all-genders-munich-68489",
+      "title": "DevOps Engineer (all genders)",
+      "company": "Holidu",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/devops-engineer-all-genders-munich-68489",
+      "tags": [
+        "Engineering & Product Management"
+      ],
+      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-integration-hall-coordinator-munich-495559",
+      "title": "Integration Hall Coordinator",
+      "company": "The Exploration Company",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Munich, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/integration-hall-coordinator-munich-495559",
+      "tags": [
+        "Finance"
+      ],
+      "description": "Here at The Exploration Company, we are building spacecraft for humanity.We want you as a talented IH Coordinator to help us build and operate a safe, capable a...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-teamleiter-sekundartechnik-mittelspannung-berlin-346328",
+      "title": "Teamleiter Sekundärtechnik (m/w/d) | Mittelspannung",
+      "company": "Riverstate Premium Recruiting",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:31:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/teamleiter-sekundartechnik-mittelspannung-berlin-346328",
+      "tags": [
+        "Power Engineering and Environmental Engineering"
+      ],
+      "description": "60.000 bis 75.000 € Jahresgehalt inklusive Bonus, frei konfigurierbarer Firmenwagen und ein Job, in dem Ihre Arbeit wirklich zählt: Als Teamleiter führen Sie ei...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-social-media-managerin-gn-berlin-421396",
+      "title": "Social Media Manager:in (gn)",
+      "company": "Intermate Media GmbH",
+      "company_logo": "",
+      "category": "tech",
       "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:31:00.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/creative-strategist-berlin-330410",
+      "published_at": "2026-12-15T15:31:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/intermate-media-gmbh/social-media-managerin-gn-berlin-421396",
       "tags": [
         "Remote",
-        "Online Marketing"
+        "Social Media Manager"
       ],
-      "description": "Wir sind Start to Finish.Kein Startup kann wachsen ohne das richtige Team. Aus diesem Grund unterstützen wir aufstrebende Startups und Growth Companies wie Snoc...",
+      "description": "Jobbeschreibung\nIntermate x SAMY – Shaping the State of Social\nIntermate gehört zu den größten Social-Media- und Influencer-Agenturen im DACH-Raum. Mit mehr als...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sap-hcm-consultant-payroll-pa-py-neu-isenburg-498978",
-      "title": "SAP HCM Consultant Payroll PA/PY (m/w/d)",
-      "company": "Karriereweg GmbH",
+      "id": "arbeit-ai-systems-automation-engineer-germany-309152",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
       "company_logo": "",
       "category": "tech",
-      "location": "Neu-Isenburg",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:31:00.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/karriereweg-gmbh/sap-hcm-consultant-payroll-pa-py-neu-isenburg-498978",
+      "published_at": "2026-12-15T15:07:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
       "tags": [
-        "SAP/ERP Consulting",
-        "Development"
+        "IT"
       ],
-      "description": "Neu-Isenburg · Vollzeit · unbefristetSie haben SAP HCM schon für viele Gesellschaften mit eigenen Sonderregelungen so eingerichtet, dass die Abrechnungsteams je...",
+      "description": "\nThis position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems &amp; Automation ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sap-hcm-consultant-payroll-pa-py-dusseldorf-338961",
-      "title": "SAP HCM Consultant Payroll PA/PY (m/w/d)",
-      "company": "Karriereweg GmbH",
+      "id": "arbeit-ai-research-lab-co-founder-head-of-product-germany-426284",
+      "title": "AI Research Lab Co-Founder / Head of Product",
+      "company": "Jobgether",
       "company_logo": "",
       "category": "tech",
-      "location": "Düsseldorf",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/karriereweg-gmbh/sap-hcm-consultant-payroll-pa-py-dusseldorf-338961",
+      "published_at": "2026-12-15T15:07:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-research-lab-co-founder-head-of-product-germany-426284",
       "tags": [
-        "SAP/ERP Consulting",
-        "Development"
+        "Product"
       ],
-      "description": "Düsseldorf · Vollzeit · unbefristetSie haben SAP HCM schon für viele Gesellschaften mit eigenen Sonderregelungen so eingerichtet, dass die Abrechnungsteams jede...",
+      "description": "\nThis position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Research Lab Co-Founder /...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-media-buyer-performance-marketing-manager-berlin-150655",
-      "title": "Media Buyer / Performance Marketing Manager (m/w/d)",
-      "company": "Start To Finish Consulting GmbH",
+      "id": "arbeit-senior-technical-recruiter-munich-79321",
+      "title": "Senior Technical Recruiter",
+      "company": "Hypersonica",
+      "company_logo": "",
+      "category": "design",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:07:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-technical-recruiter-munich-79321",
+      "tags": [
+        "Talent Aquisition"
+      ],
+      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-technical-programme-associate-munich-31925",
+      "title": "Senior Technical Programme Associate",
+      "company": "Hypersonica",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:07:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-technical-programme-associate-munich-31925",
+      "tags": [
+        "Programme Management"
+      ],
+      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-programme-manager-munich-284358",
+      "title": "Senior Programme Manager",
+      "company": "Hypersonica",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:07:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-programme-manager-munich-284358",
+      "tags": [
+        "Programme Management"
+      ],
+      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-legal-tech-dach-berlin-345838",
+      "title": "Account Executive (m/w/d) Legal Tech – DACH",
+      "company": "DiliTrust",
       "company_logo": "",
       "category": "marketing",
       "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/media-buyer-performance-marketing-manager-berlin-150655",
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "description": "Wir sind Start to Finish.Kein Startup kann wachsen ohne das richtige Team. Aus diesem Grund unterstützen wir aufstrebende Startups und Growth Companies wie Snoc...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-softwareentwickler-java-java-fx-ottobrunn-140305",
-      "title": "Softwareentwickler (m/w/x) Java/Java FX",
-      "company": "K-tronik GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Ottobrunn",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/softwareentwickler-java-java-fx-ottobrunn-140305",
+      "published_at": "2026-12-15T15:07:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dilitrust/account-executive-legal-tech-dach-berlin-345838",
       "tags": [
-        "Software Development"
+        "Sales"
       ],
-      "description": "Projektbeschreibung:Zur Unterstützung unseres Teams bei unserem Kunden suchen wir für den Bereich Defence and Security zum nächstmöglichen Zeitpunkt eine/n Soft...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-cloud-platform-engineer-aachen-17073",
-      "title": "Cloud Platform Engineer (m/w/d)",
-      "company": "LogaRec GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Aachen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/logarec-gmbh/cloud-platform-engineer-aachen-17073",
-      "tags": [
-        "System and Network Administration"
-      ],
-      "description": "Für einen unserer Kunden aus der Softwarebranche mit regionalem Standort in Aachen suchen wir einen Cloud Platform Engineer (m/w/d). Die Stelle bietet flexible ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-success-associate-mwd-heidelberg-159010",
-      "title": "Customer Success Associate (m,w,d)",
-      "company": "Codefy GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heidelberg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T09:00:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/customer-success-associate-mwd-heidelberg-159010",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Wir sindWir sind Codefy – ein dynamisches und erfolgreiches Technologie-Startup aus Heidelberg, das 2024 mit dem 1. Platz beim Landespreis für junge Unternehmen...",
+      "description": "\n\nWhere Legal Leads.&nbsp;\n\n\nDrei&nbsp;Worte.&nbsp;Eine Überzeugung. Rechtsabteilungen sind nicht länger die Bremse im Unternehmen – sie sind der Hebel. Bei&nbs...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
