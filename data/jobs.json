@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T17:40:54.757Z",
-  "total_count": 29,
+  "updated_at": "2026-12-16T10:36:52.319Z",
+  "total_count": 30,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-15T17:40:54.757Z",
+      "published_at": "2026-12-16T10:36:52.319Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-15T17:40:54.757Z",
+      "published_at": "2026-12-16T10:36:52.319Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-15T17:40:54.757Z",
+      "published_at": "2026-12-16T10:36:52.319Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "company_logo": "https://remotive.com/job/2069746/logo",
+      "category": "tech",
+      "location": "USA, Canada, USA timezones",
+      "type": "Remote",
+      "salary": "$170k - $200k",
+      "published_at": "2026-12-14T20:34:41",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "tags": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch"
+      ],
+      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFun...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-1680495",
@@ -100,7 +121,7 @@
         "retail",
         "onboarding"
       ],
-      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!Tired of traditional jobs that expect you to build your life around a fixed schedule? A...",
+      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!\nTired of traditional jobs that expect you to build your life around a fixed schedule? ...",
       "verified": true,
       "source": "Remotive Verified"
     },
@@ -289,274 +310,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-associate-principal-incident-responder-204621",
-      "title": "Associate Principal Incident Responder",
-      "company": "Dragos",
+      "id": "arbeit-spezialist-baufinanzierungen-munich-61714",
+      "title": "Spezialist Baufinanzierungen (m/w/d)",
+      "company": "OPUS ONE Recruitment GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dragos/associate-principal-incident-responder-204621",
+      "published_at": "2026-12-16T08:30:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-baufinanzierungen-munich-61714",
       "tags": [
-        "Professional Services"
+        "Private Banking"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span class=&quot;TextRun SCXW107525881 BCX8&quot; lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&...",
+      "description": "Für unseren Kunden, ein führendes und internationales Finanzinstitut, suchen wir einen engagierten Bankkaufmann als Spezialist Baufinanzierungen (m/w/d). Als Mi...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-online-marketing-manager-hockenheim-185752",
-      "title": "Senior Online Marketing Manager",
-      "company": "Teaching Finance GmbH & Co. KG",
+      "id": "arbeit-group-controller-rosenheim-403017",
+      "title": "Group Controller (m/w/d)",
+      "company": "OPUS ONE Recruitment GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Rosenheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T08:30:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/group-controller-rosenheim-403017",
+      "tags": [
+        "Controlling"
+      ],
+      "description": "Unser Kunde ist ein in der Baustoffbranche angesiedeltes Unternehmen. Das Unternehmen entwickelt und produziert hochwertige Materialien und beliefert Kunden übe...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-immobilienverwalter-quereinstieg-in-die-softwareberatung-den-vertrieb-remote-berlin-361741",
+      "title": "Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung & den Vertrieb (remote)",
+      "company": "etg24 GmbH",
       "company_logo": "",
       "category": "marketing",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:51:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teaching-finance-gmbh-co-kg/remote-senior-online-marketing-manager-hockenheim-185752",
-      "tags": [
-        "Marketing",
-        "Remote"
-      ],
-      "description": "Senior Online Marketing Manager*in bei Teaching SocialsTeaching Socials ist eines der schnellstwachsenden Unternehmensberatungen im DACH-Raum und das führende B...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-european-service-manager-frankfurt-253967",
-      "title": "European Service Manager",
-      "company": "Avk",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Frankfurt",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/avk/european-service-manager-frankfurt-253967",
-      "tags": [
-        "Service"
-      ],
-      "description": "Description🎯 About the RoleWe’re looking for a European Service Manager to join our Service Operations team.In this role, you’ll be responsible for leading and...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-backend-engineer-all-genders-berlin-hybrid-448170",
-      "title": "Junior Backend Engineer (all genders) - Berlin (hybrid)",
-      "company": "Linro",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/linro/junior-backend-engineer-all-genders-berlin-hybrid-448170",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "AboutLinro is a cloud security company building a real-time, agentic cloud-security platform. Teams ship with AI. AI ships with Linro.Cloud infrastructure chang...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-devops-engineer-all-genders-munich-135708",
-      "title": "(Senior) DevOps Engineer (all genders)",
-      "company": "Holidu",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-devops-engineer-all-genders-munich-135708",
-      "tags": [
-        "Engineering & Product Management"
-      ],
-      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-devops-engineer-all-genders-munich-68489",
-      "title": "DevOps Engineer (all genders)",
-      "company": "Holidu",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/devops-engineer-all-genders-munich-68489",
-      "tags": [
-        "Engineering & Product Management"
-      ],
-      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-integration-hall-coordinator-munich-495559",
-      "title": "Integration Hall Coordinator",
-      "company": "The Exploration Company",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Munich, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/integration-hall-coordinator-munich-495559",
-      "tags": [
-        "Finance"
-      ],
-      "description": "Here at The Exploration Company, we are building spacecraft for humanity.We want you as a talented IH Coordinator to help us build and operate a safe, capable a...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-teamleiter-sekundartechnik-mittelspannung-berlin-346328",
-      "title": "Teamleiter Sekundärtechnik (m/w/d) | Mittelspannung",
-      "company": "Riverstate Premium Recruiting",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/teamleiter-sekundartechnik-mittelspannung-berlin-346328",
-      "tags": [
-        "Power Engineering and Environmental Engineering"
-      ],
-      "description": "60.000 bis 75.000 € Jahresgehalt inklusive Bonus, frei konfigurierbarer Firmenwagen und ein Job, in dem Ihre Arbeit wirklich zählt: Als Teamleiter führen Sie ei...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-social-media-managerin-gn-berlin-421396",
-      "title": "Social Media Manager:in (gn)",
-      "company": "Intermate Media GmbH",
-      "company_logo": "",
-      "category": "tech",
       "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/intermate-media-gmbh/social-media-managerin-gn-berlin-421396",
+      "published_at": "2026-12-16T08:30:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/etg24-gmbh/immobilienverwalter-quereinstieg-in-die-softwareberatung-den-vertrieb-remote-berlin-361741",
       "tags": [
         "Remote",
-        "Social Media Manager"
+        "Sales Engineer"
       ],
-      "description": "Jobbeschreibung\nIntermate x SAMY – Shaping the State of Social\nIntermate gehört zu den größten Social-Media- und Influencer-Agenturen im DACH-Raum. Mit mehr als...",
+      "description": "Zeit für einen Perspektivwechsel?Du kennst den Alltag einer Immobilienverwaltung und hast dir schon häufiger gedacht: Das muss doch einfacher, digitaler und eff...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ai-systems-automation-engineer-germany-309152",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
+      "id": "arbeit-manager-architect-sap-business-intelligence-im-application-management-support-raunheim-298216",
+      "title": "Manager/ Architect SAP Business Intelligence (m/w/d) im Application Management Support",
+      "company": "cbs Corporate Business Solutions GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany",
+      "location": "Raunheim",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
+      "published_at": "2026-12-16T08:20:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-architect-sap-business-intelligence-im-application-management-support-raunheim-298216",
       "tags": [
-        "IT"
+        "Consulting",
+        "high school coursework"
       ],
-      "description": "\nThis position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems &amp; Automation ...",
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ai-research-lab-co-founder-head-of-product-germany-426284",
-      "title": "AI Research Lab Co-Founder / Head of Product",
-      "company": "Jobgether",
+      "id": "arbeit-controller-leipzig-335975",
+      "title": "Controller (m/w/d)",
+      "company": "fairforce.one",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany",
+      "location": "Leipzig",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-research-lab-co-founder-head-of-product-germany-426284",
+      "published_at": "2026-12-16T07:30:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/fairforceone/controller-leipzig-335975",
       "tags": [
-        "Product"
+        "Controlling"
       ],
-      "description": "\nThis position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Research Lab Co-Founder /...",
+      "description": "fairforce. one ist der 2017 gegründete legal-tech Pionier mit Hauptsitz in Leipzig.\nErstes Produkt war / ist eine innovative Plattform zur ganzheitlichen Hilfe ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-technical-recruiter-munich-79321",
-      "title": "Senior Technical Recruiter",
-      "company": "Hypersonica",
-      "company_logo": "",
-      "category": "design",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-technical-recruiter-munich-79321",
-      "tags": [
-        "Talent Aquisition"
-      ],
-      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-technical-programme-associate-munich-31925",
-      "title": "Senior Technical Programme Associate",
-      "company": "Hypersonica",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-technical-programme-associate-munich-31925",
-      "tags": [
-        "Programme Management"
-      ],
-      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-programme-manager-munich-284358",
-      "title": "Senior Programme Manager",
-      "company": "Hypersonica",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-programme-manager-munich-284358",
-      "tags": [
-        "Programme Management"
-      ],
-      "description": "Help Build Europe's Hypersonic Capability\n&nbsp;\nAt Hypersonica, we’re redefining what’s possible in European defence technology. We exist to deliver speed, res...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-legal-tech-dach-berlin-345838",
-      "title": "Account Executive (m/w/d) Legal Tech – DACH",
-      "company": "DiliTrust",
+      "id": "arbeit-marketing-kommunikations-managerin-berlin-173892",
+      "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
+      "company": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
       "company_logo": "",
       "category": "marketing",
       "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T07:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-173892",
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "description": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Int...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-digitalisierungs-lotse-lotsin-lietzow-398620",
+      "title": "Digitalisierungs-Lotse/-Lotsin (m/w/d)",
+      "company": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Lietzow",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:07:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dilitrust/account-executive-legal-tech-dach-berlin-345838",
+      "published_at": "2026-12-16T07:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/digitalisierungs-lotse-lotsin-lietzow-398620",
+      "tags": [
+        "Process Management"
+      ],
+      "description": "Project Bay Workation Hotel UG · Lietzow (Rügen), Deutschland · Hybrid · Vollzeit (40 Stunden/Woche) · befristet bis Mai/Juni 2028Project Bay ist der erste Cowo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-dach-senior-solution-engineer-munich-bavaria-438184",
+      "title": "DACH Senior Solution Engineer (f/m/d)",
+      "company": "contentful",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/contentful/dach-senior-solution-engineer-munich-bavaria-438184",
       "tags": [
         "Sales"
       ],
-      "description": "\n\nWhere Legal Leads.&nbsp;\n\n\nDrei&nbsp;Worte.&nbsp;Eine Überzeugung. Rechtsabteilungen sind nicht länger die Bremse im Unternehmen – sie sind der Hebel. Bei&nbs...",
+      "description": "&lt;h2&gt;About The Opportunity&lt;/h2&gt;\n&lt;p&gt;Our Solution Engineers (f/m/d) are close partners of our sales team and own key components of the sales proc...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
+      "title": "GEO & AI Search Consultant (f/m/d) German-speaking",
+      "company": "Awin",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin, Berlin; München, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:55:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
+      "tags": [
+        "B2B Sales & Client Services"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Purpose of Position&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;This is an exciting opportunity for an analytical and forward-thinking GEO &amp;amp...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
+      "title": "GEO & AI Search Consultant (f/m/d) deutschsprachig",
+      "company": "Awin",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin, Berlin; München, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:55:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
+      "tags": [
+        "B2B Sales & Client Services"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Deine Rolle&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Du begeisterst dich für die Zukunft von Suche, KI und digitalen Sichtbarkeitsstrategien? Da...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-technical-product-manager-inference-platform-berlin-122829",
+      "title": "Senior Technical Product Manager - Inference Platform",
+      "company": "Nebius",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-technical-product-manager-inference-platform-berlin-122829",
+      "tags": [
+        "Token Factory-NP"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-product-manager-all-genders-iot-platform-munchen-324245",
+      "title": "Product Manager (all genders) - IoT Platform",
+      "company": "Wemolo",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:40:32.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wemolo/product-manager-all-genders-iot-platform-munchen-324245",
+      "tags": [
+        "Product"
+      ],
+      "description": "Wemolo is no ordinary company – we're revolutionizing conservative parking management with cutting-edge technology.At Wemolo, we are product-focused. What you s...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-product-solutions-consultant-german-speaking-479362",
+      "title": "Product Solutions Consultant - German Speaking",
+      "company": "Docebo",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:40:32.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/docebo/remote-product-solutions-consultant-german-speaking-479362",
+      "tags": [
+        "Product"
+      ],
+      "description": "Artificial Intelligence. Actual Impact.At Docebo, we’re using AI to change how people learn at work—and we mean actually change it. We’re an AI-powered learning...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founders-associate-talent-berlin-103730",
+      "title": "Founders Associate (Talent) (m/f/x)",
+      "company": "Cortea AI",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/founders-associate-talent-berlin-103730",
+      "tags": [
+        "Operations"
+      ],
+      "description": "About usWe're Cortea, a European audit-tech company, born in Berlin, rebuilding how audits are done everywhere.Audits are still driven by spreadsheets, checklis...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founding-marketing-lead-berlin-296151",
+      "title": "Founding Marketing Lead (m/f/x)",
+      "company": "Cortea AI",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T06:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/founding-marketing-lead-berlin-296151",
+      "tags": [
+        "Growth"
+      ],
+      "description": "About CorteaWe're Cortea, a European audit-tech company, born in Berlin, rebuilding how audits are done everywhere.Audits are still driven by spreadsheets, chec...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
