@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:55:43.348Z",
+  "updated_at": "2026-12-18T03:15:06.843Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-17T03:55:43.348Z",
+      "published_at": "2026-12-18T03:15:06.843Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-17T03:55:43.348Z",
+      "published_at": "2026-12-18T03:15:06.843Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-17T03:55:43.348Z",
+      "published_at": "2026-12-18T03:15:06.843Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,278 +310,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-director-global-people-processes-strategic-projects-413873",
-      "title": "Director, Global People Processes & Strategic Projects",
-      "company": "Verve",
+      "id": "arbeit-senior-software-engineer-ai-platform-engineering-86472",
+      "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)",
+      "company": "autoscout24",
       "company_logo": "",
       "category": "tech",
       "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/verve/director-global-people-processes-strategic-projects-413873",
+      "published_at": "2026-12-18T00:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
       "tags": [
-        "General & Administrative"
+        "Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Who We Are &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Verve has created a more efficient and privacy-f...",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-regional-sales-director-public-sector-448784",
-      "title": "Regional Sales Director - Public Sector",
-      "company": "Illumio",
+      "id": "arbeit-senior-ai-engineer-agentic-ai-business-automation-102739",
+      "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d)",
+      "company": "autoscout24",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Germany",
+      "category": "tech",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/illumio/remote-regional-sales-director-public-sector-448784",
+      "published_at": "2026-12-18T00:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;1...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-seo-manager-berlin-188032",
+      "title": "SEO Manager",
+      "company": "tide",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tide/seo-manager-berlin-188032",
+      "tags": [
+        "UK/ Europe Region"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;A&lt;/strong&gt;&lt;strong&gt;BOUT TIDE&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;At Tide, we help S...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-of-sales-ent-dach-eastern-europe-berlin-256931",
+      "title": "Director of Sales (ENT) (DACH, Eastern Europe)",
+      "company": "knowbe4",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/knowbe4/director-of-sales-ent-dach-eastern-europe-berlin-256931",
+      "tags": [
+        "Revenue"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-communications-manager-berlin-165478",
+      "title": "Senior Communications Manager",
+      "company": "Ninjaone",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-communications-manager-berlin-165478",
+      "tags": [
+        "Corporate"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;About us&lt;/h3&gt;\n&lt;p&gt;NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ count...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-enterprise-solutions-engineer-channel-french-berlin-437501",
+      "title": "Enterprise Solutions Engineer, Channel - French",
+      "company": "Ninjaone",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/enterprise-solutions-engineer-channel-french-berlin-437501",
+      "tags": [
+        "Enterprise Solutions Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;About us&lt;/h3&gt;\n&lt;p&gt;NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ count...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sales-manager-enterprise-berlin-277844",
+      "title": "Sales Manager - Enterprise",
+      "company": "Peec AI",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:40:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-manager-enterprise-berlin-277844",
       "tags": [
         "Sales"
       ],
-      "description": "Onwards Together!Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience...",
+      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-enterprise-account-executive-deployments-munich-331687",
-      "title": "Enterprise Account Executive, Deployments",
-      "company": "Microagi",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/microagi/enterprise-account-executive-deployments-munich-331687",
-      "tags": [
-        "microagi"
-      ],
-      "description": "Accelerating embodied AGI.The next ten years of AI will not be won in software. They will be won in the physical world: in factories, hospitals, kitchens, field...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-germany-munich-19713",
-      "title": "Account Executive - Germany",
-      "company": "Dryft",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dryft/account-executive-germany-munich-19713",
-      "tags": [
-        "Business"
-      ],
-      "description": "DRYFTIdeas only change the world when you build them at scale. That’s what Dryft is here for.Dryft builds models that automate complex human decisions in manufa...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-gtm-lead-germany-munich-224264",
-      "title": "GTM Lead - Germany",
-      "company": "Dryft",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dryft/gtm-lead-germany-munich-224264",
-      "tags": [
-        "Business"
-      ],
-      "description": "DRYFTIdeas only change the world when you build them at scale. That’s what Dryft is here for.Dryft builds models that automate complex human decisions in manufa...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-inside-sales-team-lead-nachunternehmer-berlin-339775",
-      "title": "Inside Sales Team Lead (m/w/d) - Nachunternehmer",
-      "company": "Cosuno",
+      "id": "arbeit-sales-development-representative-berlin-113363",
+      "title": "Sales Development Representative",
+      "company": "Peec AI",
       "company_logo": "",
       "category": "marketing",
-      "location": "Berlin/Remote",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/inside-sales-team-lead-nachunternehmer-berlin-339775",
+      "published_at": "2026-12-18T00:40:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-development-representative-berlin-113363",
       "tags": [
-        "Inside Sales"
+        "Sales"
       ],
-      "description": "Inside Sales Team Lead (m/w/d) – NachunternehmerDu warst selbst Top-Closer und willst jetzt ein ganzes Team besser machen statt nur deine eigene Zahl? Dann ist ...",
+      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-talent-acquisition-manager-tech-berlin-408506",
-      "title": "Senior Talent Acquisition Manager – Tech (f/m/d)",
-      "company": "Cosuno",
+      "id": "arbeit-senior-site-reliability-engineer-berlin-454518",
+      "title": "Senior Site Reliability Engineer (f/m/d)",
+      "company": "Upvest",
       "company_logo": "",
-      "category": "design",
-      "location": "Berlin/Remote",
+      "category": "tech",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-talent-acquisition-manager-tech-berlin-408506",
+      "published_at": "2026-12-18T00:40:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-site-reliability-engineer-berlin-454518",
       "tags": [
-        "Talent Acquisition"
+        "Engineering"
       ],
-      "description": "About CosunoConstruction is a €14 trillion industry that still runs on email, spreadsheets and scanned PDFs. Cosuno is replacing that with AI. General contracto...",
+      "description": "At Upvest, we are on a mission to make investing as easy as spending money. Upvest empowers businesses to offer a wide range of investment products and the best...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
-      "title": "Engineering Manager, Infrastructure & Operations (all genders)",
-      "company": "Distribusion Technologies",
+      "id": "arbeit-gtm-manager-berlin-172232",
+      "title": "GTM Manager",
+      "company": "Kuro Technology",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:40:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kuro-technology/gtm-manager-berlin-172232",
+      "tags": [
+        "Sales"
+      ],
+      "description": "tl;drAfter 14 years in construction tech, Lea &amp; Jonas are building the AI foundation for the construction industry.6 of the 20 largest construction companie...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founding-key-account-manager-berlin-290160",
+      "title": "Founding Key Account Manager",
+      "company": "Kuro Technology",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-18T00:40:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kuro-technology/founding-key-account-manager-berlin-290160",
+      "tags": [
+        "Sales"
+      ],
+      "description": "tl;drAfter 14 years in construction tech, Lea &amp; Jonas are building the AI foundation for the construction industry.6 of the 20 largest construction companie...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-technical-program-manager-software-63170",
+      "title": "Technical Program Manager, Software",
+      "company": "Swarmaero",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+      "published_at": "2026-12-18T00:40:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
       "tags": [
-        "Technology",
-        "Remote"
+        "Program Management"
       ],
-      "description": "About usDistribusion is the world’s leading ground transportation marketplace, giving travellers seamless online access to ground transportation, from search to...",
+      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quick...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-application-security-engineer-all-genders-berlin-332780",
-      "title": "Senior Application Security Engineer (all genders)",
-      "company": "Distribusion Technologies",
+      "id": "arbeit-verkauferin-werkstudent-bamberg-245260",
+      "title": "Verkäuferin (m/w/d) - Werkstudent",
+      "company": "Gusti Leder GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
+      "location": "Bamberg, Bayern, Deutschland",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
+      "published_at": "2026-12-18T00:31:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-bamberg-245260",
       "tags": [
-        "Technology",
-        "Remote"
+        "Stores"
       ],
-      "description": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticke...",
+      "description": "Willkommen bei Gusti Leder Stores GmbH 🌿Wir sind ein wachsendes Unternehmen mit einer klaren Mission: hochwertige, verantwortungsvoll produzierte Ledertaschen ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
-      "title": "Lead Technical Product Manager, Rail Integrations (all genders)",
-      "company": "Distribusion Technologies",
+      "id": "arbeit-senior-category-manager-home-eu-441586",
+      "title": "Senior Category Manager, Home EU",
+      "company": "Quince",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
+      "location": "Europe/Global",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
+      "published_at": "2026-12-17T21:55:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-category-manager-home-eu-441586",
       "tags": [
-        "Product",
-        "Remote"
+        "International"
       ],
-      "description": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticke...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;ABOUT QUINCE&lt;/strong&gt;&lt;/span...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-python-backend-engineer-berlin-410738",
-      "title": "Senior Python Backend Engineer (m/f/x)",
+      "id": "arbeit-remote-senior-data-scientist-research-eu-uk-berlin-27639",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
       "company": "Makersite GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Remote job",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
+      "published_at": "2026-12-17T21:51:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-27639",
       "tags": [
         "Technology",
         "Remote"
       ],
-      "description": "Job Title: (Senior) Python Engineer (m/f/x)Location: EU(Remote)Who You’ll Work For:At Makersite, we're pioneering the future of sustainable product development ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-it-system-engineer-laborsysteme-leverkusen-349418",
-      "title": "IT-System Engineer – Laborsysteme (m/w/d)",
-      "company": "CURRENTA GRUPPE",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Leverkusen, Nordrhein-Westfalen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/it-system-engineer-laborsysteme-leverkusen-349418",
-      "tags": [
-        "CUR - SIT - Analytik",
-        "Bildung & Gesundheitsschutz"
-      ],
-      "description": "Die CURRENTA GRUPPE sucht Dich für die Group Function Analytik.Als IT-System Engineer stellst du sicher, dass unsere digitalen Labor- und Analytiksysteme zuverl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-consultant-supply-chain-planning-frankfurt-am-main-407737",
-      "title": "Senior Consultant (w/m/d) - Supply Chain Planning",
-      "company": "Miebach Consulting GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Frankfurt am Main, Hessen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-supply-chain-planning-frankfurt-am-main-407737",
-      "tags": [
-        "Consulting (Seniors)"
-      ],
-      "description": "Bei Miebach Consulting erwarten Dich anspruchsvolle Aufgaben entlang der gesamten Supply Chain. Von Anfang an übernimmst Du Verantwortung in spannenden Beratung...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-teamleiterin-digital-online-marketing-koln-40760",
-      "title": "Teamleiter:in Digital & Online Marketing (m/w/d)",
-      "company": "DocCheck AG",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Köln, Nordrhein-Westfalen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:31:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doccheck-ag/teamleiterin-digital-online-marketing-koln-40760",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "Hol' dir den Kick als DocCheckTeamleiter:in Digital &amp; Online Marketing (m/w/d)Du willst datenbasiertes Growth Marketing vorantreiben und ein Team zu messbar...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
-      "title": "Recruiter (m/w/d) für die Eisenbahn gesucht!",
-      "company": "Auraport UG",
-      "company_logo": "",
-      "category": "design",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-17T00:30:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auraport-ug/recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
-      "tags": [
-        "Remote",
-        "Recruitment and Selection"
-      ],
-      "description": "Recruiter (m/w/d) im NebenjobBundesweit | 100 % Homeoffice | Flexible Arbeitszeiten550 € garantiert + X € pro Vermittlung. Dein Netzwerk zahlt sich aus!Du bist ...",
+      "description": "Senior Data Scientist - Research (m/f/x)&nbsp;Location: EU(Remote)&nbsp;&nbsp;Who You’ll Work For:&nbsp;&nbsp;At Makersite, we're pioneering the future of susta...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
