@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:08:28.093Z",
+  "updated_at": "2026-12-20T02:52:24.587Z",
   "total_count": 31,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-19T03:08:28.092Z",
+      "published_at": "2026-12-20T02:52:24.587Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-19T03:08:28.092Z",
+      "published_at": "2026-12-20T02:52:24.587Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-19T03:08:28.092Z",
+      "published_at": "2026-12-20T02:52:24.587Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -331,272 +331,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-solution-engineer-vehicle-os-stuttgart-308295",
-      "title": "Solution Engineer - Vehicle OS",
-      "company": "Applied",
+      "id": "arbeit-software-engineer-architect-475466",
+      "title": "Software Engineer/Architect",
+      "company": "orcristtechnologies",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Stuttgart",
+      "category": "tech",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
+      "published_at": "2026-12-20T00:55:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
       "tags": [
-        "Sales"
+        "Engineering"
       ],
-      "description": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We&#39;re ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-ml-engineer-agents-berlin-392501",
-      "title": "Senior ML Engineer - Agents (m/f/d)",
-      "company": "Voize",
+      "id": "arbeit-data-platform-engineer-210583",
+      "title": "Data Platform Engineer",
+      "company": "orcristtechnologies",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:55:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We&#39;re ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-system-engineer-storage-virtualization-team-berlin-196630",
+      "title": "Senior System Engineer (Storage Virtualization Team)",
+      "company": "Nebius",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
+      "published_at": "2026-12-20T00:55:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-berlin-196630",
       "tags": [
-        "Tech"
+        "System Engineers"
       ],
-      "description": "🎤 Why voize?At voize, we believe the greatest gift to frontline workers is time: time to care, connect and be present. Our AI helps care professionals turn spo...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-freelance-senior-backend-engineer-kotlin-berlin-290564",
-      "title": "Freelance Senior Backend Engineer - Kotlin (m/f/d)",
-      "company": "Voize",
+      "id": "arbeit-lead-software-engineer-ydb-team-berlin-455747",
+      "title": "Lead Software Engineer (YDB Team)",
+      "company": "Nebius",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/voize/freelance-senior-backend-engineer-kotlin-berlin-290564",
+      "published_at": "2026-12-20T00:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/lead-software-engineer-ydb-team-berlin-455747",
       "tags": [
-        "Tech"
+        "Backend"
       ],
-      "description": "Why voize? Because we're more than just a job!voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes wor...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-partner-enablement-manager-remote-emea-germany-491561",
-      "title": "Partner Enablement Manager (Remote EMEA)",
-      "company": "N8N",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
-      "tags": [
-        "Operations"
-      ],
-      "description": "The AI orchestration of your wildest imagination.n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedo...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-account-executive-berlin-52289",
-      "title": "(Junior) Account Executive (m/w/d)",
-      "company": "Eye Security",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
-      "tags": [
-        "Business"
-      ],
-      "description": "Wir suchen einen (Junior) Account Executive (m/w/d) für unser B2B Sales Team bei Eye Security. Du verantwortest den gesamten Sales Cycle von der ersten Ansprach...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-berlin-211691",
-      "title": "(Senior) Account Executive - (m/w/d)",
-      "company": "Eye Security",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-account-executive-berlin-211691",
-      "tags": [
-        "Business"
-      ],
-      "description": "Wir suchen einen erfahrenen (Senior) Account Executive (m/w/d) für unser B2B Sales Team bei Eye Security. Du verantwortest den gesamten Sales Cycle von der erst...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-growth-management-intern-berlin-363237",
-      "title": "Growth Management Intern (w/m/d)",
-      "company": "Liqid Lig",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-      "tags": [
-        "Revenue"
-      ],
-      "description": "Deine RolleAls Growth Management Intern (w/m/d) bei LIQID wirst du:eigenständig Teilprojekte in unseren Up- und Cross-Selling-Kampagnen für Bestandskund:innen ü...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-bms-software-engineer-all-genders-munich-89627",
-      "title": "Senior BMS Software Engineer (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Your Mission:In this BMS Software Engineer role, you will join the VÆRIDION Airborne Software team within the Technology division. You will be responsible to le...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "title": "Senior High Voltage Systems Engineer (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Your Mission:VÆRIDION is a pioneering electric aircraft Original Equipment Manufacturer (OEM) dedicated to revolutionizing regional air mobility and sustainable...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "title": "Senior Structures Materials & Processes Engineer (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Your Mission:As a Senior Structures Materials &amp; Processes Engineer (all genders) you will be responsible for developing and optimizing materials and process...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-structures-design-engineer-all-genders-munich-320666",
-      "title": "Senior Structures Design Engineer (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-design-engineer-all-genders-munich-320666",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Your Mission:As Senior Structures Design Engineer (all genders), you will be responsible for key structural design work for VÆRIDION’s CS-23 all-electric aircra...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-project-manager-grant-projects-all-genders-munich-378397",
-      "title": "(Senior) Project Manager – Grant Projects (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-project-manager-grant-projects-all-genders-munich-378397",
-      "tags": [
-        "Business"
-      ],
-      "description": "Your Mission:As (Senior) Project Manager – Grant Projects (all genders), you will lead the delivery of our multi-year, large-scale EU-Innovation Fund project CA...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-steuerexperte-steuerfachangestellter-steuerfachwirt-fellbach-389656",
-      "title": "Steuerexperte / Steuerfachangestellter / Steuerfachwirt (w/m/d)",
-      "company": "Steuerbot",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart (Fellbach)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/steuerbot/steuerexperte-steuerfachangestellter-steuerfachwirt-fellbach-389656",
-      "tags": [
-        "Support"
-      ],
-      "description": "Das ist Steuerbot 🤖Steuerbot ist ein Start-up aus Stuttgart (Fellbach). Unsere Mission ist es, allen Menschen eine Steuererklärung wie vom Steuerberater zu erm...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
-      "title": "Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d)",
-      "company": "Steuerbot",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart (Fellbach)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
-      "tags": [
-        "Entwicklung"
-      ],
-      "description": "Das ist Steuerbot 🤖Steuerbot ist ein innovatives Start-up aus Stuttgart (Fellbach). Unsere Mission: Allen Menschen eine Steuererklärung auf dem Niveau eines St...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-qa-automation-engineer-backend-330912",
-      "title": "QA Automation Engineer (Backend)",
-      "company": "Ideasoft",
+      "id": "arbeit-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "company": "ElevenLabs",
       "company_logo": "",
       "category": "tech",
       "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "published_at": "2026-12-20T00:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
       "tags": [
-        "Dedicated Engineering Teams"
+        "Engineering & Product"
       ],
-      "description": "About IdeaSoftIdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions.Since 2016,...",
+      "description": "About ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-l...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "tags": [
+        "Engineering & Product"
+      ],
+      "description": "About ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-l...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-success-partnerships-manager-germany-285389",
+      "title": "Customer Success Partnerships Manager",
+      "company": "Pencil",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
+      "tags": [
+        "Customer Success"
+      ],
+      "description": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content crea...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-client-delivery-lead-german-speaking-berlin-88676",
+      "title": "Client Delivery Lead - German Speaking (m/w/d)",
+      "company": "Kraken",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-german-speaking-berlin-88676",
+      "tags": [
+        "Delivery Tech"
+      ],
+      "description": "Help us use technology to make a big green dent in the universe!Kraken powers some of the most innovative global developments in energy.We create the technology...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-pr-communications-manager-germany-berlin-265492",
+      "title": "PR & Communications Manager - Germany",
+      "company": "Cohere",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cohere/pr-communications-manager-germany-berlin-265492",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "Who are we?Cohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-pr-and-brand-manager-berlin-71610",
+      "title": "PR and Brand Manager",
+      "company": "Almedia",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
+      "tags": [
+        "Operations"
+      ],
+      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-gtm-lead-germany-munich-378172",
+      "title": "GTM Lead Germany",
+      "company": "Parallel",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/parallel/gtm-lead-germany-munich-378172",
+      "tags": [
+        "New Business"
+      ],
+      "description": "At Parallel, we build AI agents that run hospitals' hardest workflowsWe build a platform of AI agents that take on the complex, repetitive workflows clogging ho...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-product-designer-berlin-183061",
+      "title": "Product Designer",
+      "company": "Knowunity GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T00:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
+      "tags": [
+        "Design"
+      ],
+      "description": "Every student on Earth deserves what only the lucky few get today: a brilliant tutor who knows them, believes in them and shows up every day. We are building th...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-principal-engineer-254521",
+      "title": "Principal Engineer (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-19T21:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-principal-engineer-183263",
+      "title": "Principal Engineer (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-19T21:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-engineering-manager-business-technology-76136",
+      "title": "Engineering Manager, Business Technology  (m/f/d)",
+      "company": "autoscout24",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-19T21:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-76136",
+      "tags": [
+        "IT Operations"
+      ],
+      "description": "&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScout24 Group and experience life in the fast lane. We’re not just leading th...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
