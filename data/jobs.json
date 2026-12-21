@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T02:52:24.587Z",
-  "total_count": 31,
+  "updated_at": "2026-12-21T03:10:30.289Z",
+  "total_count": 32,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-20T02:52:24.587Z",
+      "published_at": "2026-12-21T03:10:30.288Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-20T02:52:24.587Z",
+      "published_at": "2026-12-21T03:10:30.288Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-20T02:52:24.587Z",
+      "published_at": "2026-12-21T03:10:30.288Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2091138",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "company_logo": "https://remotive.com/job/2091138/logo",
+      "category": "tech",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "type": "Remote",
+      "salary": "Competitive / Best in Industry",
+      "published_at": "2026-12-18T17:17:18",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++"
+      ],
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091220",
@@ -331,272 +352,277 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-software-engineer-architect-475466",
-      "title": "Software Engineer/Architect",
-      "company": "orcristtechnologies",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We&#39;re ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-data-platform-engineer-210583",
-      "title": "Data Platform Engineer",
-      "company": "orcristtechnologies",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We&#39;re ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-system-engineer-storage-virtualization-team-berlin-196630",
-      "title": "Senior System Engineer (Storage Virtualization Team)",
-      "company": "Nebius",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-berlin-196630",
-      "tags": [
-        "System Engineers"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-lead-software-engineer-ydb-team-berlin-455747",
-      "title": "Lead Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/lead-software-engineer-ydb-team-berlin-455747",
-      "tags": [
-        "Backend"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastru...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "company": "ElevenLabs",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "description": "About ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-l...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "company": "ElevenLabs",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "description": "About ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-l...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-success-partnerships-manager-germany-285389",
-      "title": "Customer Success Partnerships Manager",
-      "company": "Pencil",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
-      "tags": [
-        "Customer Success"
-      ],
-      "description": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content crea...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-client-delivery-lead-german-speaking-berlin-88676",
-      "title": "Client Delivery Lead - German Speaking (m/w/d)",
-      "company": "Kraken",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-german-speaking-berlin-88676",
-      "tags": [
-        "Delivery Tech"
-      ],
-      "description": "Help us use technology to make a big green dent in the universe!Kraken powers some of the most innovative global developments in energy.We create the technology...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-pr-communications-manager-germany-berlin-265492",
-      "title": "PR & Communications Manager - Germany",
-      "company": "Cohere",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cohere/pr-communications-manager-germany-berlin-265492",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "Who are we?Cohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-pr-and-brand-manager-berlin-71610",
-      "title": "PR and Brand Manager",
-      "company": "Almedia",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
-      "tags": [
-        "Operations"
-      ],
-      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-gtm-lead-germany-munich-378172",
-      "title": "GTM Lead Germany",
-      "company": "Parallel",
+      "id": "arbeit-forward-deployed-engineer-munich-449268",
+      "title": "Forward Deployed Engineer",
+      "company": "Auterion",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/parallel/gtm-lead-germany-munich-378172",
+      "published_at": "2026-12-21T00:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
       "tags": [
-        "New Business"
+        "Engineering"
       ],
-      "description": "At Parallel, we build AI agents that run hospitals' hardest workflowsWe build a platform of AI agents that take on the complex, repetitive workflows clogging ho...",
+      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific custome...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-product-designer-berlin-183061",
-      "title": "Product Designer",
-      "company": "Knowunity GmbH",
+      "id": "arbeit-remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "company": "Makersite GmbH",
       "company_logo": "",
-      "category": "design",
+      "category": "marketing",
+      "location": "Remote job",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-21T00:31:43.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "description": "Account Executive (m/f/x) (French Speaking)&nbsp;Location: EU&nbsp;(Remote)&nbsp;Comp: 120k EUR base&nbsp;Territories: France / Benelux / Southern Europe&nbsp;&...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-enterprise-account-executive-uki-nordics-berlin-487260",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "company": "Makersite GmbH",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote job",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-21T00:31:43.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "description": "Account Executive (m/f/x) (English Speaking)&nbsp;Location: EU&nbsp;(Remote)&nbsp;Comp: 120k EUR base&nbsp;Territories: UKI/Nordics&nbsp;&nbsp;Who You’ll Work F...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T23:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-As...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T23:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-As...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
+      "title": "Full-Stack Entwickler (m/w/d) – Flutter & Java | KI-getriebene Softwareentwicklung",
+      "company": "viatolea",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nuremberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T23:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/viatolea/full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Vollzeit · ab sofort · vor Ort in NürnbergÜber unsMit viatolea® finden Menschen mit Beschwerden durch Nahrungsmittelunverträglichkeiten heraus, welche Lebensmit...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-product-builder-hub-20717",
+      "title": "Senior Product Builder - Hub",
+      "company": "Camunda",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "tags": [
+        "Products"
+      ],
+      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-frankfurt-customer-care-manager-frankfurt-am-main-54406",
+      "title": "FRANKFURT - Customer Care Manager (m/w/d)",
+      "company": "Roadsurfer",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Frankfurt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T21:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/frankfurt-customer-care-manager-frankfurt-am-main-54406",
+      "tags": [
+        "Regional Station Management Europe"
+      ],
+      "description": "Warum roadsurfer?TEAMSPIRIT &amp; TEAMEVENTS: Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-nurnberg-standortleitung-furth-194450",
+      "title": "NÜRNBERG - Standortleitung (m/w/d)",
+      "company": "Roadsurfer",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nürnberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T21:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-standortleitung-furth-194450",
+      "tags": [
+        "Regional Station Management Europe"
+      ],
+      "description": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-nurnberg-station-manager-furth-381863",
+      "title": "NÜRNBERG - Station Manager (m/w/d)",
+      "company": "Roadsurfer",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nürnberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T21:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-station-manager-furth-381863",
+      "tags": [
+        "Regional Station Management Europe"
+      ],
+      "description": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-kmu-all-genders-berlin-468651",
+      "title": "Account Executive - KMU (all genders)",
+      "company": "Integral De",
+      "company_logo": "",
+      "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
+      "published_at": "2026-12-20T21:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/integral-de/account-executive-kmu-all-genders-berlin-468651",
       "tags": [
-        "Design"
+        "Go-to-Market"
       ],
-      "description": "Every student on Earth deserves what only the lucky few get today: a brilliant tutor who knows them, believes in them and shows up every day. We are building th...",
+      "description": "MissionIntegral wurde im Oktober 2024 gegründet und ist bereits eines der am schnellsten wachsenden Startups in Deutschland. Wir entwickeln die führende KI-nati...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-principal-engineer-254521",
-      "title": "Principal Engineer (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-ai-engineer-berlin-87342",
+      "title": "AI Engineer (m/w/d)",
+      "company": "Presales Unleashed GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
+      "location": "Berlin",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T21:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
+      "published_at": "2026-12-20T21:30:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
       "tags": [
-        "Engineering"
+        "Remote",
+        "Data Scientist"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "description": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglichMontagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Pl...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-principal-engineer-183263",
-      "title": "Principal Engineer (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-technical-sap-enterprise-architect-heidelberg-germany-349397",
+      "title": "Technical SAP Enterprise Architect (w/m/d)",
+      "company": "Westernacher",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Heidelberg, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T21:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
+      "published_at": "2026-12-20T21:07:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/technical-sap-enterprise-architect-heidelberg-germany-349397",
       "tags": [
-        "Engineering"
+        "Europe"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt...",
+      "description": "\nAls Technical Enterprise Architect bei&nbsp;Westernacher&nbsp;sind Sie strategischer Sparringspartner für unsere Kunden bei der Planung und Umsetzung anspruchs...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-engineering-manager-business-technology-76136",
-      "title": "Engineering Manager, Business Technology  (m/f/d)",
-      "company": "autoscout24",
+      "id": "arbeit-solution-architect-sap-ewm-heidelberg-germany-65030",
+      "title": "Solution Architect SAP EWM (m/f/d)",
+      "company": "Westernacher",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Heidelberg, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-19T21:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-76136",
+      "published_at": "2026-12-20T21:07:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
       "tags": [
-        "IT Operations"
+        "Europe"
       ],
-      "description": "&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;A career driven by you.&lt;/strong&gt; Join AutoScout24 Group and experience life in the fast lane. We’re not just leading th...",
+      "description": "Join Westernacher Consulting as a Solution Architect SAP EWM and help customers shape and deliver complex SAP warehouse and supply chain transformations. You wi...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "title": "Senior SAP Master Data Management Consultant (m/w/d)",
+      "company": "Westernacher",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heidelberg, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-20T21:07:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "tags": [
+        "Europe"
+      ],
+      "description": "Join Westernacher Consulting as a Senior SAP Master Data Management Consultant (f/m/d) and help clients build the data foundation for successful SAP S/4HANA tra...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
