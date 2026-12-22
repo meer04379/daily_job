@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:10:30.289Z",
-  "total_count": 32,
+  "updated_at": "2026-12-22T04:53:17.293Z",
+  "total_count": 31,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-21T03:10:30.288Z",
+      "published_at": "2026-12-22T04:53:17.293Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-21T03:10:30.288Z",
+      "published_at": "2026-12-22T04:53:17.293Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-21T03:10:30.288Z",
+      "published_at": "2026-12-22T04:53:17.293Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -331,298 +331,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091177",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "company_logo": "https://remotive.com/job/2091177/logo",
+      "id": "arbeit-mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
+      "title": "(Mid/Senior) Robotics or Mechatronics Technician/Engineer (m/f/d)",
+      "company": "Agilerobotsse",
+      "company_logo": "",
       "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14/hour",
-      "published_at": "2026-11-19T14:58:42",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:55:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
       "tags": [
-        "android",
-        "ios",
-        "social media",
-        "teaching"
+        "R&D Humanoids"
       ],
-      "description": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. Bu...",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;h4&gt;About the role&lt;/h4&gt;\n&lt;p&gt;We are seeking a driven technician (m/f/d) with proven hands-on experience in mechanical assemb...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-forward-deployed-engineer-munich-449268",
-      "title": "Forward Deployed Engineer",
-      "company": "Auterion",
+      "id": "arbeit-application-security-engineer-cologne-474132",
+      "title": "Application Security Engineer (m/f/d)",
+      "company": "SoSafe",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/application-security-engineer-cologne-474132",
+      "tags": [
+        "Security"
+      ],
+      "description": "Application Security Engineer (m/f/d) SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platfo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-chief-of-staff-munich-12215",
+      "title": "Chief of Staff",
+      "company": "Mercura",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-21T00:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
+      "published_at": "2026-12-22T03:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mercura/chief-of-staff-munich-12215",
+      "tags": [
+        "Product & Operations"
+      ],
+      "description": "About MercuraMercura (YC W25) is building agents for industrial trade. Our AI agents handle $6B+ in annual trade volume for manufacturers and distributors like ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-frontend-engineer-gilching-367220",
+      "title": "Frontend Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Gilching, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:31:35.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "tags": [
+        "Software"
+      ],
+      "description": "About the role:As a Frontend Developer (m/f/d) at Quantum-Systems, you will play an important role in developing modern, intuitive, and high-performance user in...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-group-controller-data-analytics-regensburg-10713",
+      "title": "Group Controller (m/f/d) Data & Analytics",
+      "company": "SGB-SMIT Group",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Regensburg, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:31:32.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/group-controller-data-analytics-regensburg-10713",
+      "tags": [
+        "Finance"
+      ],
+      "description": "Transform with us the future of energy ⚡The SGB‑SMIT Group is an international transformer manufacturer with locations in Europe, Asia and America. With reliabl...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikantin-brand-product-marketing-berlin-288602",
+      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
+      "company": "Amperecloud GmbH",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Berlin , Berlin, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:31:32.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-288602",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "Das Betriebssystem für die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gewährleisten, das ist unsere Mission. Unsere Mission is...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-embedded-software-engineer-munich-germany-334722",
+      "title": "Senior Embedded Software Engineer",
+      "company": "CesiumAstro",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:07:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-334722",
       "tags": [
         "Engineering"
       ],
-      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific custome...",
+      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
-      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
-      "company": "Makersite GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote job",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-21T00:31:43.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "description": "Account Executive (m/f/x) (French Speaking)&nbsp;Location: EU&nbsp;(Remote)&nbsp;Comp: 120k EUR base&nbsp;Territories: France / Benelux / Southern Europe&nbsp;&...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-enterprise-account-executive-uki-nordics-berlin-487260",
-      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
-      "company": "Makersite GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote job",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-21T00:31:43.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "description": "Account Executive (m/f/x) (English Speaking)&nbsp;Location: EU&nbsp;(Remote)&nbsp;Comp: 120k EUR base&nbsp;Territories: UKI/Nordics&nbsp;&nbsp;Who You’ll Work F...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "company": "notara GmbH",
+      "id": "arbeit-lead-communications-architect-munich-germany-308656",
+      "title": "Lead Communications Architect",
+      "company": "CesiumAstro",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T23:00:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-As...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "company": "notara GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T23:00:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-As...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
-      "title": "Full-Stack Entwickler (m/w/d) – Flutter & Java | KI-getriebene Softwareentwicklung",
-      "company": "viatolea",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Nuremberg",
+      "location": "Munich, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T23:00:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/viatolea/full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
+      "published_at": "2026-12-22T03:07:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
       "tags": [
-        "Software Development"
+        "Engineering"
       ],
-      "description": "Vollzeit · ab sofort · vor Ort in NürnbergÜber unsMit viatolea® finden Menschen mit Beschwerden durch Nahrungsmittelunverträglichkeiten heraus, welche Lebensmit...",
+      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-product-builder-hub-20717",
-      "title": "Senior Product Builder - Hub",
-      "company": "Camunda",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
-      "tags": [
-        "Products"
-      ],
-      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-frankfurt-customer-care-manager-frankfurt-am-main-54406",
-      "title": "FRANKFURT - Customer Care Manager (m/w/d)",
-      "company": "Roadsurfer",
+      "id": "arbeit-senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
+      "title": "Senior Infrastructure DevOps Engineer -100% Remote (Germany)",
+      "company": "Innocraft",
       "company_logo": "",
       "category": "tech",
       "location": "Frankfurt",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/frankfurt-customer-care-manager-frankfurt-am-main-54406",
+      "published_at": "2026-12-22T03:07:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
       "tags": [
-        "Regional Station Management Europe"
+        "Engineering"
       ],
-      "description": "Warum roadsurfer?TEAMSPIRIT &amp; TEAMEVENTS: Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie...",
+      "description": "Help build the open future of digital intelligence!\nAt InnoCraft (trading as Matomo), we believe everyone has the right to data sovereignty, privacy, and amazin...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-nurnberg-standortleitung-furth-194450",
-      "title": "NÜRNBERG - Standortleitung (m/w/d)",
-      "company": "Roadsurfer",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Nürnberg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-standortleitung-furth-194450",
-      "tags": [
-        "Regional Station Management Europe"
-      ],
-      "description": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-nurnberg-station-manager-furth-381863",
-      "title": "NÜRNBERG - Station Manager (m/w/d)",
-      "company": "Roadsurfer",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Nürnberg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-station-manager-furth-381863",
-      "tags": [
-        "Regional Station Management Europe"
-      ],
-      "description": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-kmu-all-genders-berlin-468651",
-      "title": "Account Executive - KMU (all genders)",
-      "company": "Integral De",
+      "id": "arbeit-senior-technical-product-owner-data-berlin-144428",
+      "title": "Senior Technical Product Owner – Data",
+      "company": "Lovehoney Group",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/integral-de/account-executive-kmu-all-genders-berlin-468651",
+      "published_at": "2026-12-22T03:07:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-technical-product-owner-data-berlin-144428",
       "tags": [
-        "Go-to-Market"
+        "70.5. Tech - Data"
       ],
-      "description": "MissionIntegral wurde im Oktober 2024 gegründet und ist bereits eines der am schnellsten wachsenden Startups in Deutschland. Wir entwickeln die führende KI-nati...",
+      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ai-engineer-berlin-87342",
-      "title": "AI Engineer (m/w/d)",
-      "company": "Presales Unleashed GmbH",
+      "id": "arbeit-senior-growth-marketing-manager-berlin-494781",
+      "title": "Senior Growth Marketing Manager",
+      "company": "Lovehoney Group",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-22T03:07:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-growth-marketing-manager-berlin-494781",
+      "tags": [
+        "24.1. Brand Management"
+      ],
+      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-value-engineer-police-bundeswehr-307009",
+      "title": "Senior Value Engineer - Police / Bundeswehr",
+      "company": "celonis",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:30:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+      "published_at": "2026-12-22T00:55:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-police-bundeswehr-307009",
       "tags": [
-        "Remote",
-        "Data Scientist"
+        "Value Engineering"
       ],
-      "description": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglichMontagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Pl...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-technical-sap-enterprise-architect-heidelberg-germany-349397",
-      "title": "Technical SAP Enterprise Architect (w/m/d)",
-      "company": "Westernacher",
+      "id": "arbeit-remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
+      "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
+      "company": "celonis",
       "company_logo": "",
       "category": "tech",
-      "location": "Heidelberg, Germany",
-      "type": "Full Time",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:07:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/technical-sap-enterprise-architect-heidelberg-germany-349397",
+      "published_at": "2026-12-22T00:55:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
       "tags": [
-        "Europe"
+        "Value Engineering"
       ],
-      "description": "\nAls Technical Enterprise Architect bei&nbsp;Westernacher&nbsp;sind Sie strategischer Sparringspartner für unsere Kunden bei der Planung und Umsetzung anspruchs...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-solution-architect-sap-ewm-heidelberg-germany-65030",
-      "title": "Solution Architect SAP EWM (m/f/d)",
-      "company": "Westernacher",
+      "id": "arbeit-remote-senior-presales-and-solution-consultant-public-sector-457383",
+      "title": "Senior PreSales and Solution Consultant - Public Sector",
+      "company": "celonis",
       "company_logo": "",
       "category": "tech",
-      "location": "Heidelberg, Germany",
-      "type": "Full Time",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:07:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+      "published_at": "2026-12-22T00:55:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-public-sector-457383",
       "tags": [
-        "Europe"
+        "Value Engineering"
       ],
-      "description": "Join Westernacher Consulting as a Solution Architect SAP EWM and help customers shape and deliver complex SAP warehouse and supply chain transformations. You wi...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-sap-master-data-management-consultant-heidelberg-germany-92620",
-      "title": "Senior SAP Master Data Management Consultant (m/w/d)",
-      "company": "Westernacher",
+      "id": "arbeit-remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+      "company": "celonis",
       "company_logo": "",
       "category": "tech",
-      "location": "Heidelberg, Germany",
-      "type": "Full Time",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-20T21:07:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "published_at": "2026-12-22T00:55:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
       "tags": [
-        "Europe"
+        "Value Engineering"
       ],
-      "description": "Join Westernacher Consulting as a Senior SAP Master Data Management Consultant (f/m/d) and help clients build the data foundation for successful SAP S/4HANA tra...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
