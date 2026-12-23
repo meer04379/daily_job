@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:53:17.293Z",
+  "updated_at": "2026-12-23T04:03:09.503Z",
   "total_count": 31,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-22T04:53:17.293Z",
+      "published_at": "2026-12-23T04:03:09.503Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-22T04:53:17.293Z",
+      "published_at": "2026-12-23T04:03:09.503Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-22T04:53:17.293Z",
+      "published_at": "2026-12-23T04:03:09.503Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -331,272 +331,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
-      "title": "(Mid/Senior) Robotics or Mechatronics Technician/Engineer (m/f/d)",
-      "company": "Agilerobotsse",
+      "id": "arbeit-werkstudent-growth-development-fitness-berlin-192091",
+      "title": "Werkstudent Growth & Development Fitness (m/w/d)",
+      "company": "Zirkla GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
+      "location": "Berlin",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:55:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
+      "published_at": "2026-12-23T02:30:47.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091",
       "tags": [
-        "R&D Humanoids"
+        "Remote",
+        "Business Development"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;h4&gt;About the role&lt;/h4&gt;\n&lt;p&gt;We are seeking a driven technician (m/f/d) with proven hands-on experience in mechanical assemb...",
+      "description": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus.Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten....",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-application-security-engineer-cologne-474132",
-      "title": "Application Security Engineer (m/f/d)",
-      "company": "SoSafe",
+      "id": "arbeit-enterprise-account-executive-banking-dach-341023",
+      "title": "Enterprise Account Executive – Banking (DACH)",
+      "company": "nCino, Inc.",
       "company_logo": "",
-      "category": "tech",
-      "location": "Cologne",
+      "category": "marketing",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/application-security-engineer-cologne-474132",
+      "published_at": "2026-12-23T00:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ncino-inc/enterprise-account-executive-banking-dach-341023",
       "tags": [
-        "Security"
+        "Sales"
       ],
-      "description": "Application Security Engineer (m/f/d) SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platfo...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Curious Minds. Bold Ideas. Extraordinary Impact&lt;/strong&gt;.&lt;br&gt;&lt;br&gt;We&#39;re t...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-chief-of-staff-munich-12215",
-      "title": "Chief of Staff",
-      "company": "Mercura",
+      "id": "arbeit-remote-technical-support-engineer-apac-79152",
+      "title": "Technical Support Engineer (APAC)",
+      "company": "Lovable",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+      "tags": [
+        "Customer Experience"
+      ],
+      "description": "TL;DRThis role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Yo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-associate-director-customer-success-109196",
+      "title": "Associate Director, Customer Success",
+      "company": "Spring Health",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+      "tags": [
+        "Sales"
+      ],
+      "description": "Our mission: eliminating every barrier to mental health.Spring Health is a global mental health company on a mission to eliminate every barrier to mental health...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikum-product-marketing-berlin-441640",
+      "title": "Praktikum Product Marketing (x/f/m)",
+      "company": "Doctolib",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-product-marketing-berlin-441640",
+      "tags": [
+        "Business Functions"
+      ],
+      "description": "Gemeinsam gestalten wir die Gesundheitsversorgung der Zukunft Doctolib sucht Dich zum nächstmöglichen Zeitpunkt als Praktikant:in im Bereich Product Marketing  ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-media-design-hamburg-218637",
+      "title": "Working Student - Media Design (f/m/d)",
+      "company": "Zeal Network",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637",
+      "tags": [
+        "Business"
+      ],
+      "description": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider thr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-manufacturing-lead-munich-185657",
+      "title": "Manufacturing Lead (f/m/d)",
+      "company": "Quantumdiamonds",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich HQ",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/manufacturing-lead-munich-185657",
+      "tags": [
+        "Business"
+      ],
+      "description": "The roleYou’ll build QD’s manufacturing from the ground up. As we move from complex systems built by experts to repeatable series production, you set up a lean,...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-customer-success-manager-berlin-294529",
+      "title": "Senior Customer Success Manager",
+      "company": "Walkme",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:27:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/walkme/senior-customer-success-manager-berlin-294529",
+      "tags": [
+        "Customer Success"
+      ],
+      "description": "Industry leader? Well, how about an industry creator?!\n&nbsp;\nWalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizat...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-cto-office-munich-213858",
+      "title": "Intern – CTO Office (m/f/x)",
+      "company": "FINN",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mercura/chief-of-staff-munich-12215",
+      "published_at": "2026-12-23T00:27:47.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858",
       "tags": [
-        "Product & Operations"
+        "Tech"
       ],
-      "description": "About MercuraMercura (YC W25) is building agents for industrial trade. Our AI agents handle $6B+ in annual trade volume for manufacturers and distributors like ...",
+      "description": "Your Role&nbsp;\n&nbsp;\nAs an Intern to the CTO Office, you will report to Henriette, our Chief of Staff to the CTO, and support our CTO Andi on day-to-day opera...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-frontend-engineer-gilching-367220",
-      "title": "Frontend Engineer (m/f/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-business-development-intern-to-the-senior-growth-leadership-munich-283475",
+      "title": "Business Development Intern to the Senior Growth Leadership (m/w/d)",
+      "company": "FINN",
       "company_logo": "",
       "category": "tech",
-      "location": "Gilching, Bayern, Germany",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "published_at": "2026-12-23T00:27:47.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/finn/business-development-intern-to-the-senior-growth-leadership-munich-283475",
       "tags": [
-        "Software"
+        "Internships"
       ],
-      "description": "About the role:As a Frontend Developer (m/f/d) at Quantum-Systems, you will play an important role in developing modern, intuitive, and high-performance user in...",
+      "description": "Your Role\n&nbsp;\nJoin FINN’s Growth department in Munich as a Business Development Intern (m/w/d). You will be matched into one of two high-impact tracks based ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-group-controller-data-analytics-regensburg-10713",
-      "title": "Group Controller (m/f/d) Data & Analytics",
-      "company": "SGB-SMIT Group",
+      "id": "arbeit-partner-business-director-11956-germany-120465",
+      "title": "Partner Business Director - 11956",
+      "company": "Coupa",
       "company_logo": "",
-      "category": "finance",
-      "location": "Regensburg, Bayern, Germany",
+      "category": "tech",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/group-controller-data-analytics-regensburg-10713",
+      "published_at": "2026-12-23T00:27:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/coupa/partner-business-director-11956-germany-120465",
       "tags": [
-        "Finance"
+        "Partners"
       ],
-      "description": "Transform with us the future of energy ⚡The SGB‑SMIT Group is an international transformer manufacturer with locations in Europe, Asia and America. With reliabl...",
+      "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-praktikantin-brand-product-marketing-berlin-288602",
-      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
-      "company": "Amperecloud GmbH",
+      "id": "arbeit-werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629",
+      "title": "Werkstudent (m/w/d) für den Bereich Engineering",
+      "company": "Ircagroup",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hochheim am Main, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T00:27:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629",
+      "tags": [
+        "Maintenance"
+      ],
+      "description": "IRCA ist ein führender internationaler Anbieter von Halbfertigprodukten für den Bäckerei-, Konditorei- und&nbsp;Eiscrememarkt und bedient sowohl unabhängige Pro...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sales-fm-director-germany-35663",
+      "title": "Sales FM Director Germany",
+      "company": "Ircagroup",
       "company_logo": "",
       "category": "marketing",
-      "location": "Berlin , Berlin, Germany",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-288602",
+      "published_at": "2026-12-23T00:27:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/sales-fm-director-germany-35663",
       "tags": [
-        "Marketing"
+        "Sales EMEA"
       ],
-      "description": "Das Betriebssystem für die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gewährleisten, das ist unsere Mission. Unsere Mission is...",
+      "description": "Who we are:IRCA Group, an Advent portfolio company, was founded in Italy in 1919, and it is a leading international B2B provider of high-quality semi-finished i...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-embedded-software-engineer-munich-germany-334722",
-      "title": "Senior Embedded Software Engineer",
-      "company": "CesiumAstro",
+      "id": "arbeit-senior-embedded-software-engineer-image-video-processing-aalen-443271",
+      "title": "Senior Embedded Software Engineer – Image & Video Processing (m/w/d)",
+      "company": "Emerge Tech",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Germany",
+      "location": "Aalen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-334722",
+      "published_at": "2026-12-23T00:00:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emerge-tech/senior-embedded-software-engineer-image-video-processing-aalen-443271",
       "tags": [
-        "Engineering"
+        "Embedded Systems",
+        "Firmware Development"
       ],
-      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
+      "description": "From sensor to screen: the whole cycle is yoursYour employer is hema electronic GmbH in Aalen, Germany. Emerge Tech publishes this position on behalf of hema.he...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-lead-communications-architect-munich-germany-308656",
-      "title": "Lead Communications Architect",
-      "company": "CesiumAstro",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
-      "title": "Senior Infrastructure DevOps Engineer -100% Remote (Germany)",
-      "company": "Innocraft",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Frankfurt",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Help build the open future of digital intelligence!\nAt InnoCraft (trading as Matomo), we believe everyone has the right to data sovereignty, privacy, and amazin...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-technical-product-owner-data-berlin-144428",
-      "title": "Senior Technical Product Owner – Data",
-      "company": "Lovehoney Group",
+      "id": "arbeit-staff-technical-product-manager-data-ai-x-berlin-118461",
+      "title": "Staff Technical Product Manager Data & AI (w/m/d/x)",
+      "company": "EMIL Group GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-technical-product-owner-data-berlin-144428",
+      "published_at": "2026-12-22T23:30:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/staff-technical-product-manager-data-ai-x-berlin-118461",
       "tags": [
-        "70.5. Tech - Data"
+        "Product Management"
       ],
-      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-growth-marketing-manager-berlin-494781",
-      "title": "Senior Growth Marketing Manager",
-      "company": "Lovehoney Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-growth-marketing-manager-berlin-494781",
-      "tags": [
-        "24.1. Brand Management"
-      ],
-      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-value-engineer-police-bundeswehr-307009",
-      "title": "Senior Value Engineer - Police / Bundeswehr",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-police-bundeswehr-307009",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-      "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-presales-and-solution-consultant-public-sector-457383",
-      "title": "Senior PreSales and Solution Consultant - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-public-sector-457383",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-      "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
+      "description": "DEINE ROLLE\nVersicherer erwarten KI, die in ihren Prozessen echte Arbeit übernimmt, vom Auslesen von Schadendokumenten bis zur Produktkonfiguration. Als Staff T...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
