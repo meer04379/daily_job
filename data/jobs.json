@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:09:43.401Z",
+  "updated_at": "2026-12-25T03:53:42.121Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-24T04:09:43.401Z",
+      "published_at": "2026-12-25T03:53:42.121Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-24T04:09:43.401Z",
+      "published_at": "2026-12-25T03:53:42.121Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-24T04:09:43.401Z",
+      "published_at": "2026-12-25T03:53:42.121Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,272 +310,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-senior-data-analytics-engineer-munich-bavaria-375895",
-      "title": "Senior Data & Analytics Engineer (m/f/d)",
-      "company": "Agilerobotsse",
+      "id": "arbeit-client-services-manager-cologne-144479",
+      "title": "Client Services Manager",
+      "company": "Ogury",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-data-analytics-engineer-munich-bavaria-375895",
+      "published_at": "2026-12-25T00:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479",
       "tags": [
-        "Business Intelligence"
+        "Client Services"
       ],
-      "description": "&lt;p&gt;At Agile Robots, we are bridging the gap between AI and robotics. As a Senior Data &amp;amp; Analytics Engineer in our Group BI Function, you will buil...",
+      "description": "The persona intelligence engine.Client Services Manager CologneClient Services - / Full-Time / HybridAbout OguryOgury is a global adtech company powered by Pers...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
-      "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
-      "company": "Agilerobotsse",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
-      "tags": [
-        "Industrial Automation & Robotic Applications"
-      ],
-      "description": "&lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;This role is based at our daughter company Krause Automation in Bremen.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;spa...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-forward-deployed-engineer-for-robotics-munich-bavaria-97857",
-      "title": "Forward Deployed Engineer for Robotics (m/f/d)",
-      "company": "Agilerobotsse",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
-      "tags": [
-        "Applied Automation Intelligence"
-      ],
-      "description": "&lt;div class=&quot;TranslationField-module__fieldItem___g4pRX&quot;&gt;\n&lt;h4 class=&quot;TokenisedTypography-module__EzGiEkH0__v6-3-8 TranslationField-module...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-full-stack-developer-java-react-357658",
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "company": "ecosio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "tags": [
-        "Web App Development"
-      ],
-      "description": "&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Company Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;ecosio is a fast-growin...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-business-development-working-student-german-speaking-berlin-36175",
-      "title": "Business Development Working Student (German-speaking)",
-      "company": "via",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
-      "tags": [
-        "Partnerships"
-      ],
-      "description": "&lt;p&gt;Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective e...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-head-of-people-tech-analytics-berlin-89653",
-      "title": "Head of People Tech & Analytics",
-      "company": "sumup",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/head-of-people-tech-analytics-berlin-89653",
-      "tags": [
-        "People"
-      ],
-      "description": "&lt;p&gt;At SumUp our People Systems carry more than 4,500 colleagues across 25+ markets, and every record, integration and data flow shapes how people get hire...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-working-student-query-engine-database-systems-munich-479355",
-      "title": "Working Student - Query Engine / Database Systems",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/working-student-query-engine-database-systems-munich-479355",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-product-designer-design-systems-berlin-385095",
-      "title": "Principal Product Designer, Design Systems",
-      "company": "intercom",
-      "company_logo": "",
-      "category": "design",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/intercom/principal-product-designer-design-systems-berlin-385095",
-      "tags": [
-        "Product Design"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-country-manager-germany-shift-munich-184067",
-      "title": "Country Manager - Germany (Shift)",
-      "company": "Microagi",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/microagi/country-manager-germany-shift-munich-184067",
-      "tags": [
-        "Shift"
-      ],
-      "description": "Accelerating embodied AGI.The next ten years of AI will not be won in software. They will be won in the physical world: in factories, hospitals, kitchens, field...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-forward-deployed-solution-strategist-germany-dach-302113",
-      "title": "Forward Deployed Solution Strategist  (Germany)",
-      "company": "Lyric",
-      "company_logo": "",
-      "category": "tech",
-      "location": "DACH",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyric/forward-deployed-solution-strategist-germany-dach-302113",
-      "tags": [
-        "Customer Success / Professional Services"
-      ],
-      "description": "About the CompanyWhy We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decision...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-forward-deployed-engagement-lead-germany-dach-252505",
-      "title": "Forward Deployed Engagement Lead (Germany)",
-      "company": "Lyric",
-      "company_logo": "",
-      "category": "tech",
-      "location": "DACH",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyric/forward-deployed-engagement-lead-germany-dach-252505",
-      "tags": [
-        "Customer Success / Professional Services"
-      ],
-      "description": "About the CompanyWhy We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decision...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-thermal-solutions-engineer-munich-germany-164337",
-      "title": "Principal Thermal Solutions Engineer - Munich, Germany",
-      "company": "Vinci",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vinci/principal-thermal-solutions-engineer-munich-germany-164337",
-      "tags": [
-        "GTM"
-      ],
-      "description": "About VinciWe are building Physics AI for hardware design. Our software platform helps hardware designers and physics simulation engineers explore, analyze, and...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-thermal-mechanical-engineer-munich-germany-30821",
-      "title": "Principal Thermal-Mechanical Engineer-Munich, Germany",
-      "company": "Vinci",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vinci/principal-thermal-mechanical-engineer-munich-germany-30821",
-      "tags": [
-        "GTM"
-      ],
-      "description": "About UsWe are building Physics AI for hardware design. Our software platform helps hardware designers and physics simulation engineers explore, analyze, and op...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-dach-enterprise-account-executive-ai-appsec-germany-492498",
-      "title": "DACH Enterprise Account Executive | AI AppSec",
-      "company": "Escape",
+      "id": "arbeit-partner-sales-director-berlin-368348",
+      "title": "Partner Sales Director",
+      "company": "Kong",
       "company_logo": "",
       "category": "tech",
       "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/escape/dach-enterprise-account-executive-ai-appsec-germany-492498",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kong/partner-sales-director-berlin-368348",
       "tags": [
-        "Business Team"
+        "All Cost Center"
       ],
-      "description": "Are you ready to shape the future of AI-powered Cybersecurity?About EscapeAt Escape, we're redefining offensive security for the AI era. Our platform combines A...",
+      "description": "Help the world move AI.At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate fas...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-incident-response-lead-139514",
-      "title": "Incident Response Lead",
-      "company": "Artemis",
+      "id": "arbeit-sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+      "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
+      "company": "Lio",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+      "tags": [
+        "Implementation"
+      ],
+      "description": "About LioAt Lio, we're building the world's first multi-agent AI platform for enterprise procurement. Backed by Y Combinator (S23) and a16z, we're transforming ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-growth-associate-intern-all-genders-munich-340220",
+      "title": "Growth Associate Intern (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "Growth Associate Intern (Munich)AI is fundamentally changing how enterprises operate. For decades, procurement teams have relied on spreadsheets, emails and fra...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "title": "Founders Associate Internship - CEO Office (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "You’re not just supporting leadership; you’re amplifying the impact of the CEO and shaping the initiatives that drive Lio’s growth. As a Founders Associate Inte...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founders-associate-internship-coo-office-all-genders-munich-246957",
+      "title": "Founders Associate Internship - COO Office (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
+      "tags": [
+        "Implementation"
+      ],
+      "description": "You’re not just supporting leadership; you’re amplifying the impact of the COO and shaping the operations that keep Lio running at scale. As a Founders Associat...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-videographer-creative-producer-munich-498356",
+      "title": "Videographer & Creative Producer",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "About LioSome of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thous...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-growth-strategist-munich-182844",
+      "title": "Growth Strategist",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "About LioSome of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thous...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-afc-kyc-operations-specialist-berlin-199174",
+      "title": "AFC & KYC Operations Specialist (f/m/x)",
+      "company": "Lemon Markets",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin (Hybrid)",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/afc-kyc-operations-specialist-berlin-199174",
+      "tags": [
+        "Brokerage Operations"
+      ],
+      "description": "About lemon.markets 🍋We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowerin...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-customer-success-manager-dach-munich-404044",
+      "title": "Customer Success Manager (DACH)",
+      "company": "Emidat GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emidat-gmbh/customer-success-manager-dach-munich-404044",
+      "tags": [
+        "Commercial"
+      ],
+      "description": "👷🏻‍♀️ What we do 👷🏻‍♀️At Emidat, we get manufacturers back to manufacturing.Why it matters. Today, only 11% of employees in Germany are engaged at work, and...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-infrastructure-program-manager-munich-320395",
+      "title": "Infrastructure Program Manager",
+      "company": "Proxima Fusion GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/infrastructure-program-manager-munich-320395",
+      "tags": [
+        "Operations",
+        "Manufacturing and Supply Chain"
+      ],
+      "description": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max P...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
+      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
+      "company": "teccle group GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-24T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-incident-response-lead-139514",
+      "published_at": "2026-12-25T00:31:32.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
       "tags": [
-        "Security"
+        "People Experience",
+        "Remote"
       ],
-      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield.Our pl...",
+      "description": "Mit über 650 Kolleg:innen an 19 Standorten in ganz Deutschland gestalten wir bei teccle die Zukunft der IT. Seit 2020 bringen wir starke IT-Unternehmen mit unte...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-fachinformatiker-systemintegration-zell-305087",
+      "title": "Fachinformatiker Systemintegration (m/w/d)",
+      "company": "Lamm HR GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Zell, Rheinland-Pfalz, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:31:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/fachinformatiker-systemintegration-zell-305087",
+      "tags": [
+        "IT"
+      ],
+      "description": "Für unseren Kunden, eine der führenden Weinkellereien Deutschlands suchen wir zum nächstmöglichen Zeitpunkt am Standort Zell einen qualifizierten Fachinformatik...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sps-programmierer-twincat-3-mannheim-109330",
+      "title": "SPS-Programmierer (m/w/d) Twincat-3",
+      "company": "Lamm HR GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Mannheim, Rheinland-Pfalz, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:31:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/sps-programmierer-twincat-3-mannheim-109330",
+      "tags": [
+        "IT"
+      ],
+      "description": "Unser Mandant&nbsp;ist ein führenderes Ingenieurdienstleistungsunternehmen im Bereich Automatisierungstechnik mit Sitz in Ketsch am Rhein. Das Unternehmen entwi...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-hr-assistant-psa-3-bonn-496915",
+      "title": "Senior HR Assistant (PSA-3)",
+      "company": "United Nations University",
+      "company_logo": "",
+      "category": "design",
+      "location": "Bonn",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T00:20:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/united-nations-university/senior-hr-assistant-psa-3-bonn-496915",
+      "tags": [
+        "Other",
+        "high school or equivalent"
+      ],
+      "description": "United Nations University (UNU)The United Nations University (UNU) is a global think tank and postgraduate teaching organization within the United Nations Syste...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
