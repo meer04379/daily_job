@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:53:42.121Z",
+  "updated_at": "2026-12-26T03:51:38.216Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-25T03:53:42.121Z",
+      "published_at": "2026-12-26T03:51:38.216Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-25T03:53:42.121Z",
+      "published_at": "2026-12-26T03:51:38.216Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-25T03:53:42.121Z",
+      "published_at": "2026-12-26T03:51:38.216Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,275 +310,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-client-services-manager-cologne-144479",
-      "title": "Client Services Manager",
-      "company": "Ogury",
+      "id": "arbeit-core-account-executive-dach-399283",
+      "title": "Core Account Executive - DACH",
+      "company": "Samsara",
       "company_logo": "",
-      "category": "tech",
-      "location": "Cologne",
+      "category": "marketing",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479",
+      "published_at": "2026-12-26T00:55:36.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/samsara/core-account-executive-dach-399283",
       "tags": [
-        "Client Services"
+        "EU Sales"
       ],
-      "description": "The persona intelligence engine.Client Services Manager CologneClient Services - / Full-Time / HybridAbout OguryOgury is a global adtech company powered by Pers...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;&lt;strong&gt;Who we are&lt;/strong...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-partner-sales-director-berlin-368348",
-      "title": "Partner Sales Director",
-      "company": "Kong",
+      "id": "arbeit-head-of-product-sap-berlin-91297",
+      "title": "Head of Product – SAP (f/m/d)",
+      "company": "Qorelo",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kong/partner-sales-director-berlin-368348",
+      "published_at": "2026-12-26T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/qorelo/head-of-product-sap-berlin-91297",
       "tags": [
-        "All Cost Center"
+        "Product"
       ],
-      "description": "Help the world move AI.At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate fas...",
+      "description": "About QoreloAlmost every company running SAP faces the same task: the move to SAP S/4HANA. These programmes run for years, cost tens of millions, and regularly ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
-      "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
-      "tags": [
-        "Implementation"
-      ],
-      "description": "About LioAt Lio, we're building the world's first multi-agent AI platform for enterprise procurement. Backed by Y Combinator (S23) and a16z, we're transforming ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-growth-associate-intern-all-genders-munich-340220",
-      "title": "Growth Associate Intern (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "Growth Associate Intern (Munich)AI is fundamentally changing how enterprises operate. For decades, procurement teams have relied on spreadsheets, emails and fra...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founders-associate-internship-ceo-office-all-genders-munich-460909",
-      "title": "Founders Associate Internship - CEO Office (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "You’re not just supporting leadership; you’re amplifying the impact of the CEO and shaping the initiatives that drive Lio’s growth. As a Founders Associate Inte...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founders-associate-internship-coo-office-all-genders-munich-246957",
-      "title": "Founders Associate Internship - COO Office (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
-      "tags": [
-        "Implementation"
-      ],
-      "description": "You’re not just supporting leadership; you’re amplifying the impact of the COO and shaping the operations that keep Lio running at scale. As a Founders Associat...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-videographer-creative-producer-munich-498356",
-      "title": "Videographer & Creative Producer",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "About LioSome of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thous...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-growth-strategist-munich-182844",
-      "title": "Growth Strategist",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "About LioSome of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thous...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-afc-kyc-operations-specialist-berlin-199174",
-      "title": "AFC & KYC Operations Specialist (f/m/x)",
-      "company": "Lemon Markets",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/afc-kyc-operations-specialist-berlin-199174",
-      "tags": [
-        "Brokerage Operations"
-      ],
-      "description": "About lemon.markets 🍋We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowerin...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-success-manager-dach-munich-404044",
-      "title": "Customer Success Manager (DACH)",
-      "company": "Emidat GmbH",
+      "id": "arbeit-founders-associate-growth-munich-office-195277",
+      "title": "Founders Associate, Growth (Munich Office)",
+      "company": "Dataleap",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/emidat-gmbh/customer-success-manager-dach-munich-404044",
+      "published_at": "2026-12-26T00:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
       "tags": [
-        "Commercial"
+        "Growth"
       ],
-      "description": "👷🏻‍♀️ What we do 👷🏻‍♀️At Emidat, we get manufacturers back to manufacturing.Why it matters. Today, only 11% of employees in Germany are engaged at work, and...",
+      "description": "About DataleapDataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agent...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-infrastructure-program-manager-munich-320395",
-      "title": "Infrastructure Program Manager",
-      "company": "Proxima Fusion GmbH",
+      "id": "arbeit-praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
+      "title": "Praktikum Newsletter schreiben Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d)",
+      "company": "GETHR",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/infrastructure-program-manager-munich-320395",
+      "published_at": "2026-12-25T22:30:29.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
       "tags": [
-        "Operations",
-        "Manufacturing and Supply Chain"
+        "Social Media Manager"
       ],
-      "description": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max P...",
+      "description": "The future of health needs better storytelling.Du möchtest nicht einfach nur Texte schreiben, sondern medizinisches Wissen vermitteln, komplexe wissenschaftlich...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
-      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
-      "company": "teccle group GmbH",
+      "id": "arbeit-remote-strategic-pursuits-account-executive-dach-271004",
+      "title": "Strategic Pursuits Account Executive, DACH",
+      "company": "gitlab",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:31:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
+      "published_at": "2026-12-25T21:55:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
       "tags": [
-        "People Experience",
-        "Remote"
+        "EMEA - Enterprise"
       ],
-      "description": "Mit über 650 Kolleg:innen an 19 Standorten in ganz Deutschland gestalten wir bei teccle die Zukunft der IT. Seit 2020 bringen wir starke IT-Unternehmen mit unte...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-fachinformatiker-systemintegration-zell-305087",
-      "title": "Fachinformatiker Systemintegration (m/w/d)",
-      "company": "Lamm HR GmbH",
+      "id": "arbeit-remote-new-business-account-executive-dach-51484",
+      "title": "New Business Account Executive - DACH",
+      "company": "gitlab",
       "company_logo": "",
       "category": "tech",
-      "location": "Zell, Rheinland-Pfalz, Deutschland",
-      "type": "Full Time",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:31:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/fachinformatiker-systemintegration-zell-305087",
+      "published_at": "2026-12-25T21:55:29.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
       "tags": [
-        "IT"
+        "New Business - EMEA"
       ],
-      "description": "Für unseren Kunden, eine der führenden Weinkellereien Deutschlands suchen wir zum nächstmöglichen Zeitpunkt am Standort Zell einen qualifizierten Fachinformatik...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sps-programmierer-twincat-3-mannheim-109330",
-      "title": "SPS-Programmierer (m/w/d) Twincat-3",
-      "company": "Lamm HR GmbH",
+      "id": "arbeit-manager-forward-deployed-engineering-munich-232777",
+      "title": "Manager, Forward Deployed Engineering",
+      "company": "anthropic",
       "company_logo": "",
       "category": "tech",
-      "location": "Mannheim, Rheinland-Pfalz, Deutschland",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:31:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/sps-programmierer-twincat-3-mannheim-109330",
+      "published_at": "2026-12-25T21:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
       "tags": [
-        "IT"
+        "Applied AI"
       ],
-      "description": "Unser Mandant&nbsp;ist ein führenderes Ingenieurdienstleistungsunternehmen im Bereich Automatisierungstechnik mit Sitz in Ketsch am Rhein. Das Unternehmen entwi...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic’s mission is to create reliable,...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-hr-assistant-psa-3-bonn-496915",
-      "title": "Senior HR Assistant (PSA-3)",
-      "company": "United Nations University",
+      "id": "arbeit-staff-product-designer-web-foundations-berlin-111629",
+      "title": "Staff Product Designer, Web Foundations",
+      "company": "intercom",
       "company_logo": "",
       "category": "design",
-      "location": "Bonn",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T00:20:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/united-nations-university/senior-hr-assistant-psa-3-bonn-496915",
+      "published_at": "2026-12-25T21:55:26.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
       "tags": [
-        "Other",
-        "high school or equivalent"
+        "Product Design"
       ],
-      "description": "United Nations University (UNU)The United Nations University (UNU) is a global think tank and postgraduate teaching organization within the United Nations Syste...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-research-consultant-hamburg-hamburg-207308",
+      "title": "Senior Research Consultant (m/f/d)",
+      "company": "appinio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg, Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:55:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308",
+      "tags": [
+        "Research Excellence"
+      ],
+      "description": "&lt;ul&gt;\n&lt;li&gt;Location: Europe | Remote&lt;/li&gt;\n&lt;li&gt;Department: Research Excellence&lt;/li&gt;\n&lt;li&gt;Employment Type: Permanent | Full Time&...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
+      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
+      "company": "Teampicnic",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Falkensee, Brandenburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
+      "tags": [
+        "Operations"
+      ],
+      "description": "&lt;section class=&quot;section vacancy-detail-intro-section&quot;&gt;\n&lt;div class=&quot;section-inner&quot;&gt;\n&lt;div class=&quot;entry-intro&quot;&gt;\n&lt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-teamleiter-automation-instandhaltung-berlin-berlin-417918",
+      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
+      "company": "Teampicnic",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918",
+      "tags": [
+        "Operations"
+      ],
+      "description": "&lt;section class=&quot;section vacancy-detail-intro-section&quot;&gt;\n&lt;div class=&quot;section-inner&quot;&gt;\n&lt;div class=&quot;entry-intro&quot;&gt;\n&lt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-people-operations-manager-stuttgart-germany-334100",
+      "title": "People Operations Manager (m/f/d) – Stuttgart, Germany",
+      "company": "Flip GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Stuttgart",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-germany-334100",
+      "tags": [
+        "General & Administration"
+      ],
+      "description": "People Operations Manager (m/f/d) – Stuttgart, GermanyPeople &amp; Culture | Hybrid – Stuttgart base (2–3 days a week) | Minimum 3 years' experienceFlip AI is t...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-commercial-account-executive-munich-138799",
+      "title": "Commercial Account Executive",
+      "company": "Zip",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote - Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zip/commercial-account-executive-munich-138799",
+      "tags": [
+        "Sales"
+      ],
+      "description": "About ZipZip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-483406",
+      "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
+      "company": "Tipico",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:00:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-483406",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-filialleiter-gerne-quereinsteiger-berlin-475200",
+      "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
+      "company": "Tipico",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-25T21:00:39.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-berlin-475200",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "description": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
