@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T03:51:38.216Z",
-  "total_count": 30,
+  "updated_at": "2026-12-27T03:28:53.710Z",
+  "total_count": 29,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-26T03:51:38.216Z",
+      "published_at": "2026-12-27T03:28:53.710Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-26T03:51:38.216Z",
+      "published_at": "2026-12-27T03:28:53.710Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-26T03:51:38.216Z",
+      "published_at": "2026-12-27T03:28:53.710Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,295 +289,278 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091179",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "company_logo": "https://remotive.com/job/2091179/logo",
-      "category": "tech",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "type": "Remote",
-      "salary": "$57K - $67K",
-      "published_at": "2026-11-24T10:31:32",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "tags": [
-        "fullstack",
-        "wordpress",
-        "OOP",
-        "themes"
-      ],
-      "description": "About the Role\nWe're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress pro...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-core-account-executive-dach-399283",
-      "title": "Core Account Executive - DACH",
-      "company": "Samsara",
+      "id": "arbeit-remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
+      "category": "tech",
+      "location": "Remote job",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T00:55:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/samsara/core-account-executive-dach-399283",
+      "published_at": "2026-12-27T00:51:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
       "tags": [
-        "EU Sales"
+        "Technology",
+        "Remote"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;&lt;strong&gt;Who we are&lt;/strong...",
+      "description": "Senior Data Scientist - Research (m/f/x)&nbsp;Location: EU(Remote)&nbsp;&nbsp;Who You’ll Work For:&nbsp;&nbsp;At Makersite, we're pioneering the future of susta...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-head-of-product-sap-berlin-91297",
-      "title": "Head of Product – SAP (f/m/d)",
-      "company": "Qorelo",
+      "id": "arbeit-senior-cloud-developer-bonn-226571",
+      "title": "Senior Cloud Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
+      "tags": [
+        "Customer Cluster Defense & Public Security"
+      ],
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-network-engineer-bonn-313227",
+      "title": "Senior Network Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-cloud-software-engineer-bonn-115614",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-product-lead-adtech-berlin-381241",
+      "title": "Product Lead - Adtech",
+      "company": "Almedia",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/qorelo/head-of-product-sap-berlin-91297",
+      "published_at": "2026-12-27T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
       "tags": [
         "Product"
       ],
-      "description": "About QoreloAlmost every company running SAP faces the same task: the move to SAP S/4HANA. These programmes run for years, cost tens of millions, and regularly ...",
+      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founders-associate-growth-munich-office-195277",
-      "title": "Founders Associate, Growth (Munich Office)",
-      "company": "Dataleap",
+      "id": "arbeit-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
+      "company": "FLC-GROUP",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Essen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T00:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
+      "published_at": "2026-12-27T00:00:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
       "tags": [
-        "Growth"
+        "Quality Management"
       ],
-      "description": "About DataleapDataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agent...",
+      "description": "Über die FLC-GROUPDie FLC-GROUP vereint Catering, Gemeinschaftsverpflegung und verschiedene Dienstleistungen in einer Unternehmensgruppe.Mit mehreren eigenständ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
-      "title": "Praktikum Newsletter schreiben Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d)",
-      "company": "GETHR",
+      "id": "arbeit-people-ops-intern-berlin-429320",
+      "title": "People Ops Intern",
+      "company": "Taktile",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Berlin Office",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T22:30:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
+      "published_at": "2026-12-26T21:40:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
       "tags": [
-        "Social Media Manager"
+        "People"
       ],
-      "description": "The future of health needs better storytelling.Du möchtest nicht einfach nur Texte schreiben, sondern medizinisches Wissen vermitteln, komplexe wissenschaftlich...",
+      "description": "About The RoleTaktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across ba...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-strategic-pursuits-account-executive-dach-271004",
-      "title": "Strategic Pursuits Account Executive, DACH",
-      "company": "gitlab",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-new-business-account-executive-dach-51484",
-      "title": "New Business Account Executive - DACH",
-      "company": "gitlab",
+      "id": "arbeit-remote-software-engineer-operations-research-212898",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
       "company_logo": "",
       "category": "tech",
       "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
+      "published_at": "2026-12-26T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
       "tags": [
-        "New Business - EMEA"
+        "Software Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
+      "description": "About CircuitHubCircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-manager-forward-deployed-engineering-munich-232777",
-      "title": "Manager, Forward Deployed Engineering",
-      "company": "anthropic",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
-      "tags": [
-        "Applied AI"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic’s mission is to create reliable,...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-staff-product-designer-web-foundations-berlin-111629",
-      "title": "Staff Product Designer, Web Foundations",
-      "company": "intercom",
-      "company_logo": "",
-      "category": "design",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
-      "tags": [
-        "Product Design"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-research-consultant-hamburg-hamburg-207308",
-      "title": "Senior Research Consultant (m/f/d)",
-      "company": "appinio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg, Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:25.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308",
-      "tags": [
-        "Research Excellence"
-      ],
-      "description": "&lt;ul&gt;\n&lt;li&gt;Location: Europe | Remote&lt;/li&gt;\n&lt;li&gt;Department: Research Excellence&lt;/li&gt;\n&lt;li&gt;Employment Type: Permanent | Full Time&...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
-      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
-      "company": "Teampicnic",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Falkensee, Brandenburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
-      "tags": [
-        "Operations"
-      ],
-      "description": "&lt;section class=&quot;section vacancy-detail-intro-section&quot;&gt;\n&lt;div class=&quot;section-inner&quot;&gt;\n&lt;div class=&quot;entry-intro&quot;&gt;\n&lt...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-teamleiter-automation-instandhaltung-berlin-berlin-417918",
-      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
-      "company": "Teampicnic",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918",
-      "tags": [
-        "Operations"
-      ],
-      "description": "&lt;section class=&quot;section vacancy-detail-intro-section&quot;&gt;\n&lt;div class=&quot;section-inner&quot;&gt;\n&lt;div class=&quot;entry-intro&quot;&gt;\n&lt...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-people-operations-manager-stuttgart-germany-334100",
-      "title": "People Operations Manager (m/f/d) – Stuttgart, Germany",
-      "company": "Flip GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-germany-334100",
-      "tags": [
-        "General & Administration"
-      ],
-      "description": "People Operations Manager (m/f/d) – Stuttgart, GermanyPeople &amp; Culture | Hybrid – Stuttgart base (2–3 days a week) | Minimum 3 years' experienceFlip AI is t...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-commercial-account-executive-munich-138799",
-      "title": "Commercial Account Executive",
-      "company": "Zip",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote - Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/zip/commercial-account-executive-munich-138799",
-      "tags": [
-        "Sales"
-      ],
-      "description": "About ZipZip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-483406",
-      "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
-      "company": "Tipico",
+      "id": "arbeit-creative-strategist-producer-berlin-475364",
+      "title": "Creative Strategist & Producer (m/f/d)",
+      "company": "praxipal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-483406",
+      "published_at": "2026-12-26T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
       "tags": [
-        "Management",
-        "Team Leader"
+        "Go-to-Market"
       ],
-      "description": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern...",
+      "description": "TL;DR - We’re building the healthcare workforce for tomorrow. Our AI receptionist Luna is already automating patient communication in medical practices today. A...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-filialleiter-gerne-quereinsteiger-berlin-475200",
-      "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
-      "company": "Tipico",
+      "id": "arbeit-first-line-manager-all-genders-munich-338661",
+      "title": "First Line Manager (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T18:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As a First Line Manager at Lio, you're a true player-coach. You b...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-sales-all-genders-munich-59322",
+      "title": "Director Sales (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T18:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As Director Sales at Lio, you're a true player-coach. You build, ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ai-automation-lead-berlin-32766",
+      "title": "AI & Automation Lead (f/m/x)",
+      "company": "Lemon Markets",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin (Hybrid)",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T18:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "About lemon.markets 🍋We grow investing opportunities for all European customers and businesses, providing seamless access to capital markets. We enable everyon...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "company": "thexton armstrong",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Full Time",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-25T21:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-berlin-475200",
+      "published_at": "2026-12-26T17:00:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
       "tags": [
-        "Management",
-        "Team Leader"
+        "Remote",
+        "Business Consulting"
       ],
-      "description": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern...",
+      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. Ih...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "company": "thexton armstrong",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T17:00:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. I...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
