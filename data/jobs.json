@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:28:53.710Z",
+  "updated_at": "2026-12-28T03:55:53.316Z",
   "total_count": 29,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-27T03:28:53.710Z",
+      "published_at": "2026-12-28T03:55:53.316Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-27T03:28:53.710Z",
+      "published_at": "2026-12-28T03:55:53.316Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-27T03:28:53.710Z",
+      "published_at": "2026-12-28T03:55:53.316Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,278 +289,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
+      "id": "arbeit-legal-engineer-product-specialist-munich-84418",
+      "title": "Legal Engineer, Product Specialist",
+      "company": "Harvey",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "description": "Senior Data Scientist - Research (m/f/x)&nbsp;Location: EU(Remote)&nbsp;&nbsp;Who You’ll Work For:&nbsp;&nbsp;At Makersite, we're pioneering the future of susta...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-cloud-developer-bonn-226571",
-      "title": "Senior Cloud Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
+      "published_at": "2026-12-28T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-product-specialist-munich-84418",
       "tags": [
-        "Customer Cluster Defense & Public Security"
+        "Go to Market"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "Why HarveyAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep do...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-network-engineer-bonn-313227",
-      "title": "Senior Network Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-it-cloud-manager-krumbach-165364",
+      "title": "IT & Cloud Manager (m/w/d)",
+      "company": "Everfield",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Germany - Krumbach | Hybrid",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
+      "published_at": "2026-12-28T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/everfield/it-cloud-manager-krumbach-165364",
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "SoCom"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "IT &amp; Cloud Manager (m/w/d)Krumbach-Niederraunau, Bayern · Hybrid · Vollzeit, unbefristetÜber EverfieldEverfield übernimmt, entwickelt und skaliert europäisc...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-sales-development-representative-latam-munich-209220",
+      "title": "Sales Development Representative - LATAM",
+      "company": "Constructor",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
+      "tags": [
+        "Sales"
+      ],
+      "description": "About YouAs Constructor.io’s Sales Development Representative (SDR), you’ll be crucial to driving lead generation activities for Constructor. You’ll be expected...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-customer-success-manager-dach-munich-176315",
+      "title": "Senior Customer Success Manager - DACH",
+      "company": "Constructor",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Remote - Germany",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "published_at": "2026-12-28T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-customer-success-manager-dach-munich-176315",
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "Customer Success"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "About YouYou're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at t...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-cloud-software-engineer-bonn-115614",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-global-communications-manager-karlstein-am-main-41421",
+      "title": "Global Communications Manager (m/f/d)",
+      "company": "BMZ Battery Solutions GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Karlstein am Main",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "published_at": "2026-12-27T23:30:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/global-communications-manager-karlstein-am-main-41421",
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "Public Relations",
+        "Corporate Communication"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaborati...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-product-lead-adtech-berlin-381241",
-      "title": "Product Lead - Adtech",
-      "company": "Almedia",
+      "id": "arbeit-social-media-marketing-berlin-111734",
+      "title": "Social Media Marketing",
+      "company": "Medienberatung Blome",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Full Time",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
+      "published_at": "2026-12-27T23:00:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
       "tags": [
-        "Product"
+        "Remote",
+        "Social Media Manager"
       ],
-      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
+      "description": "Über Medienberatung BlomeIch bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media,...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
-      "company": "FLC-GROUP",
+      "id": "arbeit-sales-managerin-business-development-berlin-320274",
+      "title": "Sales Manager:in Business Development (m/w/d)",
+      "company": "SalesPotentials",
       "company_logo": "",
       "category": "tech",
-      "location": "Essen",
-      "type": "Full Time",
+      "location": "Berlin",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:00:42.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+      "published_at": "2026-12-27T23:00:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274",
       "tags": [
-        "Quality Management"
+        "Remote",
+        "Business Development"
       ],
-      "description": "Über die FLC-GROUPDie FLC-GROUP vereint Catering, Gemeinschaftsverpflegung und verschiedene Dienstleistungen in einer Unternehmensgruppe.Mit mehreren eigenständ...",
+      "description": "Das international wachsende Unternehmen (>200 Mitarbeiter) im Bereich Testing, Inspection, Certification & Compliance (TICC) baut das Geschäft in der DACH-Regio...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-people-ops-intern-berlin-429320",
-      "title": "People Ops Intern",
-      "company": "Taktile",
+      "id": "arbeit-customer-product-manager-cpm-karlstein-am-main-226623",
+      "title": "Customer & Product Manager (CPM) (m/f/d)",
+      "company": "BMZ Battery Solutions GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin Office",
+      "location": "Karlstein am Main",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
+      "published_at": "2026-12-27T22:30:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/customer-product-manager-cpm-karlstein-am-main-226623",
       "tags": [
-        "People"
+        "Product Management"
       ],
-      "description": "About The RoleTaktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across ba...",
+      "description": "About BMZ Battery Solutions GmbHThe BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expe...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-software-engineer-operations-research-212898",
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
+      "id": "arbeit-people-culture-manager-in-teilzeit-sulzberg-415175",
+      "title": "People & Culture Manager (m/w/d) in Teilzeit",
+      "company": "niederwieser",
       "company_logo": "",
       "category": "tech",
+      "location": "Sulzberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T22:00:43.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/niederwieser/people-culture-manager-in-teilzeit-sulzberg-415175",
+      "tags": [
+        "Personnel Specialist"
+      ],
+      "description": "Du willst in Teilzeit arbeiten und Verantwortung für einen ganzen Standort übernehmen? Bei uns teilst du dir die Stelle mit einer hervorragenden Kollegin. Gemei...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sales-engineer-germany-154347",
+      "title": "Senior Sales Engineer - Germany",
+      "company": "zscaler",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T21:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zscaler/senior-sales-engineer-germany-154347",
+      "tags": [
+        "EMEA Field Sales"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-enterprise-account-executive-ii-uae-185252",
+      "title": "Enterprise Account Executive II - UAE",
+      "company": "Camunda",
+      "company_logo": "",
+      "category": "marketing",
       "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "published_at": "2026-12-27T21:40:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
       "tags": [
-        "Software Engineering"
+        "Sales"
       ],
-      "description": "About CircuitHubCircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics ...",
+      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-creative-strategist-producer-berlin-475364",
-      "title": "Creative Strategist & Producer (m/f/d)",
-      "company": "praxipal",
+      "id": "arbeit-remote-enterprise-account-executive-iii-nordic-39180",
+      "title": "Enterprise Account Executive III - Nordic",
+      "company": "Camunda",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
+      "published_at": "2026-12-27T21:40:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
       "tags": [
-        "Go-to-Market"
+        "Sales"
       ],
-      "description": "TL;DR - We’re building the healthcare workforce for tomorrow. Our AI receptionist Luna is already automating patient communication in medical practices today. A...",
+      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-first-line-manager-all-genders-munich-338661",
-      "title": "First Line Manager (all genders)",
-      "company": "Lio",
+      "id": "arbeit-remote-senior-forward-deployed-engineer-118664",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Camunda",
       "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
+      "published_at": "2026-12-27T21:40:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
       "tags": [
-        "Go-To-Market"
+        "Sales"
       ],
-      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As a First Line Manager at Lio, you're a true player-coach. You b...",
+      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-director-sales-all-genders-munich-59322",
-      "title": "Director Sales (all genders)",
-      "company": "Lio",
+      "id": "arbeit-head-of-electronics-software-munich-410814",
+      "title": "Head of Electronics & software",
+      "company": "The Exploration Company",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich Office",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As Director Sales at Lio, you're a true player-coach. You build, ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-automation-lead-berlin-32766",
-      "title": "AI & Automation Lead (f/m/x)",
-      "company": "Lemon Markets",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "published_at": "2026-12-27T21:40:27.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/head-of-electronics-software-munich-410814",
       "tags": [
         "Engineering"
       ],
-      "description": "About lemon.markets 🍋We grow investing opportunities for all European customers and businesses, providing seamless access to capital markets. We enable everyon...",
+      "description": "Here at The Exploration Company, we are building spacecraft for humanity.Head of Electronics &amp; SoftwarePurposeWe are looking for a Head of Electronics &amp;...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
+      "id": "arbeit-senior-analytics-engineer-marketing-growth-berlin-380915",
+      "title": "Senior Analytics Engineer - Marketing & Growth",
+      "company": "Pergolux",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
+      "location": "Berlin | Global Team",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "published_at": "2026-12-27T21:40:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
       "tags": [
-        "Remote",
-        "Business Consulting"
+        "Data & BI"
       ],
-      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. Ih...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "tags": [
-        "Remote",
-        "Business Consulting"
-      ],
-      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. I...",
+      "description": "Senior Analytics Engineer Marketing &amp; Growth : You will own and architect the systems and definitions that determine how every euro of marketing spend is me...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
