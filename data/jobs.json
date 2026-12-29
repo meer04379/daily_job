@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T03:55:53.316Z",
-  "total_count": 29,
+  "updated_at": "2026-12-29T05:18:28.309Z",
+  "total_count": 28,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-28T03:55:53.316Z",
+      "published_at": "2026-12-29T05:18:28.309Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-28T03:55:53.316Z",
+      "published_at": "2026-12-29T05:18:28.309Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-28T03:55:53.316Z",
+      "published_at": "2026-12-29T05:18:28.309Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,27 +61,6 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
-    },
-    {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "company_logo": "https://remotive.com/job/2091138/logo",
-      "category": "tech",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-12-18T17:17:18",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "C++"
-      ],
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
-      "verified": true,
-      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091220",
@@ -289,275 +268,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-legal-engineer-product-specialist-munich-84418",
-      "title": "Legal Engineer, Product Specialist",
-      "company": "Harvey",
+      "id": "arbeit-director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
+      "title": "Director - TikTok Shop (Social Commerce) DACH (m/f/d)",
+      "company": "Sharkninjaoperatingllc",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Frankfurt am Main",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-product-specialist-munich-84418",
+      "published_at": "2026-12-29T03:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
       "tags": [
-        "Go to Market"
+        "30000 - DTC Digital Experience"
       ],
-      "description": "Why HarveyAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep do...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Us&lt;/span&gt;&lt;/strong&gt;&lt;span data-c...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-it-cloud-manager-krumbach-165364",
-      "title": "IT & Cloud Manager (m/w/d)",
-      "company": "Everfield",
+      "id": "arbeit-remote-product-engineer-germany-275520",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany - Krumbach | Hybrid",
-      "type": "Full Time",
+      "location": "Germany",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/everfield/it-cloud-manager-krumbach-165364",
+      "published_at": "2026-12-29T03:20:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
       "tags": [
-        "SoCom"
+        "Research",
+        "Computer Software",
+        "Remote"
       ],
-      "description": "IT &amp; Cloud Manager (m/w/d)Krumbach-Niederraunau, Bayern · Hybrid · Vollzeit, unbefristetÜber EverfieldEverfield übernimmt, entwickelt und skaliert europäisc...",
+      "description": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping l...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sales-development-representative-latam-munich-209220",
-      "title": "Sales Development Representative - LATAM",
-      "company": "Constructor",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
-      "tags": [
-        "Sales"
-      ],
-      "description": "About YouAs Constructor.io’s Sales Development Representative (SDR), you’ll be crucial to driving lead generation activities for Constructor. You’ll be expected...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-customer-success-manager-dach-munich-176315",
-      "title": "Senior Customer Success Manager - DACH",
-      "company": "Constructor",
+      "id": "arbeit-it-support-engineer-end-user-computing-support-ratingen-87979",
+      "title": "IT Support Engineer - End User Computing Support",
+      "company": "Future Cloud Technologies",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote - Germany",
+      "location": "Ratingen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-customer-success-manager-dach-munich-176315",
+      "published_at": "2026-12-29T01:30:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/future-cloud-technologies/it-support-engineer-end-user-computing-support-ratingen-87979",
       "tags": [
-        "Customer Success"
+        "Helpdesk"
       ],
-      "description": "About YouYou're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at t...",
+      "description": "IT Support Engineer - End User Computing SupportFuture Cloud Technologies delivers specialized IT services and consulting from its Ratingen office, providing de...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-global-communications-manager-karlstein-am-main-41421",
-      "title": "Global Communications Manager (m/f/d)",
-      "company": "BMZ Battery Solutions GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Karlstein am Main",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T23:30:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/global-communications-manager-karlstein-am-main-41421",
-      "tags": [
-        "Public Relations",
-        "Corporate Communication"
-      ],
-      "description": "The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaborati...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-social-media-marketing-berlin-111734",
-      "title": "Social Media Marketing",
-      "company": "Medienberatung Blome",
+      "id": "arbeit-manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
+      "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
+      "company": "Vinteden",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Remote",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T23:00:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+      "published_at": "2026-12-29T00:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
       "tags": [
-        "Remote",
-        "Social Media Manager"
+        "Data Science & Analytics"
       ],
-      "description": "Über Medienberatung BlomeIch bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media,...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p data-renderer-start-pos=&qu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sales-managerin-business-development-berlin-320274",
-      "title": "Sales Manager:in Business Development (m/w/d)",
-      "company": "SalesPotentials",
+      "id": "arbeit-projektleiterin-dc-berlin-164380",
+      "title": "Projektleiter:in DC (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Remote",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T23:00:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/projektleiterin-dc-berlin-164380",
       "tags": [
-        "Remote",
-        "Business Development"
+        "Installation PV"
       ],
-      "description": "Das international wachsende Unternehmen (>200 Mitarbeiter) im Bereich Testing, Inspection, Certification & Compliance (TICC) baut das Geschäft in der DACH-Regio...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-customer-product-manager-cpm-karlstein-am-main-226623",
-      "title": "Customer & Product Manager (CPM) (m/f/d)",
-      "company": "BMZ Battery Solutions GmbH",
+      "id": "arbeit-zimmermannin-berlin-184701",
+      "title": "Zimmermann:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Karlstein am Main",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T22:30:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/customer-product-manager-cpm-karlstein-am-main-226623",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannin-berlin-184701",
       "tags": [
-        "Product Management"
+        "Installation PV"
       ],
-      "description": "About BMZ Battery Solutions GmbHThe BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expe...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-people-culture-manager-in-teilzeit-sulzberg-415175",
-      "title": "People & Culture Manager (m/w/d) in Teilzeit",
-      "company": "niederwieser",
+      "id": "arbeit-gerustbaumeisterin-berlin-258063",
+      "title": "Gerüstbaumeister:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Sulzberg",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T22:00:43.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/niederwieser/people-culture-manager-in-teilzeit-sulzberg-415175",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbaumeisterin-berlin-258063",
       "tags": [
-        "Personnel Specialist"
+        "Installation PV"
       ],
-      "description": "Du willst in Teilzeit arbeiten und Verantwortung für einen ganzen Standort übernehmen? Bei uns teilst du dir die Stelle mit einer hervorragenden Kollegin. Gemei...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-sales-engineer-germany-154347",
-      "title": "Senior Sales Engineer - Germany",
-      "company": "zscaler",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/zscaler/senior-sales-engineer-germany-154347",
-      "tags": [
-        "EMEA Field Sales"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-enterprise-account-executive-ii-uae-185252",
-      "title": "Enterprise Account Executive II - UAE",
-      "company": "Camunda",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:40:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-enterprise-account-executive-iii-nordic-39180",
-      "title": "Enterprise Account Executive III - Nordic",
-      "company": "Camunda",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:40:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-forward-deployed-engineer-118664",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "Camunda",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:40:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-head-of-electronics-software-munich-410814",
-      "title": "Head of Electronics & software",
-      "company": "The Exploration Company",
+      "id": "arbeit-dachdeckerin-berlin-11652",
+      "title": "Dachdecker:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:40:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/head-of-electronics-software-munich-410814",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckerin-berlin-11652",
       "tags": [
-        "Engineering"
+        "Installation PV"
       ],
-      "description": "Here at The Exploration Company, we are building spacecraft for humanity.Head of Electronics &amp; SoftwarePurposeWe are looking for a Head of Electronics &amp;...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-analytics-engineer-marketing-growth-berlin-380915",
-      "title": "Senior Analytics Engineer - Marketing & Growth",
-      "company": "Pergolux",
+      "id": "arbeit-zimmermannmeisterin-berlin-235660",
+      "title": "Zimmermannmeister:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin | Global Team",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T21:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannmeisterin-berlin-235660",
       "tags": [
-        "Data & BI"
+        "Installation PV"
       ],
-      "description": "Senior Analytics Engineer Marketing &amp; Growth : You will own and architect the systems and definitions that determine how every euro of marketing spend is me...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-gerustbauerin-berlin-367198",
+      "title": "Gerüstbauer:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbauerin-berlin-367198",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-dachdeckermeisterin-berlin-335281",
+      "title": "Dachdeckermeister:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckermeisterin-berlin-335281",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-analyst-cgo-office-berlin-257574",
+      "title": "Analyst CGO Office  (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/analyst-cgo-office-berlin-257574",
+      "tags": [
+        "Headquarter Growth"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-strategic-projects-business-operations-berlin-250937",
+      "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-strategic-projects-business-operations-berlin-250937",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-automation-ai-data-analytics-berlin-400764",
+      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
