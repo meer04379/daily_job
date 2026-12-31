@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:11:46.572Z",
+  "updated_at": "2026-12-31T04:22:51.795Z",
   "total_count": 28,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-30T04:11:46.572Z",
+      "published_at": "2026-12-31T04:22:51.795Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-30T04:11:46.572Z",
+      "published_at": "2026-12-31T04:22:51.795Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-30T04:11:46.572Z",
+      "published_at": "2026-12-31T04:22:51.795Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -268,272 +268,269 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-director-of-mission-operations-all-genders-munich-bavaria-215775",
-      "title": "Director of Mission Operations (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-youtube-praktikant-cologne-350649",
+      "title": "YouTube Praktikant (m/w/d)",
+      "company": "Mehlix GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/director-of-mission-operations-all-genders-munich-bavaria-215775",
+      "published_at": "2026-12-31T01:00:35.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-praktikant-cologne-350649",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Mehlix GmbH, Köln1.000 €/MonatPraktikum, befristetÜber die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und such...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-youtube-projektmanager-cologne-465364",
+      "title": "YouTube Projektmanager",
+      "company": "Mehlix GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T01:00:35.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-projektmanager-cologne-465364",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Über die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und suchen drei engagierte YouTube Projektmanager für eine...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-field-marketing-manager-495319",
+      "title": "Field Marketing Manager",
+      "company": "Artemis",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield.Our pl...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-vp-of-global-channels-375622",
+      "title": "VP of Global Channels",
+      "company": "Artemis",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622",
+      "tags": [
+        "GTM"
+      ],
+      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battle...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-platform-quality-engineer-all-genders-berlin-87899",
+      "title": "Platform Quality Engineer (all genders)",
+      "company": "JustPlay GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin (Hybrid)",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
       "tags": [
         "Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "We are looking for a Platform Quality Engineer at JustPlay. As a Quality Engineer on the Platform side, you'll own quality engineering for our core app, which r...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-techniker-schonefeld-204533",
-      "title": "Techniker (m/w/d)",
-      "company": "Rohlik",
+      "id": "arbeit-founders-associate-initiative-application-all-genders-berlin-456968",
+      "title": "Founders Associate - Initiative Application (all genders)",
+      "company": "JustPlay GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Schönefeld bei Berlin, Germany",
+      "location": "Berlin (Hybrid)",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/techniker-schonefeld-204533",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "UnternehmensübersichtRohlik wurde 2014 in der Tschechischen Republik gegründet und ist heute der führende Online-Lebensmittelhändler in Mitteleuropa. Das Untern...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-lagerhelfer-mitarbeiter-logistik-schonefeld-163387",
-      "title": "Lagerhelfer / Mitarbeiter Logistik (m/w/d)",
-      "company": "Rohlik",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Schönefeld bei Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/lagerhelfer-mitarbeiter-logistik-schonefeld-163387",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "Knuspr ist Teil der Rohlik Gruppe – und wir verändern die Art und Weise, wie Menschen Lebensmittel einkaufen. Unser Herz schlägt für frische, hochwertige Produk...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-technician-schonefeld-375050",
-      "title": "Technician (m/w/d)",
-      "company": "Rohlik",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Schönefeld bei Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/technician-schonefeld-375050",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "Company OverviewFounded in 2014 in the Czech Republic, Rohlik is the European leader of e-grocery in Central Europe. Already active in the Czech Republic (Rohli...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-lagermitarbeiter-picker-kommissionierer-schonefeld-497681",
-      "title": "Lagermitarbeiter / Picker / Kommissionierer (m/w/d)",
-      "company": "Rohlik",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Schönefeld bei Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/lagermitarbeiter-picker-kommissionierer-schonefeld-497681",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "Wir suchen Verstärkung für unser Lagerhaus!Die Stelle befindet sich in Schönefeld bei Berlin.Was wir dir bieten:Monatliches Fixgehalt von 2409,29 € bruttoZusätz...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-lagermitarbeiter-picker-kommissionierer-bischofsheim-360563",
-      "title": "Lagermitarbeiter /  Picker / Kommissionierer (m/w/d)",
-      "company": "Rohlik",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bischofsheim bei Frankfurt, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/lagermitarbeiter-picker-kommissionierer-bischofsheim-360563",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "Als Kommissionierer bis du für die Warenannahme, die Lagerung der bestellten Produkte und den Abwicklungsprozesses verantwortlich. Die Hauptaufgabe des Teams be...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-kommissionierer-mitarbeiter-lager-logistik-bischofsheim-459185",
-      "title": "Kommissionierer / Mitarbeiter Lager & Logistik (m/w/d)",
-      "company": "Rohlik",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bischofsheim bei Frankfurt, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/kommissionierer-mitarbeiter-lager-logistik-bischofsheim-459185",
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "description": "Kommissionierer / Mitarbeiter Lager &amp; Logistik (m/w/d) Bischofsheim bei Mainz (Gewerbegebiet) | Logistik / Operations | VollzeitKnuspr ist Teil der Rohlik G...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-technical-onboarding-specialist-praxissoftware-berlin-143215",
-      "title": "Technical Onboarding Specialist (x/f/m) - Praxissoftware",
-      "company": "Doctolib",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/technical-onboarding-specialist-praxissoftware-berlin-143215",
-      "tags": [
-        "Customer Services & Solutions"
-      ],
-      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!Wir suchen dich als Technical Onboarding Specialist als Unterstützung für das Technical Onboarding Team in B...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-technical-onboarding-engineer-praxissoftware-berlin-81745",
-      "title": "Technical Onboarding Engineer (x/f/m) - Praxissoftware",
-      "company": "Doctolib",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-30T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/technical-onboarding-engineer-praxissoftware-berlin-81745",
-      "tags": [
-        "Customer Services & Solutions"
-      ],
-      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!Wir suchen dich als Technical Onboarding Engineer als Unterstützung für das Technical Onboarding Team in Ber...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-trainee-event-marketing-bonn-6039",
-      "title": "Trainee Event & Marketing (m/w/d)",
-      "company": "EUPD Research Sustainable Management GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Bonn",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T23:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eupd-research-sustainable-management-gmbh/trainee-event-marketing-bonn-6039",
-      "tags": [
-        "Marketing Assistant"
-      ],
-      "description": "Du hast Dein Studium abgeschlossen und willst lernen, wie man Events plant, vermarktet und zum Erfolg führt? Dann starte bei uns.Das ProgrammIn 18 Monaten lerns...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-event-marketing-manager-bonn-404696",
-      "title": "Event & Marketing Manager (m/w/d)",
-      "company": "EUPD Research Sustainable Management GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Bonn",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T23:00:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/eupd-research-sustainable-management-gmbh/event-marketing-manager-bonn-404696",
-      "tags": [
-        "Trade Marketing"
-      ],
-      "description": "Du willst Veranstaltungen machen, über die eine Branche spricht – und dafür sorgen, dass die richtigen Leute im Raum sind? Dann bist Du bei uns richtig.Deine Ro...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-data-platform-bi-lead-parsdorf-bavaria-489896",
-      "title": "Data Platform & BI Lead (f/m/d)",
-      "company": "isaraerospace",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Parsdorf, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T21:55:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
-      "tags": [
-        "AI & Data Transformation"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Isar Aerospace builds and launches rockets, ow...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-software-engineer-in-test-191783",
-      "title": "Software Engineer in Test (f/m/d)",
-      "company": "thinkcellsoftware",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T21:55:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
-      "tags": [
-        "Product Development"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;thinkcell provides graphics softw...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-sales-outbound-specialist-german-speaking-all-genders-munich-465048",
-      "title": "Sales Outbound Specialist - German Speaking (all genders)",
-      "company": "Kertos",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T21:40:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/sales-outbound-specialist-german-speaking-all-genders-munich-465048",
+      "published_at": "2026-12-31T00:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/founders-associate-initiative-application-all-genders-berlin-456968",
       "tags": [
         "Growth"
       ],
-      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management ru...",
+      "description": "JustPlay is looking for an experienced and business-oriented Founders Associate - Engagement Innovation to help us make JustPlay app ecosystem dramatically more...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-strategy-operations-germany-berlin-440933",
-      "title": "Strategy & Operations - (m/w/d) - Germany 🇩🇪",
-      "company": "Pennylane De",
+      "id": "arbeit-technician-aachen-266716",
+      "title": "Technician (f/m/d)",
+      "company": "Black Semiconductor GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin Office",
+      "location": "Aachen, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-29T21:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-440933",
+      "published_at": "2026-12-31T00:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/technician-aachen-266716",
       "tags": [
-        "Strategy & Operations"
+        "Fab Management"
       ],
-      "description": "Möchtest du den Alltag von Millionen Unternehmerinnen und Unternehmern in Frankreich und Europa nachhaltig verbessern?Arbeitest du gerne in einem vertrauensvoll...",
+      "description": "The RoleBlack Semiconductor is seeking a hands-on and flexible Equipment &amp; Process Development Technician to support the installation, qualification, operat...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
+      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
+      "company": "Novar Nederland BV",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlijn, Berlijn, Duitsland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
+      "tags": [
+        "Germany"
+      ],
+      "description": "Hybrid:&nbsp;20 p.WCompany: Novar Germany GmbHLocation: Berlin / Leuchtenbergring  Deine AufgabenDu unterstützt uns bei der Recherche und Identifikation potenzi...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-partner-manager-saas-iot-tech-munchen-142921",
+      "title": "Senior Partner Manager (m/w/d) SaaS. IoT. Tech.",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-partner-manager-saas-iot-tech-munchen-142921",
+      "tags": [],
+      "description": "Du willst eine Schlüsselrolle mit echtem Impact?&nbsp;Dann werde zum Wachstumsgestalter für strategische Kunden.&nbsp;Unser Kunde revolutioniert die Parkinfrast...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
+      "title": "Senior Enterprise Customer Success Manager (m/w/d) in München 🧩 B2B + IoT",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
+      "tags": [],
+      "description": "Du willst eine Schlüsselrolle mit echtem Impact?&nbsp;Dann werde zum Wachstumsgestalter für strategische Kunden.&nbsp;Unser Kunde revolutioniert die Parkinfrast...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
+      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
+      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
+      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
+      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-forward-deployed-ai-engineer-koln-288044",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T00:31:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+      "tags": [
+        "IT",
+        "Remote"
+      ],
+      "description": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag s...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
