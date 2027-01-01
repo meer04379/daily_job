@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T04:22:51.795Z",
-  "total_count": 28,
+  "updated_at": "2027-01-01T04:40:24.313Z",
+  "total_count": 27,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-31T04:22:51.795Z",
+      "published_at": "2027-01-01T04:40:24.312Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-31T04:22:51.795Z",
+      "published_at": "2027-01-01T04:40:24.312Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-31T04:22:51.795Z",
+      "published_at": "2027-01-01T04:40:24.312Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -247,290 +247,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "company_logo": "https://remotive.com/job/2091165/logo",
-      "category": "tech",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "$3.5k–$5k/month",
-      "published_at": "2026-11-29T18:56:57",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend"
-      ],
-      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organiza...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-youtube-praktikant-cologne-350649",
-      "title": "YouTube Praktikant (m/w/d)",
-      "company": "Mehlix GmbH",
+      "id": "arbeit-ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
+      "title": "Ausbildung zur Medizinischen Fachangestellten (m/w/d)",
+      "company": "PraxisEins",
       "company_logo": "",
       "category": "tech",
-      "location": "Cologne",
+      "location": "Bottrop-Eigen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T01:00:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-praktikant-cologne-350649",
+      "published_at": "2027-01-01T00:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
       "tags": [
-        "Social Media Manager"
+        "MFA"
       ],
-      "description": "Mehlix GmbH, Köln1.000 €/MonatPraktikum, befristetÜber die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und such...",
+      "description": "DEIN START BEI PRAXISEINS. Lust auf einen Beruf, bei dem Du Menschen helfen kannst und gleichzeitig medizinisch gefordert bist? Dann starte Deine Zukunft in uns...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-youtube-projektmanager-cologne-465364",
-      "title": "YouTube Projektmanager",
-      "company": "Mehlix GmbH",
+      "id": "arbeit-founding-account-executive-dach-germany-376043",
+      "title": "Founding Account Executive (DACH)",
+      "company": "Condukt",
       "company_logo": "",
       "category": "tech",
-      "location": "Cologne",
+      "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T01:00:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-projektmanager-cologne-465364",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Über die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und suchen drei engagierte YouTube Projektmanager für eine...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-field-marketing-manager-495319",
-      "title": "Field Marketing Manager",
-      "company": "Artemis",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield.Our pl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-vp-of-global-channels-375622",
-      "title": "VP of Global Channels",
-      "company": "Artemis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622",
+      "published_at": "2027-01-01T00:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-376043",
       "tags": [
         "GTM"
       ],
-      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battle...",
+      "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity....",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-platform-quality-engineer-all-genders-berlin-87899",
-      "title": "Platform Quality Engineer (all genders)",
-      "company": "JustPlay GmbH",
+      "id": "arbeit-senior-java-fullstack-developer-hamburg-484621",
+      "title": "Senior Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
+      "category": "finance",
+      "location": "Hamburg, Hamburg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
       "tags": [
-        "Engineering"
+        "Customer Cluster Finance"
       ],
-      "description": "We are looking for a Platform Quality Engineer at JustPlay. As a Quality Engineer on the Platform side, you'll own quality engineering for our core app, which r...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founders-associate-initiative-application-all-genders-berlin-456968",
-      "title": "Founders Associate - Initiative Application (all genders)",
-      "company": "JustPlay GmbH",
+      "id": "arbeit-senior-java-fullstack-developer-hamburg-490584",
+      "title": "(Senior) Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
+      "category": "finance",
+      "location": "Hamburg, Hamburg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/founders-associate-initiative-application-all-genders-berlin-456968",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
       "tags": [
-        "Growth"
+        "Customer Cluster Finance"
       ],
-      "description": "JustPlay is looking for an experienced and business-oriented Founders Associate - Engagement Innovation to help us make JustPlay app ecosystem dramatically more...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-technician-aachen-266716",
-      "title": "Technician (f/m/d)",
-      "company": "Black Semiconductor GmbH",
+      "id": "arbeit-senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Aachen, Germany",
+      "category": "finance",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/technician-aachen-266716",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
       "tags": [
-        "Fab Management"
+        "Customer Cluster Finance"
       ],
-      "description": "The RoleBlack Semiconductor is seeking a hands-on and flexible Equipment &amp; Process Development Technician to support the installation, qualification, operat...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
-      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
-      "company": "Novar Nederland BV",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlijn, Berlijn, Duitsland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
-      "tags": [
-        "Germany"
-      ],
-      "description": "Hybrid:&nbsp;20 p.WCompany: Novar Germany GmbHLocation: Berlin / Leuchtenbergring  Deine AufgabenDu unterstützt uns bei der Recherche und Identifikation potenzi...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-partner-manager-saas-iot-tech-munchen-142921",
-      "title": "Senior Partner Manager (m/w/d) SaaS. IoT. Tech.",
-      "company": "ANGEHEUERT GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München, Bayern, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-partner-manager-saas-iot-tech-munchen-142921",
-      "tags": [],
-      "description": "Du willst eine Schlüsselrolle mit echtem Impact?&nbsp;Dann werde zum Wachstumsgestalter für strategische Kunden.&nbsp;Unser Kunde revolutioniert die Parkinfrast...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
-      "title": "Senior Enterprise Customer Success Manager (m/w/d) in München 🧩 B2B + IoT",
-      "company": "ANGEHEUERT GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München, Bayern, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
-      "tags": [],
-      "description": "Du willst eine Schlüsselrolle mit echtem Impact?&nbsp;Dann werde zum Wachstumsgestalter für strategische Kunden.&nbsp;Unser Kunde revolutioniert die Parkinfrast...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
-      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-remote-data-analytics-engineer-bonn-237718",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
       "tags": [
+        "Customer Cluster Defense & Public Security",
         "Remote"
       ],
-      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
-      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-senior-devsecops-engineer-nurnberg-mittelfranken-470639",
+      "title": "Senior DevSecOps Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-470639",
+      "tags": [
+        "Customer Cluster Defense & Public Security"
+      ],
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
       "tags": [
+        "Customer Cluster Defense & Public Security",
         "Remote"
       ],
-      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
-      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
       "tags": [
+        "Customer Cluster Defense & Public Security",
         "Remote"
       ],
-      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
-      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-director-sales-growth-munich-de-14910",
+      "title": "Director Sales & Growth (m/w/d)",
+      "company": "Octopus Energy Group",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Munich (DE)",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
+      "published_at": "2027-01-01T00:09:37.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/director-sales-growth-munich-de-14910",
       "tags": [
-        "Remote"
+        "Commercial"
       ],
-      "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert?&nbsp;Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp;Unser Kunde revolutioniert d...",
+      "description": "Als global tätiges EnerTech-Unternehmen verbinden wir Energieversorgung, Technologie und Services. Unser Ziel ist es, mehr Menschen Zugang zu modernen Energielö...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-forward-deployed-ai-engineer-koln-288044",
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-senior-it-systems-engineer-frankfurt-243120",
+      "title": "Senior IT Systems Engineer",
+      "company": "Emma – The Sleep Company",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Frankfurt",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+      "published_at": "2027-01-01T00:09:35.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emma-the-sleep-company/senior-it-systems-engineer-frankfurt-243120",
       "tags": [
-        "IT",
-        "Remote"
+        "Emma IT"
       ],
-      "description": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag s...",
+      "description": "Ready to lead, disrupt and reinvent the sleep industry?\n\nWe are Emma – The Sleep Company. Founded in 2015, we have grown into the world’s largest direct-to-cons...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-business-development-pre-sales-support-hamburg-364010",
+      "title": "Working Student Business Development / Pre-Sales Support (m/f/d)",
+      "company": "Netlight",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T00:09:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010",
+      "tags": [
+        "Working Students"
+      ],
+      "description": "About NetlightNetlight delivers premium IT consulting services across industries, standing out for our product- and technology-independent expertise. Our networ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
+      "company": "Netlight",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T00:09:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "tags": [
+        "Hamburg"
+      ],
+      "description": "About us\nNetlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
+      "company": "VanSprint GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Darmstadt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-31T23:30:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Über unsWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerc...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ai-automation-engineer-darmstadt-328488",
+      "title": "AI Automation Engineer (m/w/d)",
+      "company": "VanSprint GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Darmstadt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T02:47:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Über unsWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerc...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
