@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:40:24.313Z",
+  "updated_at": "2027-01-02T04:05:14.711Z",
   "total_count": 27,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2027-01-01T04:40:24.312Z",
+      "published_at": "2027-01-02T04:05:14.710Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2027-01-01T04:40:24.312Z",
+      "published_at": "2027-01-02T04:05:14.710Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2027-01-01T04:40:24.312Z",
+      "published_at": "2027-01-02T04:05:14.710Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -247,275 +247,280 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
-      "title": "Ausbildung zur Medizinischen Fachangestellten (m/w/d)",
-      "company": "PraxisEins",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bottrop-Eigen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
-      "tags": [
-        "MFA"
-      ],
-      "description": "DEIN START BEI PRAXISEINS. Lust auf einen Beruf, bei dem Du Menschen helfen kannst und gleichzeitig medizinisch gefordert bist? Dann starte Deine Zukunft in uns...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founding-account-executive-dach-germany-376043",
-      "title": "Founding Account Executive (DACH)",
-      "company": "Condukt",
+      "id": "arbeit-mechanical-engineering-composite-structures-internship-germany-447891",
+      "title": "Mechanical engineering / Composite Structures internship (m/f/d)",
+      "company": "Stealthrocketrystartup",
       "company_logo": "",
       "category": "tech",
       "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-376043",
+      "published_at": "2027-01-02T00:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891",
       "tags": [
-        "GTM"
+        "Structures"
       ],
-      "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity....",
+      "description": "Mechanical Engineering / Composite Structures InternWe are looking for a Mechanical Engineering / Composite Structures Intern to support the design, manufacture...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-java-fullstack-developer-hamburg-484621",
-      "title": "Senior Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-java-fullstack-developer-hamburg-490584",
-      "title": "(Senior) Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
-      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-data-analytics-engineer-bonn-237718",
-      "title": "Data Analytics Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908",
+      "title": "Werkstudentin oder Werkstudent Social Media und Content",
+      "company": "MACHacademy",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
+      "location": "Osnabrück",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T23:00:37.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Werkstudentin oder Werkstudent Social Media und Content (m/w/d)MACHacademy und Deine Runde · Osnabrück · Start: 15.01.2027 oder 01.02.2027 · bis zu 20 Stunden p...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-account-executive-dach-munich-98880",
+      "title": "Account Executive DACH",
+      "company": "Aikido Security",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote job",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "published_at": "2027-01-01T21:31:34.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/aikido-security/remote-account-executive-dach-munich-98880",
       "tags": [
-        "Customer Cluster Defense & Public Security",
+        "Sales",
         "Remote"
       ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "description": "🌍 We’re building self-securing software.The world is changing; AI has made finding vulnerabilities cheap for attackers and defenders alike. The advantage now g...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-devsecops-engineer-nurnberg-mittelfranken-470639",
-      "title": "Senior DevSecOps Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-senior-business-development-specialist-munich-475560",
+      "title": "Senior Business Development Specialist",
+      "company": "Exotec",
       "company_logo": "",
-      "category": "tech",
-      "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
+      "category": "marketing",
+      "location": "Munich, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-470639",
+      "published_at": "2027-01-01T21:20:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-475560",
       "tags": [
-        "Customer Cluster Defense & Public Security"
+        "Business Development",
+        "Logistics and Supply Chain",
+        "Marketing & Sales"
       ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
+      "description": "About Exotec &nbsp;We design elegant, plug-and-play, and reliable end-to-end warehouse robotics solutions. As a leading Original Equipment Manufacturer (OEM) an...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-gca-infrastructure-engineer-bonn-66362",
-      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-account-executive-enterprise-347522",
+      "title": "Account Executive, Enterprise",
+      "company": "Flexport",
       "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:31:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-director-sales-growth-munich-de-14910",
-      "title": "Director Sales & Growth (m/w/d)",
-      "company": "Octopus Energy Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich (DE)",
+      "category": "marketing",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:09:37.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/director-sales-growth-munich-de-14910",
+      "published_at": "2027-01-01T18:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flexport/account-executive-enterprise-347522",
       "tags": [
-        "Commercial"
+        "Sales"
       ],
-      "description": "Als global tätiges EnerTech-Unternehmen verbinden wir Energieversorgung, Technologie und Services. Unser Ziel ist es, mehr Menschen Zugang zu modernen Energielö...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Flexport:&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;At Flexport, we believe global t...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-it-systems-engineer-frankfurt-243120",
-      "title": "Senior IT Systems Engineer",
-      "company": "Emma – The Sleep Company",
+      "id": "arbeit-mission-operations-manager-munich-126942",
+      "title": "Mission Operations Manager",
+      "company": "Se3",
       "company_logo": "",
       "category": "tech",
-      "location": "Frankfurt",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:09:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/emma-the-sleep-company/senior-it-systems-engineer-frankfurt-243120",
+      "published_at": "2027-01-01T18:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/se3/mission-operations-manager-munich-126942",
       "tags": [
-        "Emma IT"
+        "Programmes"
       ],
-      "description": "Ready to lead, disrupt and reinvent the sleep industry?\n\nWe are Emma – The Sleep Company. Founded in 2015, we have grown into the world’s largest direct-to-cons...",
+      "description": "Join SE3 Labs as Mission Operations ManagerRun the field exercises that put SE3's autonomous systems in the hands of military units, and bring back the insight ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-working-student-business-development-pre-sales-support-hamburg-364010",
-      "title": "Working Student Business Development / Pre-Sales Support (m/f/d)",
-      "company": "Netlight",
+      "id": "arbeit-founders-associate-product-munich-9299",
+      "title": "Founder's Associate (Product)",
+      "company": "Mercura",
       "company_logo": "",
       "category": "tech",
-      "location": "Hamburg",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:09:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010",
+      "published_at": "2027-01-01T18:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mercura/founders-associate-product-munich-9299",
       "tags": [
-        "Working Students"
+        "Product & Operations"
       ],
-      "description": "About NetlightNetlight delivers premium IT consulting services across industries, standing out for our product- and technology-independent expertise. Our networ...",
+      "description": "About MercuraMercura (YC W25) builds AI agents that work alongside the people in industrial trade. Our agents take over manual back-office work, so that teams h...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
-      "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
-      "company": "Netlight",
+      "id": "arbeit-senior-backend-engineer-berlin-138038",
+      "title": "(Senior) Backend Engineer (f/m/d)",
+      "company": "bunch",
       "company_logo": "",
       "category": "tech",
-      "location": "Hamburg",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T00:09:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "published_at": "2027-01-01T18:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-backend-engineer-berlin-138038",
       "tags": [
-        "Hamburg"
+        "Tech"
       ],
-      "description": "About us\nNetlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our...",
+      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure,...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
-      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
-      "company": "VanSprint GmbH",
+      "id": "arbeit-senior-fund-accounting-reporting-manager-berlin-458524",
+      "title": "(Senior) Fund Accounting & Reporting Manager",
+      "company": "bunch",
       "company_logo": "",
       "category": "tech",
-      "location": "Darmstadt",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T23:30:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "published_at": "2027-01-01T18:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-fund-accounting-reporting-manager-berlin-458524",
       "tags": [
-        "Software Development"
+        "Delivery"
       ],
-      "description": "Über unsWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerc...",
+      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure,...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ai-automation-engineer-darmstadt-328488",
-      "title": "AI Automation Engineer (m/w/d)",
-      "company": "VanSprint GmbH",
+      "id": "arbeit-senior-sales-manager-heidenheim-128342",
+      "title": "(Senior) Sales Manager (m/w/d) | Heidenheim",
+      "company": "hairfree",
       "company_logo": "",
-      "category": "tech",
-      "location": "Darmstadt",
+      "category": "marketing",
+      "location": "Heidenheim",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2027-01-01T02:47:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "published_at": "2027-01-01T18:20:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-heidenheim-128342",
       "tags": [
-        "Software Development"
+        "Sales",
+        "vocational"
       ],
-      "description": "Über unsWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerc...",
+      "description": "Vertrieb, Beauty und Verantwortung für deinen eigenen Standort.Du hast Freude am Verkauf, kannst Menschen begeistern und möchtest gemeinsam mit deinem Team etwa...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sales-manager-neuss-288225",
+      "title": "(Senior) Sales Manager (m/w/d) | Neuss",
+      "company": "hairfree",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Neuss",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T18:20:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-neuss-288225",
+      "tags": [
+        "Sales",
+        "vocational"
+      ],
+      "description": "Vertrieb, Beauty und Verantwortung für deinen eigenen Standort.Du hast Freude am Verkauf, kannst Menschen begeistern und möchtest gemeinsam mit deinem Team etwa...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sales-manager-traunstein-166542",
+      "title": "(Senior) Sales Manager (m/w/d) | Traunstein",
+      "company": "hairfree",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Traunstein",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T18:20:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-traunstein-166542",
+      "tags": [
+        "Sales",
+        "vocational"
+      ],
+      "description": "Vertrieb, Beauty und Verantwortung für deinen eigenen Standort.Du hast Freude am Verkauf, kannst Menschen begeistern und möchtest gemeinsam mit deinem Team etwa...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-prozessingenieur-dresden-406178",
+      "title": "Prozessingenieur (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Dresden",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T18:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-406178",
+      "tags": [
+        "Process Engineering"
+      ],
+      "description": "Für unser Partnerunternehmen in Dresden suchen wir Sie zum nächstmöglichen Zeitpunkt als Prozessingenieur (m/w/d). Sie erwartet ein engagiertes Team, das mit Ih...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-projektmanager-finanzwesen-sap-munich-161583",
+      "title": "Projektmanager Finanzwesen SAP (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T18:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-161583",
+      "tags": [
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Projektmanager Finanzwesen SAP (m/w/d). Sie erwartet ein engagiertes Te...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-software-tester-munich-413954",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T18:00:41.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-413954",
+      "tags": [
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Software Tester (m/w/d). Freuen Sie sich auf ein engagiertes Team, das ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
